@@ -1,0 +1,444 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Humpola MV",
+          "name": "Humpola MV"
+        },
+        {
+          "description": "Spinelli R",
+          "name": "Spinelli R"
+        },
+        {
+          "description": "Erben M",
+          "name": "Erben M"
+        },
+        {
+          "description": "Perdomo V",
+          "name": "Perdomo V"
+        },
+        {
+          "description": "",
+          "name": "Tonarelli GG"
+        },
+        {
+          "description": "",
+          "name": "Albericio F"
+        },
+        {
+          "description": "",
+          "name": "Siano A"
+        }
+      ],
+      "id": 24863,
+      "journal": {
+        "description": "Antibiotics (Basel)",
+        "name": "Antibiotics (Basel)"
+      },
+      "pages": "821",
+      "pubmed": {
+        "pubmedId": "37237724",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/37237724"
+      },
+      "title": "D- and N-Methyl Amino Acids for Modulating the Therapeutic Properties of Antimicrobial Peptides and Lipopeptides",
+      "volume": "12",
+      "year": 2023
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_20980",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 320.638,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "200",
+      "id": 20101,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 20980,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 641.276,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": ">400",
+      "id": 20102,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 20980,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 20980,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KLXKKLXKKLFK",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086245,
+      "lastUpdatedAt": "2026-09-05T05:07:01.010203",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)N(C)C(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)N(C)C(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=19ojHDPQJ9lcFpC8rkx8C8jZNpHZajDao&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 8.01595,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "5",
+      "id": 165138,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20980,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 35218"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.923828,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.2",
+      "id": 165139,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20980,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 8.01595,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "5",
+      "id": 165140,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20980,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 16.0319,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "10.0",
+      "id": 165141,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA clinical isolate",
+      "peptideId": 20980,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus BSF FBCB1313",
+        "name": "Staphylococcus aureus BSF FBCB1313"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 64.1276,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "40",
+      "id": 165142,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20980,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 128.57584,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "80.2",
+      "id": 165143,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Broth",
+        "name": "SDB"
+      },
+      "note": "",
+      "peptideId": 20980,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida albicans PEEC 2",
+        "name": "Candida albicans PEEC 2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 128.57584,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "80.2",
+      "id": 165144,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Broth",
+        "name": "SDB"
+      },
+      "note": "",
+      "peptideId": 20980,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida tropicalis DBFIQ 3",
+        "name": "Candida tropicalis DBFIQ 3"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 138.77213,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "86.56±7.35",
+      "id": 165145,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20980,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19599,
+      "modificationType": {
+        "description": "N-Methyl-L-phenylalanine",
+        "molarMass": 0.0,
+        "name": "Me-Phe",
+        "pubchemCid": "6951135",
+        "smiles": "[H][C@](CC1=CC=CC=C1)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1i4dQGgYdrjwtE0vQl3YNKQndS4iUlptj&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 19600,
+      "modificationType": {
+        "description": "N-Methyl-L-phenylalanine",
+        "molarMass": 0.0,
+        "name": "Me-Phe",
+        "pubchemCid": "6951135",
+        "smiles": "[H][C@](CC1=CC=CC=C1)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1i4dQGgYdrjwtE0vQl3YNKQndS4iUlptj&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_20980"
+}

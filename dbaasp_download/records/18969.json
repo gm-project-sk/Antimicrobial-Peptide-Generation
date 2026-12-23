@@ -1,0 +1,773 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Enanthic acid, Heptanoic acid",
+    "molarMass": 0.0,
+    "name": "C7",
+    "pubchemCid": "8094",
+    "smiles": "CCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13S0K5wsPgv85l1Nd3ZNwvzOdUx3mHLds&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Huang E",
+          "name": "Huang E"
+        },
+        {
+          "description": "",
+          "name": "Yang X"
+        },
+        {
+          "description": "",
+          "name": "Zhang L"
+        },
+        {
+          "description": "Moon SH",
+          "name": "Moon SH"
+        },
+        {
+          "description": "Yousef AE",
+          "name": "Yousef AE"
+        }
+      ],
+      "id": 22496,
+      "journal": {
+        "description": "Federation of European Microbiological Societies. Microbiology Letters",
+        "name": "FEMS Microbiol Lett"
+      },
+      "pages": "fnx049",
+      "pubmed": {
+        "pubmedId": "28333237",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28333237"
+      },
+      "title": "New Paenibacillus strain produces a family of linear and cyclic antimicrobial lipopeptides: cyclization is not essential for their antimicrobial activity.",
+      "volume": "364",
+      "year": 2017
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18969",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 128.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "0.95±0.45% Hemolysis",
+      "concentration": "128",
+      "id": 17803,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rabbit erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 18969,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Enanthic acid, Heptanoic acid",
+    "molarMass": 0.0,
+    "name": "C7",
+    "pubchemCid": "8094",
+    "smiles": "CCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13S0K5wsPgv85l1Nd3ZNwvzOdUx3mHLds&sz=w1000"
+  },
+  "name": "Paenipeptin A'",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XVXflXvLS",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7082685,
+      "lastUpdatedAt": "2026-09-05T05:06:35.958825",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCC(=O)N[C@@H](CCN)C(=O)N[C@H](C(=O)N[C@@H](CCN)C(=O)N[C@H](Cc1ccccc1)C(=O)N[C@H](CC(C)C)C(=O)N[C@@H](CCN)C(=O)N[C@@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CO)C(N)=O)C(C)C)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kr4zpyMcnfbTf-mW7vMwv9tC_9RE_FeF&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">32",
+      "id": 148224,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus cereus ATCC 11778"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">32",
+      "id": 148225,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus cereus ATCC 14579"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">32",
+      "id": 148226,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">32",
+      "id": 148227,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Listeria innocua ATCC 33090"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">32",
+      "id": 148228,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Listeria innocua Scott A",
+        "name": "Listeria innocua Scott A"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">32",
+      "id": 148229,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "32",
+      "id": 148230,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">32",
+      "id": 148231,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">32",
+      "id": 148232,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "MRSA",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "8-16",
+      "id": 148233,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus agalactiae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">32",
+      "id": 148234,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella aerogenes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "8",
+      "id": 148235,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli K-12"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "8-16",
+      "id": 148236,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "16",
+      "id": 148237,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "E. coli O157:H7 EDL 933",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli O157:H7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "8-16",
+      "id": 148238,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli O157:H7 ATCC 43895"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "4-8",
+      "id": 148239,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. enterica serovar Typhimurium LT2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "4-8",
+      "id": 148240,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. enterica serovar Typhimurium DT104"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "8-16",
+      "id": 148241,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "16",
+      "id": 148242,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18969,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Yersinia enterocolitica"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 17680,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 17681,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 17683,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18969"
+}

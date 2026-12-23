@@ -1,0 +1,356 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Marques MA"
+        },
+        {
+          "description": "",
+          "name": "Citron DM"
+        },
+        {
+          "description": "",
+          "name": "Wang CC"
+        }
+      ],
+      "id": 3590,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry",
+        "name": "Bioorg Med Chem"
+      },
+      "pages": "6667-6677",
+      "pubmed": {
+        "pubmedId": "17728134",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/17728134"
+      },
+      "title": "Development of Tyrocidine A analogues with improved antibacterial activity.",
+      "volume": "15",
+      "year": 2007
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_3321",
+  "hemoliticCytotoxicActivities": [],
+  "id": 3321,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 1373,
+      "note": "",
+      "position1": 1,
+      "position2": 10,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Tyrocidine A-5, TA-5",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "fPFfNKYVXL",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7053671,
+      "lastUpdatedAt": "2026-09-05T05:03:16.348681",
+      "manuallyEdited": false,
+      "pubChemCid": "11400633",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/11400633",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](CCCN)NC(=O)[C@H](C(C)C)NC(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2ccccc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1rM8sX40nDj0c-0Qu1ofoLjHx0g1lzv-R&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 25236,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Methicillin resistant S. aureus",
+      "peptideId": 3321,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33592"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 25237,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Methicillin susceptible S. aureus",
+      "peptideId": 3321,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 25238,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 3321,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "128",
+      "id": 25239,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 3321,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 25240,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Methicillin resistant clinical isolate",
+      "peptideId": 3321,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis MRL 19010"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 25241,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "vancomycin-resistant clinical isolate",
+      "peptideId": 3321,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis MRL 17001"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 25242,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "clinical isolate",
+      "peptideId": 3321,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis MRL 18734"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 25243,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "clinical isolate",
+      "peptideId": 3321,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus cereus MRL 18731"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 1993,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_3321"
+}

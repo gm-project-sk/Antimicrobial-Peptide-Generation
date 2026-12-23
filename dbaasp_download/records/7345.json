@@ -1,0 +1,515 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Capric acid, Decanoic acid",
+    "molarMass": 0.0,
+    "name": "C10",
+    "pubchemCid": "2969",
+    "smiles": "CCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jyta_aVOht6Yx4cnyav2PyqMqrdnkGgg&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Lohan S"
+        },
+        {
+          "description": "",
+          "name": "Cameotra SS"
+        },
+        {
+          "description": "",
+          "name": "Bisht GS"
+        }
+      ],
+      "id": 8323,
+      "journal": {
+        "description": "Chemical Biology & Drug Design",
+        "name": "Chem Biol Drug Des"
+      },
+      "pages": "557-566",
+      "pubmed": {
+        "pubmedId": "23819506",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23819506"
+      },
+      "title": "Systematic study of non-natural short cationic lipopeptides as novel broad-spectrum antimicrobial agents.",
+      "volume": "82",
+      "year": 2013
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_7345",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 500.0,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "500",
+      "id": 5886,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 7345,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Capric acid, Decanoic acid",
+    "molarMass": 0.0,
+    "name": "C10",
+    "pubchemCid": "2969",
+    "smiles": "CCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jyta_aVOht6Yx4cnyav2PyqMqrdnkGgg&sz=w1000"
+  },
+  "name": "LP20",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXXX",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7061176,
+      "lastUpdatedAt": "2026-09-05T05:04:08.023911",
+      "manuallyEdited": false,
+      "pubChemCid": "73212204",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/73212204",
+      "smiles": "CCCCCCCCCC(=O)N[C@@H](CCCN)C(=O)N[C@@H](CCCN)C(=O)N[C@@H](CCCN)C(=O)N[C@@H](CCCN)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1MCAUhrilZmCOfhptITDFzitVZkuKgCjB&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "50",
+      "id": 52536,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli MTCC 723"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "25",
+      "id": 52537,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pseudomonas aeruginosa MTCC 2295"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "25",
+      "id": 52538,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus MTCC 3160"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">100",
+      "id": 52539,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis MTCC 2763"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "50",
+      "id": 52540,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus ATCC BAA-1720"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "100",
+      "id": 52541,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSE",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus epidermidis ATCC 51625"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": ">100",
+      "id": 52542,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 24433"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "50",
+      "id": 52543,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Aspergillus fumigatus ATCC 42203"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "100",
+      "id": 52544,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Aspergillus niger ATCC 64028"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "100",
+      "id": 52545,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 7345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans ATCC 2344"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 5329,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 5330,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 5331,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 5332,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_7345"
+}

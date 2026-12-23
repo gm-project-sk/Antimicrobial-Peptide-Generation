@@ -1,0 +1,274 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "72",
+      "id": 852,
+      "medium": {
+        "description": "Sabouraud Dextrose Broth",
+        "name": "SDB"
+      },
+      "note": "",
+      "peptideId": 18889,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "",
+        "name": "Candida albicans ATCC 28366"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 853,
+      "medium": {
+        "description": "Tryptone yeast extract",
+        "name": "TYE"
+      },
+      "note": "No inhibition of biofilm formation up to 96 µg/mL",
+      "peptideId": 18889,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Streptococcus mutans ATCC 25175"
+      },
+      "unit": null
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Simon G",
+          "name": "Simon G"
+        },
+        {
+          "description": "Bérubé C",
+          "name": "Bérubé C"
+        },
+        {
+          "description": "Voyer N",
+          "name": "Voyer N"
+        },
+        {
+          "description": "Grenier D",
+          "name": "Grenier D"
+        }
+      ],
+      "id": 22382,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry",
+        "name": "Bioorg Med Chem"
+      },
+      "pages": "2323-2331",
+      "pubmed": {
+        "pubmedId": "30528685",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30528685"
+      },
+      "title": "Anti-biofilm and anti-adherence properties of novel cyclic dipeptides against oral pathogens.",
+      "volume": "27",
+      "year": 2019
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18889",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18889,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6168,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(Tyr-Tyr)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "YY",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7082558,
+      "lastUpdatedAt": "2026-09-05T05:06:35.002464",
+      "manuallyEdited": false,
+      "pubChemCid": "11267350",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/11267350",
+      "smiles": "O=C1N[C@@H](Cc2ccc(O)cc2)C(=O)N[C@H]1Cc1ccc(O)cc1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1eBB9NbgCd9ta70zx2c3pVH_YYtHDtixo&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 147285,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 192 µg/ml",
+      "peptideId": 18889,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli ATCC 15939",
+        "name": "Escherichia coli ATCC 15939"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 147286,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 192 µg/ml",
+      "peptideId": 18889,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 10145"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 147287,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 192 µg/ml",
+      "peptideId": 18889,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 147288,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 192 µg/ml",
+      "peptideId": 18889,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Listeria monocytogenes WSLC 1001"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18889"
+}

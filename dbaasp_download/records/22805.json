@@ -1,0 +1,577 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Li L"
+        },
+        {
+          "description": "MacIntyre LW",
+          "name": "MacIntyre LW"
+        },
+        {
+          "description": "Ali T",
+          "name": "Ali T"
+        },
+        {
+          "description": "Russo R",
+          "name": "Russo R"
+        },
+        {
+          "description": "Koirala B",
+          "name": "Koirala B"
+        },
+        {
+          "description": "Hernandez Y",
+          "name": "Hernandez Y"
+        },
+        {
+          "description": "Brady SF",
+          "name": "Brady SF"
+        }
+      ],
+      "id": 27024,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "1056-1066",
+      "pubmed": {
+        "pubmedId": "33621083",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/33621083"
+      },
+      "title": "Biosynthetic Interrogation of Soil Metagenomes Reveals Metamarin, an Uncommon Cyclomarin Congener with Activity against Mycobacterium tuberculosis",
+      "volume": "84",
+      "year": 2021
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_22805",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 0.71,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureForLysisValue": "50% Cell death",
+      "concentration": "0.71",
+      "id": 21895,
+      "ionicStrength": "",
+      "note": "Mtb-infected murine macrophages",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Murine macrophage cells J774A.1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 22805,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 8138,
+      "note": "",
+      "position1": 1,
+      "position2": 7,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Metamarin",
+  "noteReference": "<p>Metamarin is Revealed by Biosynthetic Interrogation of Soil Metagenomes<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXVXVXV",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7089395,
+      "lastUpdatedAt": "2026-09-05T05:07:23.482572",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "C=CC(C)(C)n1cc(C(O)C2NC(=O)[C@H](C(C)C)NC(=O)[C@H](CC(C)C)N(C)C(=O)[C@H](C(C)C)NC(=O)C(C(OC)c3ccccc3)NC(=O)[C@H](C(C)C)NC(=O)[C@H](C[C@H](C)CO)N(C)C2=O)c2ccccc21",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jto6y-rzmLSbHi1vzLezXJzY0E-TvIDK&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5575,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces sp.",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.16,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.16",
+      "id": 180117,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Rv"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.63,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.08-0.63",
+      "id": 180118,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "Clinical isolates TN800, 565, 7791",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 180119,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium smegmatis mc2-155"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8",
+      "id": 180120,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Micrococcus luteus NRRL B-1018",
+        "name": "Micrococcus luteus NRRL B-1018"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 180121,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis 168"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 180122,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Enterococcus faecium Com15",
+        "name": "Enterococcus faecium Com15"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 180123,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus USA 300"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 180124,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 180125,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 17978"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 180126,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 180127,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 10031"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 180128,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "C. albicans SFB",
+      "peptideId": 22805,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21759,
+      "modificationType": {
+        "description": "N-(1,1-dimethyl-1-allyl)-3−hydroxy-tryptophan, 2-amino-3-hydroxy-3-(1-(2-methylbut-3-en-2-yl)-1H-indol-3-yl)propanoic acid",
+        "molarMass": 0.0,
+        "name": "N-DMA-3-OH-Trp",
+        "smiles": "NC(C(O)=O)C(O)C1=CN(C(C)(C)C=C)C2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1i-6VsZhSFiifsGBG11QvNWJF8hsLpXh8&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21760,
+      "modificationType": {
+        "description": "(4S)-5-hydroxy-N-methyl-L-leucine",
+        "molarMass": 0.0,
+        "name": "N-Me-5-OH-Leu",
+        "pubchemCid": "138753200",
+        "smiles": "O=C(O)C(CC(C)CO)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Iu2AuMDrTOVcNGOVYO2zgoa4RPK6SPVO&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 21761,
+      "modificationType": {
+        "description": "3-Methoxy-phenylalanine, 2-amino-3-methoxy-3-phenylpropanoic acid",
+        "molarMass": 0.0,
+        "name": "3-Ome-Phe",
+        "pubchemCid": "78101",
+        "smiles": "NC(C(OC)C1=CC=CC=C1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=151T5AVIjQ8YZtXr_sjYYaCtKtvo8aJAm&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 21762,
+      "modificationType": {
+        "description": "N-methyl-L-leucine",
+        "molarMass": 0.0,
+        "name": "Me-Leu",
+        "pubchemCid": "2777993",
+        "smiles": "[H][C@](CC(C)C)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1W6HzRJ8znUTN8qZ3YmwMusxGTEkm8RE6&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_22805"
+}

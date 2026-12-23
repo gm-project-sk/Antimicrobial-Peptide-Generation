@@ -1,0 +1,353 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Tanaka K",
+          "name": "Tanaka K"
+        },
+        {
+          "description": "Ishihara A",
+          "name": "Ishihara A"
+        },
+        {
+          "description": "",
+          "name": "Nakajima H"
+        }
+      ],
+      "id": 27564,
+      "journal": {
+        "description": "Journal of Agricultural and Food Chemistry",
+        "name": "J Agric Food Chem"
+      },
+      "pages": "1469-1476",
+      "pubmed": {
+        "pubmedId": "24548079",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/24548079"
+      },
+      "title": "Isolation of anteiso-C17, iso-C17, iso-C16, and iso-C15 bacillomycin D from Bacillus amyloliquefaciens SD-32 and their antifungal activities against plant pathogens",
+      "volume": "62",
+      "year": 2014
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_21013",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21013,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 7026,
+      "note": "",
+      "position1": 1,
+      "position2": 8,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Bacillomycin D(iso-C15)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "NynPEsTx",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086289,
+      "lastUpdatedAt": "2026-09-05T05:07:01.378793",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)CCCCCCCCC[C@@H]1CC(=O)N[C@@H](CC(N)=O)C(=O)N[C@H](Cc2ccc(O)cc2)C(=O)N[C@H](CC(N)=O)C(=O)N2CCC[C@H]2C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@H](CO)C(=O)N[C@@H]([C@@H](C)O)C(=O)N1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=16sa3W7MMeKyNtiy4B5yfk5zOdxy2tDQn&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5052,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Bacillus amyloliquefaciens SD-32",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 29.98365,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "28.2±1.3",
+      "id": 165417,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 21013,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Botrytis cinerea MAFF 744071",
+        "name": "Botrytis cinerea MAFF 744071"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 62.73175,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "59.0±2.1",
+      "id": 165418,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 21013,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Rhizoctonia solani MAFF 305219",
+        "name": "Rhizoctonia solani MAFF 305219"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 32.429123,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "30.5±3.5",
+      "id": 165419,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 21013,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Colletotrichum acutatum NBRC 32849",
+        "name": "Colletotrichum acutatum NBRC 32849"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 30.83425,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "29.0±4.4",
+      "id": 165420,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 21013,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Penicillium expansum NBRC 5453",
+        "name": "Penicillium expansum NBRC 5453"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 46.676678,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "43.9±2.3",
+      "id": 165421,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 21013,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Fusarium oxysporum MAFF 410171",
+        "name": "Fusarium oxysporum MAFF 410171"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 42.53,
+      "activityMeasureGroup": {
+        "name": "MFC"
+      },
+      "activityMeasureValue": "MFC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">40",
+      "id": 165422,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 21013,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Pythium aphanidermatum MAFF 239200",
+        "name": "Pythium aphanidermatum MAFF 239200"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 85.06,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "80",
+      "id": 183882,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21013,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Botrytis cinerea MAFF 744071",
+        "name": "Botrytis cinerea MAFF 744071"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21170,
+      "modificationType": {
+        "description": "(R)-3-amino-13-methyltetradecanoic acid",
+        "molarMass": 0.0,
+        "name": "D-3-NH2-13-Me-C14",
+        "smiles": "N[C@](CC(O)=O)([H])CCCCCCCCCC(C)C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kLJq5JYRhlanw47Dm_ebhNDSpItu8-Zz&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_21013"
+}

@@ -1,0 +1,397 @@
+{
+  "CTerminus": {
+    "description": "Leucinal, 2-Amino-4-methyl-1-pentanal",
+    "molarMass": 0.0,
+    "name": "LEUal",
+    "pubchemCid": "133915",
+    "smiles": "N[C@H](C=O)CC(C)C",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1oGZA8vPUj838abUlnvBWvlUPR6hewWT2&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "Minimum Biofilm Inhibitory Concentration",
+        "name": "MBIC"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "7.8",
+      "id": 2348,
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 24422,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Candida albicans SC5314"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm eradication concentration",
+        "name": "MBEC50"
+      },
+      "activityMeasureValue": "MBEC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "62.5",
+      "id": 2349,
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 24422,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Candida albicans SC5314"
+      },
+      "unit": null
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Patel KD",
+          "name": "Patel KD"
+        },
+        {
+          "description": "",
+          "name": "De Zoysa GH"
+        },
+        {
+          "description": "Kanamala M",
+          "name": "Kanamala M"
+        },
+        {
+          "description": "Patel K",
+          "name": "Patel K"
+        },
+        {
+          "description": "Pilkington LI",
+          "name": "Pilkington LI"
+        },
+        {
+          "description": "Barker D",
+          "name": "Barker D"
+        },
+        {
+          "description": "Reynisson J",
+          "name": "Reynisson J"
+        },
+        {
+          "description": "",
+          "name": "Sarojini V"
+        }
+      ],
+      "id": 28798,
+      "journal": {
+        "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+        "name": "J Med Chem"
+      },
+      "pages": "334-348",
+      "pubmed": {
+        "pubmedId": "31801019",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31801019"
+      },
+      "title": "Novel Cell-Penetrating Peptide Conjugated Proteasome Inhibitors: Anticancer and Antifungal Investigations",
+      "volume": "63",
+      "year": 2020
+    }
+  ],
+  "cTerminus": {
+    "description": "Leucinal, 2-Amino-4-methyl-1-pentanal",
+    "molarMass": 0.0,
+    "name": "LEUal",
+    "pubchemCid": "133915",
+    "smiles": "N[C@H](C=O)CC(C)C",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1oGZA8vPUj838abUlnvBWvlUPR6hewWT2&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24422",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1148.37,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "12% Hemolysis",
+      "concentration": "500",
+      "id": 23586,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24422,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Mouse erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 24422,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "Tat-YLFLal",
+  "noteReference": "<p><span class=\"note\"><span class=\"note\"><span class=\"note\">Cell penetrating peptide</span></span></span></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "YGRKKRRQRRRGGGYLF",
+  "sequenceLength": 17,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7092112,
+      "lastUpdatedAt": "2026-09-05T05:07:43.408412",
+      "manuallyEdited": false,
+      "pubChemCid": "155561586",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/155561586",
+      "smiles": "CC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)NCC(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)NCC(=O)NCC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@H](C=O)CC(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=18_xZeZ6dOmqTvEbpxgkYqcu5p5pgldPn&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7092113,
+      "lastUpdatedAt": "2026-09-05T05:07:43.41125",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)NCC(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)NCC(=O)NCC(=O)NCC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@H](C=O)CC(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FDzGbxPJMPjOIFqnMSJBsf8vwGM6l_Op&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "antibioticActivity": "6.3±0.8",
+      "antibioticId": null,
+      "antibioticName": "Cisplatin",
+      "antibioticPeptideActivity": "0.58±0.03",
+      "fici": "0.33",
+      "id": 5498,
+      "peptideActivity": "4.7±0.6",
+      "peptideAntibioticActivity": "1.16±0.05",
+      "peptideId": 24422,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "antibioticActivity": "5.3±0.1",
+      "antibioticId": null,
+      "antibioticName": "Cisplatin",
+      "antibioticPeptideActivity": "0.78±0.13",
+      "fici": "0.49",
+      "id": 5499,
+      "peptideActivity": "4.7±1.6",
+      "peptideAntibioticActivity": "1.58±0.26",
+      "peptideId": 24422,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Human neuroblastoma BE(2)-C",
+        "name": "Human neuroblastoma BE(2)-C"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1.56",
+      "antibioticId": null,
+      "antibioticName": "Amphotericin B",
+      "antibioticPeptideActivity": "0.25",
+      "fici": "0.35",
+      "id": 5500,
+      "peptideActivity": "15.62",
+      "peptideAntibioticActivity": "3.12",
+      "peptideId": 24422,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Candida albicans SC5314"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 10.794678,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4.7±0.6",
+      "id": 193257,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 24422,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 10.794678,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4.7±1.6",
+      "id": 193258,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 24422,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human neuroblastoma BE(2)-C",
+        "name": "Human neuroblastoma BE(2)-C"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 35.87508,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "15.62",
+      "id": 193259,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 24422,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans SC5314"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    },
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 17526,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "P04612",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P04612"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24422"
+}

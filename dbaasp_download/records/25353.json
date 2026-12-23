@@ -1,0 +1,257 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Gorr SU",
+          "name": "Gorr SU"
+        }
+      ],
+      "id": 29803,
+      "journal": {
+        "description": "Microorganisms",
+        "name": "Microorganisms"
+      },
+      "pages": "2355",
+      "pubmed": {
+        "pubmedId": "41156814",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/41156814"
+      },
+      "title": "Targeted Modification of the Antimicrobial Peptide DGL13K Reveals a Naturally Optimized Sequence for Topical Applications",
+      "volume": "13",
+      "year": 2025
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_25353",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 500.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "8% Hemolysis",
+      "concentration": "500",
+      "id": 24532,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 25353,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 25353,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "DGL12W",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "Gkkwikkaskwl",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093751,
+      "lastUpdatedAt": "2026-09-05T05:07:55.226322",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@@H](C)[C@@H](NC(=O)[C@@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H](CCCCN)NC(=O)[C@@H](CCCCN)NC(=O)CN)C(=O)N[C@H](CCCCN)C(=O)N[C@H](CCCCN)C(=O)N[C@H](C)C(=O)N[C@H](CO)C(=O)N[C@H](CCCCN)C(=O)N[C@H](Cc1c[nH]c2ccccc12)C(=O)N[C@H](CC(C)C)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1uFBsgVM1nYybM-nklKpLmAX_KPYwyLvq&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 13.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "13",
+      "id": 201130,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "bioluminescent derivate of P. aeruginosa PAO1 Xen41",
+      "peptideId": 25353,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 917.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "917",
+      "id": 201131,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "bioluminescent derivate of S. aureus ATCC 49525 Xen36",
+      "peptideId": 25353,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 49525",
+        "name": "Staphylococcus aureus ATCC 49525"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1024.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "1024",
+      "id": 201132,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "bioluminescent derivate of P. aeruginosa PAO1 Xen41",
+      "peptideId": 25353,
+      "ph": "",
+      "reference": "1",
+      "saltType": "50% serum",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 800.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "800",
+      "id": 201133,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "bioluminescent derivate of S. aureus ATCC 49525 Xen36",
+      "peptideId": 25353,
+      "ph": "",
+      "reference": "1",
+      "saltType": "50% serum",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 49525",
+        "name": "Staphylococcus aureus ATCC 49525"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 17818,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "Q96DR5",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/Q96DR5"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_25353"
+}

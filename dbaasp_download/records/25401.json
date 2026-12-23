@@ -1,0 +1,294 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "name": "30-40% Inhibition"
+      },
+      "activityMeasureValue": "38% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "31.25-62.5",
+      "id": 2516,
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MHB with 2% glucose",
+      "peptideId": 25401,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538P"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Ma S",
+          "name": "Ma S"
+        },
+        {
+          "description": "",
+          "name": "Li S"
+        },
+        {
+          "description": "",
+          "name": "Song LD"
+        },
+        {
+          "description": "Riaz A",
+          "name": "Riaz A"
+        },
+        {
+          "description": "",
+          "name": "Huang R"
+        },
+        {
+          "description": "Zhou S",
+          "name": "Zhou S"
+        },
+        {
+          "description": "",
+          "name": "Qiu J"
+        },
+        {
+          "description": "Chu Z",
+          "name": "Chu Z"
+        },
+        {
+          "description": "",
+          "name": "He J"
+        }
+      ],
+      "id": 29853,
+      "journal": {
+        "description": "JOURNAL OF ANTIBIOTICS",
+        "name": "J Antibiot (Tokyo)"
+      },
+      "pages": "408-417",
+      "pubmed": {
+        "pubmedId": "40389716",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/40389716"
+      },
+      "title": "Isolation and synthesis of a new cyclic tetrapeptide from marine-associated Bacillus sp. and its bacterial biofilm formation inhibitory activity",
+      "volume": "78",
+      "year": 2025
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_25401",
+  "hemoliticCytotoxicActivities": [],
+  "id": 25401,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 9019,
+      "note": "",
+      "position1": 1,
+      "position2": 4,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cereusitin B",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "FXLA",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093823,
+      "lastUpdatedAt": "2026-09-05T05:07:55.802355",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@H](Cc2ccccc2)NC(=O)[C@H](C)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1La_-WidWcy6fmyd3AN3KzPbkxUj-W2Zg&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5758,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Bacillus sp. I-2",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 125.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">125",
+      "id": 201427,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538P"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 125.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">125",
+      "id": 201428,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 125.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": ">125",
+      "id": 201429,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 25401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 14053"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 25321,
+      "modificationType": {
+        "description": "trans-4-hydroxy-L-proline, (4R)-4-hydroxy-L-proline",
+        "molarMass": 0.0,
+        "name": "trans-4-Hyp",
+        "pubchemCid": "5810",
+        "smiles": "O=C(O)[C@H]1NC[C@H](O)C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1sEbdXEWkcc3Y1FaIVEl03oS5n_pcSyII&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_25401"
+}

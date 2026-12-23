@@ -1,0 +1,164 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Pérez-Picaso L",
+          "name": "Pérez-Picaso L"
+        },
+        {
+          "description": "Olivo HF",
+          "name": "Olivo HF"
+        },
+        {
+          "description": "Argotte-Ramos R",
+          "name": "Argotte-Ramos R"
+        },
+        {
+          "description": "Rodríguez-Gutiérrez M",
+          "name": "Rodríguez-Gutiérrez M"
+        },
+        {
+          "description": "Rios MY",
+          "name": "Rios MY"
+        }
+      ],
+      "id": 22501,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry Letters",
+        "name": "Bioorg Med Chem Lett"
+      },
+      "pages": "7048-7051",
+      "pubmed": {
+        "pubmedId": "23084276",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23084276"
+      },
+      "title": "Linear and cyclic dipeptides with antimalarial activity.",
+      "volume": "22",
+      "year": 2012
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18974",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18974,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6204,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(Val-Cbz-D-Orn)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "Vx",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7082690,
+      "lastUpdatedAt": "2026-09-05T05:06:36.008771",
+      "manuallyEdited": false,
+      "pubChemCid": "71454122",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/71454122",
+      "smiles": "CC(C)[C@@H]1NC(=O)[C@@H](CCCNC(=O)OCc2ccccc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Yr17d1TCx9u4IMguT26_fYEN6MMjAXUv&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.1292095,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "3.09",
+      "id": 148283,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18974,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Plasmodium berghei"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Parasite"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 17697,
+      "modificationType": {
+        "description": "Carbobenzyloxy-D-Ornithine; Benzyloxycarbonyl-D-Ornithine",
+        "molarMass": 0.0,
+        "name": "Cbz-D-Orn",
+        "pubchemCid": "7272528",
+        "smiles": "N[C@H](CCCNC(OCC1=CC=CC=C1)=O)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1WyShmGZyt7NazLd1iS6s6jtGTMWUAWMY&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18974"
+}

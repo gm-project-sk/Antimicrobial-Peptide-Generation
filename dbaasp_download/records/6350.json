@@ -1,0 +1,177 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Lee TG"
+        },
+        {
+          "description": "",
+          "name": "Maruyama S"
+        }
+      ],
+      "id": 7150,
+      "journal": {
+        "description": "BIOCHEMICAL AND BIOPHYSICAL RESEARCH COMMUNICATIONS",
+        "name": "Biochem Biophys Res Commun"
+      },
+      "pages": "604-608",
+      "pubmed": {
+        "pubmedId": "9918775",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/9918775"
+      },
+      "title": "Isolation of HIV-1 protease-inhibiting peptides from thermolysin hydrolysate of oyster proteins.",
+      "volume": "253",
+      "year": 1998
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_6350",
+  "hemoliticCytotoxicActivities": [],
+  "id": 6350,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "LLEY"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "2.09"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.70"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.22"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "14"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "73"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.71"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.56"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "180.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.58"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.87"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "LLEY",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7059036,
+      "lastUpdatedAt": "2026-09-05T05:03:54.206741",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@@H](N)CC(C)C)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1yPufhuKb3iDJRgwL5-5mLL7pOVQqoQ6t&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.736864,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 PR"
+      },
+      "activityMeasureValue": "IC50 PR",
+      "cfu": null,
+      "cfuGroup": null,
+      "concentration": "5.1",
+      "id": 44928,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of protease activity.",
+      "peptideId": 6350,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus Protease"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_6350"
+}

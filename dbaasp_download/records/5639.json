@@ -1,0 +1,284 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Subbalakshmi C"
+        },
+        {
+          "description": "",
+          "name": "Nagaraj R"
+        },
+        {
+          "description": "",
+          "name": "Sitaram N"
+        }
+      ],
+      "id": 6335,
+      "journal": {
+        "description": "Journal of Peptide Research",
+        "name": "J Pept Res"
+      },
+      "pages": "59-67",
+      "pubmed": {
+        "pubmedId": "11168889",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/11168889"
+      },
+      "title": "Biological activities of retro and diastereo analogs of a 13-residue peptide with antimicrobial and hemolytic activities.",
+      "volume": "57",
+      "year": 2001
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_5639",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 30.0,
+      "activityMeasureForLysisGroup": {
+        "name": "90-100% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "100% Hemolysis",
+      "concentration": "30",
+      "id": 4717,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 5639,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rat erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 5639,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Caltrin (Seminalplasmin) (28-40) [E5K], SPFK",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "PKLLKTFLSKWIG"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.13"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.20"
+    },
+    {
+      "name": "Net Charge",
+      "value": "3.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "11.10"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "14"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "112"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.07"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.26"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "70.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.38"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.01"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "PKLLKTFLSKWIG",
+  "sequenceLength": 13,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7057605,
+      "lastUpdatedAt": "2026-09-05T05:03:44.678117",
+      "manuallyEdited": false,
+      "pubChemCid": "132815",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/132815",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CO)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@@H]1CCCN1)[C@@H](C)O)C(=O)NCC(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1RsIsNTQZw9lOVeJLNNlCzddx7a5Wgk0T&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 7.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "7",
+      "id": 40631,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Supplementary Minimal Media [amino acids, sugar, various salts (generally provide essential elements such as Mg, N, P, and S)]",
+        "name": "SMM"
+      },
+      "note": "",
+      "peptideId": 5639,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli W160-37"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "5",
+      "id": 40632,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 5639,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 30.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "30",
+      "id": 40633,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 5639,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 5141,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P06833",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P06833"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_5639"
+}

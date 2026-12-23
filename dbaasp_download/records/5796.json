@@ -1,0 +1,303 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Mishra B"
+        },
+        {
+          "description": "",
+          "name": "Wang G"
+        }
+      ],
+      "id": 6528,
+      "journal": {
+        "description": "JOURNAL OF THE AMERICAN CHEMICAL SOCIETY",
+        "name": "J Am Chem Soc"
+      },
+      "pages": "12426-12429",
+      "pubmed": {
+        "pubmedId": "22803960",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22803960"
+      },
+      "title": "Ab initio design of potent anti-MRSA peptides based on database filtering technology.",
+      "volume": "134",
+      "year": 2012
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_5796",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 2.69958,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "2",
+      "id": 4906,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 5796,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 5796,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "DFTamP1-p",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "GLLPLLSLLGKLL"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.56"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-1.79"
+    },
+    {
+      "name": "Net Charge",
+      "value": "2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "14.00"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "12"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "84"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.72"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.33"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "20.22"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "150.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.28"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.88"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "GLLPLLSLLGKLL",
+  "sequenceLength": 13,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7057899,
+      "lastUpdatedAt": "2026-09-05T05:03:46.711513",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CO)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)CN)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1PYMXKroZ00GZVk0E-eBi9MyD-SkTNxhp&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.1056724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.56",
+      "id": 41812,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "MRSA",
+      "peptideId": 5796,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus USA 300"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.2113447,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "3.12",
+      "id": 41813,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 5796,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis 168"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 33.74475,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "25",
+      "id": 41814,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 5796,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli K-12"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 134.979,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">100",
+      "id": 41815,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 5796,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_5796"
+}

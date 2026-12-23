@@ -1,0 +1,234 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Granier C"
+        },
+        {
+          "description": "",
+          "name": "Roch P"
+        },
+        {
+          "description": "",
+          "name": "Richard V"
+        },
+        {
+          "description": "",
+          "name": "Molina F"
+        },
+        {
+          "description": "",
+          "name": "Romestand B"
+        }
+      ],
+      "id": 2395,
+      "journal": {
+        "description": "EUROPEAN JOURNAL OF BIOCHEMISTRY",
+        "name": "Eur J Biochem"
+      },
+      "pages": "2805-2813",
+      "pubmed": {
+        "pubmedId": "12823551",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/12823551"
+      },
+      "title": "Key role of the loop connecting the two beta strands of mussel defensin in its antimicrobial activity.",
+      "volume": "270",
+      "year": 2003
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_2555",
+  "hemoliticCytotoxicActivities": [],
+  "id": 2555,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 1075,
+      "note": "Not occurring DSB in natural MGD1",
+      "position1": 1,
+      "position2": 8,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Defensin MGD1 (14-22) peptide V",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "CKSIPGRCG"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.28"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.23"
+    },
+    {
+      "name": "Net Charge",
+      "value": "2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "9.27"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "30"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "134"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.05"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.29"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "110.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.68"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.09"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "CKSIPGRCG",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7052111,
+      "lastUpdatedAt": "2026-09-05T05:03:06.14216",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@H](CO)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CSSC[C@@H](C(=O)NCC(=O)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)CNC(=O)[C@@H]2CCCN2C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=11daxS1GREdN6Mfq_becaXR7zbdhGA0WO&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7052112,
+      "lastUpdatedAt": "2026-09-05T05:03:06.145784",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@H](CO)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CSSC[C@@H](C(=O)NCC(=O)O)NC(=O)[C@H](CCCN=C(N)N)NC(=O)CNC(=O)[C@@H]2CCCN2C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1SdUzs2REi5J3LhknXvbfQLhGMCmx_I0_&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 69.08625,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">75",
+      "id": 19341,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 2555,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Micrococcus luteus ATCC 4698"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 1054,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P80571",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P80571"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_2555"
+}

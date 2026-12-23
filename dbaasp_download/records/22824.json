@@ -1,0 +1,355 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Zou Z"
+        },
+        {
+          "description": "Purnawan MA",
+          "name": "Purnawan MA"
+        },
+        {
+          "description": "",
+          "name": "Wang Y"
+        },
+        {
+          "description": "Ismail BB",
+          "name": "Ismail BB"
+        },
+        {
+          "description": "",
+          "name": "Zhang X"
+        },
+        {
+          "description": "Yang Z",
+          "name": "Yang Z"
+        },
+        {
+          "description": "Guo M",
+          "name": "Guo M"
+        }
+      ],
+      "id": 27044,
+      "journal": {
+        "description": "Food Chemistry",
+        "name": "Food Chem"
+      },
+      "pages": "141261",
+      "pubmed": {
+        "pubmedId": "39321596",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/39321596"
+      },
+      "title": "A novel antimicrobial peptide WBp-1 from wheat bran: Purification, characterization and antibacterial potential against Listeria monocytogenes",
+      "volume": "463",
+      "year": 2024
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_22824",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22824,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "WBp-2",
+  "noteReference": "<p><span class=\"note\">WBp-2 was isolated from wheat bran</span></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "ISIGWRCLAGLL",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7089421,
+      "lastUpdatedAt": "2026-09-05T05:07:23.697105",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](N)C(=O)N[C@@H](CO)C(=O)N[C@H](C(=O)NCC(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CS)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1fpMbOcUfwwYbld6O68NoI1Qqtrsh2oU3&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7089422,
+      "lastUpdatedAt": "2026-09-05T05:07:23.699727",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](N)C(=O)N[C@@H](CO)C(=O)N[C@H](C(=O)NCC(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CS)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1TUGAGRg6_4rhlbIQXA8A2BELA-R_ZGt0&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "200",
+      "id": 180384,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 22824,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 8739"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "description": "Minimum Biofilm Inhibitory Concentration",
+        "name": "MBIC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 180385,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Plate count agar",
+        "name": "PCA"
+      },
+      "note": "",
+      "peptideId": 22824,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 8739"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 250.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "250",
+      "id": 180386,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 22824,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC 14028"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 180387,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Plate count agar",
+        "name": "PCA"
+      },
+      "note": "",
+      "peptideId": 22824,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC 14028"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 300.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "300",
+      "id": 180388,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 22824,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 600.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "600",
+      "id": 180389,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Plate count agar",
+        "name": "PCA"
+      },
+      "note": "",
+      "peptideId": 22824,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 250.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "250",
+      "id": 180390,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 22824,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Listeria monocytogenes ATCC 19115"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 600.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "600",
+      "id": 180391,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Plate count agar",
+        "name": "PCA"
+      },
+      "note": "",
+      "peptideId": 22824,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Listeria monocytogenes ATCC 19115"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_22824"
+}

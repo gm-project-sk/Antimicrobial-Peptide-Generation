@@ -1,0 +1,293 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Gholibeikian M",
+          "name": "Gholibeikian M"
+        },
+        {
+          "description": "Bamoniri A",
+          "name": "Bamoniri A"
+        },
+        {
+          "description": "HoushdarTehrani MH",
+          "name": "HoushdarTehrani MH"
+        },
+        {
+          "description": "Fatemeh Mirjalili BB",
+          "name": "Fatemeh Mirjalili BB"
+        },
+        {
+          "description": "Bijanzadeh HR",
+          "name": "Bijanzadeh HR"
+        }
+      ],
+      "id": 24472,
+      "journal": {
+        "description": "Chemico-Biological Interactions",
+        "name": "Chem Biol Interact"
+      },
+      "pages": "108902",
+      "pubmed": {
+        "pubmedId": "31747558",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31747558"
+      },
+      "title": "Structure-activity relationship studies of Longicalcynin A analogues, as anticancer cyclopeptides.",
+      "volume": "315",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_1759",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 100.0,
+      "activityMeasureForLysisGroup": {
+        "name": "20-30% Killing"
+      },
+      "activityMeasureForLysisValue": "24.14% Cell death",
+      "concentration": "100",
+      "id": 19748,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 1759,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human skin fibroblasts"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 1759,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Longicalycinin A linear analogue 1",
+  "noteReference": "<br>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "GYPFV"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.19"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.74"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.50"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "12"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "126"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.47"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.55"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "80.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.01"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.15"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "GYPFV",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7050650,
+      "lastUpdatedAt": "2026-09-05T05:02:56.224713",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H]1CCCN1C(=O)[C@H](Cc1ccc(O)cc1)NC(=O)CN)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1A4p-Rrf6TllWdJNOh_5WK74jzlX6Wp6S&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 9.66,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "9.66±0.0007",
+      "id": 12691,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1759,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 10.45,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10.45±0.0042",
+      "id": 162056,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1759,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human colon adenocarcinoma HT29"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "10-20% Killing"
+      },
+      "activityMeasureValue": "13.29% Cell death",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 162057,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1759,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "80-90% Killing"
+      },
+      "activityMeasureValue": "83.02% Cell death",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 162058,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1759,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human colon adenocarcinoma HT29"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Lysosomal membrane",
+      "name": "Lysosomal membrane"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_1759"
+}

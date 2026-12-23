@@ -1,0 +1,547 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Iijima R"
+        },
+        {
+          "description": "",
+          "name": "Kisugi J"
+        },
+        {
+          "description": "",
+          "name": "Yamazaki M"
+        }
+      ],
+      "id": 2898,
+      "journal": {
+        "description": "DEVELOPMENTAL AND COMPARATIVE IMMUNOLOGY",
+        "name": "Dev Comp Immunol"
+      },
+      "pages": "305-311",
+      "pubmed": {
+        "pubmedId": "12590964",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/12590964"
+      },
+      "title": "A novel antimicrobial peptide from the sea hare Dolabella auricularia.",
+      "volume": "27",
+      "year": 2003
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_3222",
+  "hemoliticCytotoxicActivities": [],
+  "id": 3222,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 1344,
+      "note": "Positions of AAs are not defined",
+      "position1": 0,
+      "position2": 0,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 1345,
+      "note": "Positions of AAs are not defined",
+      "position1": 0,
+      "position2": 0,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Dolabellanin-B2",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "SHQDCYEALHKCMASHSKPF"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.67"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.60"
+    },
+    {
+      "name": "Net Charge",
+      "value": "1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "7.68"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "19"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "96"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.02"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.27"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "20.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.85"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.09"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "SHQDCYEALHKCMASHSKPFSCSMKFHMCLQQQ",
+  "sequenceLength": 33,
+  "smiles": [],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 1238,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Dolabella auricularia",
+      "subkingdom": "Mollusca"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 20.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "20.0",
+      "id": 24635,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic medium 3",
+        "name": "AM3"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli JM109"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 40.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "40.0",
+      "id": 24636,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic medium 3",
+        "name": "AM3"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.5",
+      "id": 24637,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic medium 3",
+        "name": "AM3"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis RIMD 0225014"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 20.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "20.0",
+      "id": 24638,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic medium 3",
+        "name": "AM3"
+      },
+      "note": "Methicillin resistant S. aureus",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus IID 1677"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 40.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "40.0",
+      "id": 24639,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic medium 3",
+        "name": "AM3"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Listeria monocytogenes VIU 206"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "5.0",
+      "id": 24640,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic medium 3",
+        "name": "AM3"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Haemophilus influenzae IID 983"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "5.0",
+      "id": 24641,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic medium 3",
+        "name": "AM3"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Vibrio vulnificus RIMD 2219009"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "50-60% Inhibition"
+      },
+      "activityMeasureValue": "50% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "25",
+      "id": 24642,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato-yeast extract-dextrose agar",
+        "name": "PYDA"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida tropicalis TIMM 0313"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 35.0,
+      "activityMeasureGroup": {
+        "name": "50-60% Inhibition"
+      },
+      "activityMeasureValue": "50% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "35",
+      "id": 24644,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato-yeast extract-dextrose agar",
+        "name": "PYDA"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Saccharomyces cerevisiae A581A"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "50-60% Inhibition"
+      },
+      "activityMeasureValue": "50% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 24646,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato-yeast extract-dextrose agar",
+        "name": "PYDA"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 36232"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "20-30% Inhibition"
+      },
+      "activityMeasureValue": "20% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 24647,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic medium 3",
+        "name": "AM3"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Schizosaccharomyces pombe IFO1628"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "10-20% Inhibition"
+      },
+      "activityMeasureValue": "10% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 24648,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato-yeast extract-dextrose agar",
+        "name": "PYDA"
+      },
+      "note": "",
+      "peptideId": 3222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans TIMM 1623"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 2699,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P83376",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P83376"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_3222"
+}

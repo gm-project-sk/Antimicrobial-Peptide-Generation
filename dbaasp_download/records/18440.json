@@ -1,0 +1,332 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "Minimum Biofilm Inhibitory Concentration",
+        "name": "MBIC"
+      },
+      "activityMeasureValue": "MBIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "15.93±4.07",
+      "id": 196,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "MDR ETEC clinical isolate",
+      "peptideId": 18440,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "Minimum biofilm eradication concentration",
+        "name": "MBEC"
+      },
+      "activityMeasureValue": "MBEC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 197,
+      "medium": null,
+      "note": "MDR ETEC clinical isolate",
+      "peptideId": 18440,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Wu K-C",
+          "name": "Wu K-C"
+        },
+        {
+          "description": "Hua K-F",
+          "name": "Hua K-F"
+        },
+        {
+          "description": "Yu Y-H",
+          "name": "Yu Y-H"
+        },
+        {
+          "description": "Cheng T-H",
+          "name": "Cheng T-H"
+        },
+        {
+          "description": "Cheng T-T",
+          "name": "Cheng T-T"
+        },
+        {
+          "description": "Huang Y-K",
+          "name": "Huang Y-K"
+        },
+        {
+          "description": "Chang H-W",
+          "name": "Chang H-W"
+        },
+        {
+          "description": "Chen W-J",
+          "name": "Chen W-J"
+        }
+      ],
+      "id": 21853,
+      "journal": {
+        "description": "International Journal of Molecular Sciences",
+        "name": "Int J Mol Sci"
+      },
+      "pages": "3926",
+      "pubmed": {
+        "pubmedId": "33920239",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/33920239"
+      },
+      "title": "Antibacterial and Antibiofilm Activities of Novel Antimicrobial Peptides against Multidrug-Resistant Enterotoxigenic Escherichia Coli.",
+      "volume": "33",
+      "year": 2021
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18440",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 256.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "<5% Hemolysis",
+      "concentration": "256",
+      "id": 17348,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 18440,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureForLysisGroup": {
+        "name": "20-30% Killing"
+      },
+      "activityMeasureForLysisValue": "20% Killing",
+      "concentration": "100",
+      "id": 17351,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 18440,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "Intestinal Porcine Epithelial Cells IPEC-1",
+        "name": "Intestinal Porcine Epithelial Cells IPEC-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Killing"
+      },
+      "activityMeasureForLysisValue": "<5% Killing",
+      "concentration": "100",
+      "id": 17352,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 18440,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "Intestinal Porcine Epithelial Cells IPEC-J2",
+        "name": "Intestinal Porcine Epithelial Cells IPEC-J2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 18440,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "GW-Q4 (6-20)[Y13K], Q4-15-1",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KKFATIAKKFINKLW"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.89"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.17"
+    },
+    {
+      "name": "Net Charge",
+      "value": "6.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "14.00"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "15"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "100"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.15"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.26"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.78"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "180.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.69"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.95"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KKFATIAKKFINKLW",
+  "sequenceLength": 15,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7081840,
+      "lastUpdatedAt": "2026-09-05T05:06:29.728464",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CCCCN)[C@@H](C)O)[C@@H](C)CC)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1wg4zomxoRofBeMoaKKqqVCoQQ15VYXg6&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "4",
+      "id": 142958,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "MDR ETEC clinical isolate",
+      "peptideId": 18440,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18440"
+}

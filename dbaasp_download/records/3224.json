@@ -1,0 +1,307 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Mandal SM"
+        },
+        {
+          "description": "",
+          "name": "Dey S"
+        },
+        {
+          "description": "",
+          "name": "Mandal M"
+        },
+        {
+          "description": "",
+          "name": "Sarkar S"
+        },
+        {
+          "description": "",
+          "name": "Maria-Neto S"
+        },
+        {
+          "description": "",
+          "name": "Franco OL"
+        }
+      ],
+      "id": 2992,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "633-637",
+      "pubmed": {
+        "pubmedId": "19111587",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/19111587"
+      },
+      "title": "Identification and structural insights of three novel antimicrobial peptides isolated from green coconut water.",
+      "volume": "30",
+      "year": 2009
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_3224",
+  "hemoliticCytotoxicActivities": [],
+  "id": 3224,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Antimicrobial peptide 3, Cn-AMP3",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "YCSYTMEA"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.88"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.17"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.22"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "16"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "58"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.31"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.28"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "100.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.42"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.08"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "YCSYTMEA",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7053470,
+      "lastUpdatedAt": "2026-09-05T05:03:15.019414",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CSCC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CO)NC(=O)[C@H](CS)NC(=O)[C@@H](N)Cc1ccc(O)cc1)[C@@H](C)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](C)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1SBOjWuwQu0ioXIz5J6mbwYZHvC7aOJdY&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 1240,
+      "kingdom": {
+        "name": "Plantae"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Cocos nucifera",
+      "subkingdom": "Viridiplantae"
+    }
+  ],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 302.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "302",
+      "id": 24672,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 3224,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 257.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "257",
+      "id": 24673,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 3224,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 259.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "259",
+      "id": 24674,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 3224,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 274.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "274",
+      "id": 24675,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 3224,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 2700,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P86707",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P86707"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_3224"
+}

@@ -1,0 +1,777 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Hicks RP"
+        },
+        {
+          "description": "",
+          "name": "Abercrombie JJ"
+        },
+        {
+          "description": "",
+          "name": "Wong RK"
+        },
+        {
+          "description": "",
+          "name": "Leung KP"
+        }
+      ],
+      "id": 7754,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry",
+        "name": "Bioorg Med Chem"
+      },
+      "pages": "205-214",
+      "pubmed": {
+        "pubmedId": "23199484",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23199484"
+      },
+      "title": "Antimicrobial peptides containing unnatural amino acid exhibit potent bactericidal activity against ESKAPE pathogens.",
+      "volume": "21",
+      "year": 2013
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_6882",
+  "hemoliticCytotoxicActivities": [],
+  "id": 6882,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GFXXGKXXGFXXGKXKKK",
+  "sequenceLength": 18,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7060238,
+      "lastUpdatedAt": "2026-09-05T05:04:01.753906",
+      "manuallyEdited": false,
+      "pubChemCid": "73352745",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/73352745",
+      "smiles": "CC(=O)NCC(=O)N[C@@H](Cc1ccccc1)C(=O)N1Cc2ccccc2C[C@H]1C(=O)N1CC2CCCCC2[C@H]1C(=O)NCC(=O)N[C@@H](CCCCN)C(=O)N1Cc2ccccc2C[C@H]1C(=O)N1CC2CCCCC2[C@H]1C(=O)NCC(=O)N[C@@H](Cc1ccccc1)C(=O)N1Cc2ccccc2C[C@H]1C(=O)N1CC2CCCCC2[C@H]1C(=O)NCC(=O)N[C@@H](CCCCN)C(=O)N1Cc2ccccc2C[C@H]1C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FvA806hCSFNePG3sORDF4Yxk3wAwpF-_&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "100",
+      "id": 48229,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus UAMS-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": ">100",
+      "id": 48230,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus UAMS-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "12.5",
+      "id": 48231,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Acinetobacter baumannii WRAIR13"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "50",
+      "id": 48232,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Acinetobacter baumannii WRAIR13"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "100",
+      "id": 48233,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae BAMC 07-18"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": ">100",
+      "id": 48234,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae BAMC 07-18"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": ">100",
+      "id": 48235,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": ">100",
+      "id": 48236,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": ">100",
+      "id": 48237,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella aerogenes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": ">100",
+      "id": 48238,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella aerogenes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "25",
+      "id": 48239,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterococcus faecium MMC4"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "100",
+      "id": 48240,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterococcus faecium MMC4"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 62.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "62.5",
+      "id": 48241,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Yersinia pestis C092"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 125.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "125",
+      "id": 48242,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Brucella melitensis 16M"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 62.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "62.5",
+      "id": 48243,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Brucella abortus 2308"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.04,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "0.04",
+      "id": 48244,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Francisella tularensis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.04,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "0.04",
+      "id": 48245,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Burkholderia mallei"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.04,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "0.04",
+      "id": 48246,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6882,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Burkholderia pseudomallei"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 4899,
+      "modificationType": {
+        "description": "(3S)-1,2,3,4-Tetrahydroisoquinoline-3-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Tic",
+        "pubchemCid": "2733226",
+        "smiles": "O=C(O)[C@](NC1)([H])CC2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1aofjq4d5iJIQjF1T6dSiRFYkHW5bspCb&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 4900,
+      "modificationType": {
+        "description": "(1S)-Octahydro-1H-isoindole-1-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Oic",
+        "pubchemCid": "59915338",
+        "smiles": "O=C([C@H]1NCC2CCCCC21)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=11kJlxS_s5X_RDyFKX9nUwCeDxzQG-1Hg&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 4901,
+      "modificationType": {
+        "description": "(3S)-1,2,3,4-Tetrahydroisoquinoline-3-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Tic",
+        "pubchemCid": "2733226",
+        "smiles": "O=C(O)[C@](NC1)([H])CC2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1aofjq4d5iJIQjF1T6dSiRFYkHW5bspCb&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 4902,
+      "modificationType": {
+        "description": "(1S)-Octahydro-1H-isoindole-1-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Oic",
+        "pubchemCid": "59915338",
+        "smiles": "O=C([C@H]1NCC2CCCCC21)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=11kJlxS_s5X_RDyFKX9nUwCeDxzQG-1Hg&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 4903,
+      "modificationType": {
+        "description": "(3S)-1,2,3,4-Tetrahydroisoquinoline-3-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Tic",
+        "pubchemCid": "2733226",
+        "smiles": "O=C(O)[C@](NC1)([H])CC2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1aofjq4d5iJIQjF1T6dSiRFYkHW5bspCb&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    },
+    {
+      "beforeModification": "",
+      "id": 4904,
+      "modificationType": {
+        "description": "(1S)-Octahydro-1H-isoindole-1-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Oic",
+        "pubchemCid": "59915338",
+        "smiles": "O=C([C@H]1NCC2CCCCC21)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=11kJlxS_s5X_RDyFKX9nUwCeDxzQG-1Hg&sz=w1000"
+      },
+      "note": "",
+      "position": 12
+    },
+    {
+      "beforeModification": "",
+      "id": 4905,
+      "modificationType": {
+        "description": "(3S)-1,2,3,4-Tetrahydroisoquinoline-3-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Tic",
+        "pubchemCid": "2733226",
+        "smiles": "O=C(O)[C@](NC1)([H])CC2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1aofjq4d5iJIQjF1T6dSiRFYkHW5bspCb&sz=w1000"
+      },
+      "note": "",
+      "position": 15
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_6882"
+}

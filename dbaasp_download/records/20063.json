@@ -1,0 +1,457 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Alpha Lipoic acid, thioctic acid",
+    "molarMass": 0.0,
+    "name": "LA",
+    "pubchemCid": "864",
+    "smiles": "OC(CCCCC1SSCC1)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Y8qZShld0JeYD9mIiwtpuzfmg7t629wJ&sz=w1000"
+  },
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "name": "70-80% Inhibition"
+      },
+      "activityMeasureValue": "75% Inhibition",
+      "cfu": "1E7",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "512",
+      "id": 69,
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Inhibition of biofilm formation",
+      "peptideId": 20063,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "70-80% Inhibition"
+      },
+      "activityMeasureValue": "72% Inhibition",
+      "cfu": "1E7",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "512",
+      "id": 70,
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Inhibition of biofilm formation",
+      "peptideId": 20063,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "60-70% Inhibition"
+      },
+      "activityMeasureValue": "62% Inhibition",
+      "cfu": "1E7",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "512",
+      "id": 71,
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Inhibition of biofilm formation",
+      "peptideId": 20063,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 43300"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wang L"
+        },
+        {
+          "description": "",
+          "name": "Liu H"
+        },
+        {
+          "description": "",
+          "name": "Li X"
+        },
+        {
+          "description": "Yao C",
+          "name": "Yao C"
+        }
+      ],
+      "id": 23761,
+      "journal": {
+        "description": "Nanomaterials (Basel)",
+        "name": "Nanomaterials (Basel)"
+      },
+      "pages": "3691",
+      "pubmed": {
+        "pubmedId": "36296881",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/36296881"
+      },
+      "title": "Assessment of New Strategies to Improve the Performance of Antimicrobial Peptides",
+      "volume": "12",
+      "year": 2022
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_20063",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 512.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "9.11% Hemolysis",
+      "concentration": "512",
+      "id": 18999,
+      "ionicStrength": "",
+      "note": "for NP at 256 µg/ml 5.45% Hemolysis",
+      "peptideId": 20063,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rabbit erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 512.0,
+      "activityMeasureForLysisGroup": {
+        "name": "60-70% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "62% Cytotoxicity",
+      "concentration": "512",
+      "id": 19000,
+      "ionicStrength": "",
+      "note": "for NP at 256 µg/ml 25% cytotoxicity",
+      "peptideId": 20063,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Mouse fibroblasts L929"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 512.0,
+      "activityMeasureForLysisGroup": {
+        "name": "60-70% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "62% Cytotoxicity",
+      "concentration": "512",
+      "id": 19001,
+      "ionicStrength": "",
+      "note": "for NP at 256 µg/ml 25% cytotoxicity",
+      "peptideId": 20063,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Baby Hamster Kidney cells BHK-21"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 20063,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Alpha Lipoic acid, thioctic acid",
+    "molarMass": 0.0,
+    "name": "LA",
+    "pubchemCid": "864",
+    "smiles": "OC(CCCCC1SSCC1)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Y8qZShld0JeYD9mIiwtpuzfmg7t629wJ&sz=w1000"
+  },
+  "name": "",
+  "noteReference": "<p>Nanoparticles (NP) with sizes of 150/100 nm were formed by lipoic acid DSB crosslinking<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "RWR",
+  "sequenceLength": 3,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7084604,
+      "lastUpdatedAt": "2026-09-05T05:06:49.658801",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "N=C(N)NCCC[C@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CCCNC(=N)N)NC(=O)CCCCC1CCSS1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1LGGzDYDL46bykRNwA7iGyqTDTA_J4pZ7&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7084605,
+      "lastUpdatedAt": "2026-09-05T05:06:49.661861",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NC(N)=NCCC[C@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CCCN=C(N)N)NC(=O)CCCCC1CCSS1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1YJitHUrC4nFEgSrV47apzpGmmUoKNj6C&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "256",
+      "id": 157691,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "also at pH 8 and with 5% serum; MIC of NP is 4 µg/ml",
+      "peptideId": 20063,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 512.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "512",
+      "id": 157692,
+      "ionicStrength": "100/1/1",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MIC of NP is 8-16 µg/ml",
+      "peptideId": 20063,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl/CaC2l/MgCl2",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 512.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "512",
+      "id": 157693,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MIC of NP is 4 µg/ml",
+      "peptideId": 20063,
+      "ph": "6.8",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "256",
+      "id": 157694,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MIC of NP is 8 µg/ml",
+      "peptideId": 20063,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "128",
+      "id": 157695,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MIC of NP is 8 µg/ml",
+      "peptideId": 20063,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 10231"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "256",
+      "id": 157696,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA; MIC of NP is 16 µg/ml",
+      "peptideId": 20063,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 43300"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_20063"
+}

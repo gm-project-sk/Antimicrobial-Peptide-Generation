@@ -1,0 +1,336 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Li D"
+        },
+        {
+          "description": "Liao X",
+          "name": "Liao X"
+        },
+        {
+          "description": "",
+          "name": "Zhong S"
+        },
+        {
+          "description": "",
+          "name": "Zhao B"
+        },
+        {
+          "description": "",
+          "name": "Xu S"
+        }
+      ],
+      "id": 24214,
+      "journal": {
+        "description": "Marine Drugs",
+        "name": "Mar Drugs"
+      },
+      "pages": "158",
+      "pubmed": {
+        "pubmedId": "35323457",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/35323457"
+      },
+      "title": "Synthesis of Marine Cyclopeptide Galaxamide Analogues as Potential Anticancer Agents",
+      "volume": "20",
+      "year": 2022
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_20474",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 38.72,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureForLysisValue": "IC50",
+      "concentration": "38.72±0.67",
+      "id": 19488,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 20474,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human umbilical vein endothelial cells HUVEC"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 20474,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 6737,
+      "note": "",
+      "position1": 1,
+      "position2": 5,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Galaxamide [L1,5l;MeLeu2,4P]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "lPLPl"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.56"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-1.64"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.50"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "13"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "73"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.75"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.33"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "100.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.00"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.34"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "lPLPl",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7085353,
+      "lastUpdatedAt": "2026-09-05T05:06:54.807364",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@@H]2CCCN2C(=O)[C@@H](CC(C)C)NC(=O)[C@@H](CC(C)C)NC(=O)[C@@H]2CCCN2C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1__D_OKmWwzmGWWd6iYbEAIniNXb5z5kA&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.65,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.65±0.30",
+      "id": 160017,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20474,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.91,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.91±0.17",
+      "id": 160018,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20474,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.59,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4.59±0.27",
+      "id": 160019,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20474,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MDA-MB-231"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.69,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "5.69±0.37",
+      "id": 160020,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20474,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.96,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "5.96±0.41",
+      "id": 160021,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20474,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma A549"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Mitochondrial membrane",
+      "name": "Mitochondrial membrane"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_20474"
+}

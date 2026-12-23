@@ -1,0 +1,172 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Waheed AA"
+        },
+        {
+          "description": "",
+          "name": "Freed EO"
+        }
+      ],
+      "id": 7564,
+      "journal": {
+        "description": "ACS CHEMICAL BIOLOGY",
+        "name": "ACS Chem Biol"
+      },
+      "pages": "745-747",
+      "pubmed": {
+        "pubmedId": "19099395",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/19099395"
+      },
+      "title": "Peptide inhibitors of HIV-1 egress.",
+      "volume": "3",
+      "year": 2008
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_6724",
+  "hemoliticCytotoxicActivities": [],
+  "id": 6724,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "IYWNVSGW"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.07"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.11"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.50"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "12"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "90"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.28"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.39"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "3.40"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "80.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "2.37"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.01"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "IYWNVSGW",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7059946,
+      "lastUpdatedAt": "2026-09-05T05:03:59.727556",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](N)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CO)C(=O)NCC(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1AgylV_izDRUf4-6pR9qi1VvxYQ6wtoeQ&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 7.16919,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": null,
+      "cfuGroup": null,
+      "concentration": "7",
+      "id": 46872,
+      "ionicStrength": ".",
+      "medium": null,
+      "note": "Inhibition virus release.",
+      "peptideId": 6724,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_6724"
+}

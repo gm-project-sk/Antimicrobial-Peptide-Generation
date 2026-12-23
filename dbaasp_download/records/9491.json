@@ -1,0 +1,867 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Chaparro E"
+        },
+        {
+          "description": "",
+          "name": "da Silva PI Junior"
+        }
+      ],
+      "id": 10914,
+      "journal": {
+        "description": "International Journal of Antimicrobial Agents",
+        "name": "Int J Antimicrob Agents"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "27451089",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/27451089"
+      },
+      "title": "Lacrain: the first antimicrobial peptide from the body extract of the Brazilian centipede Scolopendra viridicornis.",
+      "volume": "",
+      "year": 2016
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_9491",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 7698,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": null
+    }
+  ],
+  "id": 9491,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Lacrain",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "RYPAVGYT"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.28"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.48"
+    },
+    {
+      "name": "Net Charge",
+      "value": "1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "9.35"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "13"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "135"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.03"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.54"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "50.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.57"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.12"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "RYPAVGYT",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7065273,
+      "lastUpdatedAt": "2026-09-05T05:04:35.021995",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)[C@H](NC(=O)[C@H](C)NC(=O)[C@@H]1CCCN1C(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H](N)CCCNC(=N)N)C(=O)NCC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](C(=O)O)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1KEgnCoT3td4Mr3aerIfAcTRePKCFKggO&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7065274,
+      "lastUpdatedAt": "2026-09-05T05:04:35.024879",
+      "manuallyEdited": false,
+      "pubChemCid": "177511897",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/177511897",
+      "smiles": "CC(C)[C@H](NC(=O)[C@H](C)NC(=O)[C@@H]1CCCN1C(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H](N)CCCN=C(N)N)C(=O)NCC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](C(=O)O)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1mRWnk7YvMWwS1510HC0iOycI1-0juT-_&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 3156,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Scolopendra viridicornis",
+      "subkingdom": "Arthropoda"
+    }
+  ],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.  N.B. Interactions with periodic self are possible given box dimensions derived from starting conformation.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "NA",
+      "id": 67696,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "Not active up to 100 µM",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus megaterium ATCC 10778"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "NA",
+      "id": 67697,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "Not active up to 100 µM",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "NA",
+      "id": 67698,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "Not active up to 100 µM",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Micrococcus luteus A270"
+      },
+      "unit": null
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67699,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "strain Boston 41501",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 11.6,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "11.6",
+      "id": 67700,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "strain Boston 41501",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67701,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Alcaligenes faecalis ATCC 8750"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67702,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Alcaligenes faecalis ATCC 8750"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67703,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Serratia marcescens ATCC 4112"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67704,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Serratia marcescens ATCC 4112"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.9,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "2.9",
+      "id": 67705,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterobacter cloacae beta-12"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.9,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "2.9",
+      "id": 67706,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterobacter cloacae beta-12"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67707,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "Salmonella serovars",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella sp."
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 11.6,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "11.6",
+      "id": 67708,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "Salmonella serovars",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella sp."
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67709,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. arizonae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67710,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. arizonae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67711,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli SBS 363"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67712,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli SBS 363"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67713,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli D31"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.8,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E3",
+      "cfuGroup": {
+        "name": "1E2 - 1E3"
+      },
+      "concentration": "5.8",
+      "id": 67714,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli D31"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "NA",
+      "id": 67715,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Not active up to 100 µM",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Beauveria bassiana"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "NA",
+      "id": 67716,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Not active up to 100 µM",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Aspergillus niger"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "NA",
+      "id": 67717,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Not active up to 100 µM",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Candida albicans MDM8"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "NA",
+      "id": 67718,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Not active up to 100 µM; commercial strain",
+      "peptideId": 9491,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Saccharomyces cerevisiae PM340"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_9491"
+}

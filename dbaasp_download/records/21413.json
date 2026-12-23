@@ -1,0 +1,523 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "50",
+      "id": 1424,
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21413,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm eradication concentration",
+        "name": "MBEC50"
+      },
+      "activityMeasureValue": "MBEC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "120",
+      "id": 1425,
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21413,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Jayasinghe JNC",
+          "name": "Jayasinghe JNC"
+        },
+        {
+          "description": "Whang I",
+          "name": "Whang I"
+        },
+        {
+          "description": "De Zoysa M",
+          "name": "De Zoysa M"
+        }
+      ],
+      "id": 25424,
+      "journal": {
+        "description": "International Journal of Molecular Sciences",
+        "name": "Int J Mol Sci"
+      },
+      "pages": "14053",
+      "pubmed": {
+        "pubmedId": "37762357",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/37762357"
+      },
+      "title": "Antifungal Efficacy of Antimicrobial Peptide Octominin II against Candida albicans.",
+      "volume": "24",
+      "year": 2023
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_21413",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 100.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "<10% Hemolysis",
+      "concentration": "100",
+      "id": 20448,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 21413,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Mouse erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 52.72,
+      "activityMeasureForLysisGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureForLysisValue": "LD50",
+      "concentration": "52.72",
+      "id": 20449,
+      "ionicStrength": "",
+      "note": "4 hpf",
+      "peptideId": 21413,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "Zebrafish embryos",
+        "name": "Zebrafish embryos"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 21413,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Chrysophsin-2 (3-20), Octominin II",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "GWLIRGAIHAGKAIHGLI"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.49"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.76"
+    },
+    {
+      "name": "Net Charge",
+      "value": "2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "11.40"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "11"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "87"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.37"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.26"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "120.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.89"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.83"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "GWLIRGAIHAGKAIHGLI",
+  "sequenceLength": 18,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7086940,
+      "lastUpdatedAt": "2026-09-05T05:07:06.127389",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@H](C)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)CNC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)CN)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1HTFNvE1gwkTqytrDMJZpSc64nTb1X-Rp&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7086941,
+      "lastUpdatedAt": "2026-09-05T05:07:06.130214",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@H](C)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)CNC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)CN)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1rXPIwmCALNGnnqE93Y8LoAROQo3qm3QE&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7086942,
+      "lastUpdatedAt": "2026-09-05T05:07:06.133184",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@H](C)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)CNC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)CN)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1pGO1A0HEnLa17RilkMNVYXoeUVkjzdXe&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7086943,
+      "lastUpdatedAt": "2026-09-05T05:07:06.13595",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@H](C)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)CNC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)CN)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1hRADOkOdOwW-t9B_X8j6oTJqJRrxLP2E&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 80.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "80",
+      "id": 169132,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21413,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 120.0,
+      "activityMeasureGroup": {
+        "name": "MFC"
+      },
+      "activityMeasureValue": "MFC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "120",
+      "id": 169133,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 21413,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 160.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "160",
+      "id": 169134,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21413,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida auris",
+        "name": "Candida auris"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MFC"
+      },
+      "activityMeasureValue": "MFC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "200",
+      "id": 169135,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 21413,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida auris",
+        "name": "Candida auris"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 55.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "55",
+      "id": 169136,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21413,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida glabrata"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MFC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 169137,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 21413,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida glabrata"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 341.45,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "341.45",
+      "id": 169138,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21413,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Murine macrophage cells RAW 264.7",
+        "name": "Murine macrophage cells RAW 264.7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 169139,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21413,
+      "ph": "3-4",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    },
+    {
+      "name": "DNA / RNA"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 16197,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P83546",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P83546"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_21413"
+}

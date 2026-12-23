@@ -1,0 +1,463 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Hitchner MA",
+          "name": "Hitchner MA"
+        },
+        {
+          "description": "Necelis MR",
+          "name": "Necelis MR"
+        },
+        {
+          "description": "Shirley D",
+          "name": "Shirley D"
+        },
+        {
+          "description": "",
+          "name": "Caputo GA"
+        }
+      ],
+      "id": 19555,
+      "journal": {
+        "description": "Probiotics and Antimicrobial Proteins",
+        "name": "Probiotics Antimicrob Proteins"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "32889698",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32889698"
+      },
+      "title": "Effect of Non-natural Hydrophobic Amino Acids on the Efficacy and Properties of the Antimicrobial Peptide C18G.",
+      "volume": "",
+      "year": 2020
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_16567",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 19.8858,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "0% Hemolysis",
+      "concentration": "10",
+      "id": 15358,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 16567,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 16567,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "C18G [L>NVA]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "AXWKKXXKKXXKSAKKXG",
+  "sequenceLength": 18,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7078216,
+      "lastUpdatedAt": "2026-09-05T05:06:05.565229",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCC[C@H](NC(=O)[C@H](C)N)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC)C(=O)N[C@@H](CCC)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC)C(=O)N[C@@H](CCC)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CO)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC)C(=O)NCC(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1GKmIMKCmwPDRq0VaYEXQ50EWuRiTGdfS&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 7.457175,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.75",
+      "id": 128045,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16567,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 7.457175,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.75",
+      "id": 128046,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 16567,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 7.457175,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.75",
+      "id": 128047,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16567,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 10145"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.7385304,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.88",
+      "id": 128048,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 16567,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli D31"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 7.457175,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.75",
+      "id": 128049,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 16567,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 10145"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.7385304,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.88",
+      "id": 128050,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16567,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli D31"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 14.91435,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "7.5",
+      "id": 128051,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16567,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 27660",
+        "name": "Staphylococcus aureus ATCC 27660"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 29.8287,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "15",
+      "id": 128052,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 16567,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 27660",
+        "name": "Staphylococcus aureus ATCC 27660"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 14945,
+      "modificationType": {
+        "description": "L-Norvaline, (S)-2-Aminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "NVA",
+        "pubchemCid": "65098",
+        "smiles": "N[C@](CCC)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FIW_vQX1VYSYPHPsO7Ap0v8tMYY6hn3g&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 14946,
+      "modificationType": {
+        "description": "L-Norvaline, (S)-2-Aminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "NVA",
+        "pubchemCid": "65098",
+        "smiles": "N[C@](CCC)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FIW_vQX1VYSYPHPsO7Ap0v8tMYY6hn3g&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 14947,
+      "modificationType": {
+        "description": "L-Norvaline, (S)-2-Aminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "NVA",
+        "pubchemCid": "65098",
+        "smiles": "N[C@](CCC)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FIW_vQX1VYSYPHPsO7Ap0v8tMYY6hn3g&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 14948,
+      "modificationType": {
+        "description": "L-Norvaline, (S)-2-Aminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "NVA",
+        "pubchemCid": "65098",
+        "smiles": "N[C@](CCC)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FIW_vQX1VYSYPHPsO7Ap0v8tMYY6hn3g&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    },
+    {
+      "beforeModification": "",
+      "id": 14949,
+      "modificationType": {
+        "description": "L-Norvaline, (S)-2-Aminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "NVA",
+        "pubchemCid": "65098",
+        "smiles": "N[C@](CCC)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FIW_vQX1VYSYPHPsO7Ap0v8tMYY6hn3g&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    },
+    {
+      "beforeModification": "",
+      "id": 14950,
+      "modificationType": {
+        "description": "L-Norvaline, (S)-2-Aminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "NVA",
+        "pubchemCid": "65098",
+        "smiles": "N[C@](CCC)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FIW_vQX1VYSYPHPsO7Ap0v8tMYY6hn3g&sz=w1000"
+      },
+      "note": "",
+      "position": 17
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_16567"
+}

@@ -1,0 +1,314 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Kim S"
+        },
+        {
+          "description": "",
+          "name": "Kim SS"
+        },
+        {
+          "description": "",
+          "name": "Lee BJ"
+        }
+      ],
+      "id": 3391,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "2050-2056",
+      "pubmed": {
+        "pubmedId": "15894405",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/15894405"
+      },
+      "title": "Correlation between the activities of alpha-helical antimicrobial peptides and hydrophobicities represented as RP HPLC retention times.",
+      "volume": "26",
+      "year": 2005
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_2535",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 100.0,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "19% Hemolysis",
+      "concentration": "100",
+      "id": 1730,
+      "ionicStrength": null,
+      "note": null,
+      "peptideId": 2535,
+      "ph": null,
+      "reference": "1",
+      "saltType": null,
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 2535,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Gaegurin-5 (1-13)[G3K,V8A,A9L,S10K,V12L], PTP7k3k10",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "FLKALFKALKKLL"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "2.17"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.97"
+    },
+    {
+      "name": "Net Charge",
+      "value": "4.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "11.15"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "14"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "87"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.23"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.33"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "230.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.13"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.88"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "FLKALFKALKKLL",
+  "sequenceLength": 13,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7052053,
+      "lastUpdatedAt": "2026-09-05T05:03:05.821377",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)Cc1ccccc1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1d9X5o0yIqfwio7sBSX-eYtt_hroTgzv4&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 9.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "9",
+      "id": 19265,
+      "ionicStrength": null,
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": null,
+      "peptideId": 2535,
+      "ph": null,
+      "reference": "1",
+      "saltType": null,
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 10.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "10",
+      "id": 19266,
+      "ionicStrength": null,
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": null,
+      "peptideId": 2535,
+      "ph": null,
+      "reference": "1",
+      "saltType": null,
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis ATCC 12228"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3",
+      "id": 19267,
+      "ionicStrength": null,
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": null,
+      "peptideId": 2535,
+      "ph": null,
+      "reference": "1",
+      "saltType": null,
+      "targetSpecies": {
+        "name": "Micrococcus luteus ATCC 4698"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "12",
+      "id": 19268,
+      "ionicStrength": null,
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": null,
+      "peptideId": 2535,
+      "ph": null,
+      "reference": "1",
+      "saltType": null,
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 7329,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P80399",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P80399"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_2535"
+}

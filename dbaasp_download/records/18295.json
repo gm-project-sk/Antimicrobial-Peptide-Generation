@@ -1,0 +1,500 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6",
+      "id": 493,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18295,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC 14028"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 494,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18295,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "Enterobacter cloacae 218R1",
+        "name": "Enterobacter cloacae 218R1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6",
+      "id": 495,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "MRSA",
+      "peptideId": 18295,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus SAP 0017"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Santana FL",
+          "name": "Santana FL"
+        },
+        {
+          "description": "",
+          "name": "Arenas I"
+        },
+        {
+          "description": "",
+          "name": "Haney EF"
+        },
+        {
+          "description": "Estrada K",
+          "name": "Estrada K"
+        },
+        {
+          "description": "Hancock REW",
+          "name": "Hancock REW"
+        },
+        {
+          "description": "",
+          "name": "Corzo G"
+        }
+      ],
+      "id": 21681,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "170549",
+      "pubmed": {
+        "pubmedId": "33865931",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/33865931"
+      },
+      "title": "Identification of a crocodylian β-defensin variant from Alligator mississippiensis with antimicrobial and antibiofilm activity.",
+      "volume": "141",
+      "year": 2021
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18295",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 17242,
+      "ionicStrength": "",
+      "note": "Not active up to 50 µg/ml",
+      "peptideId": 18295,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human bronchial epithelial cells"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 17243,
+      "ionicStrength": "",
+      "note": "Not active up to 50 µg/ml",
+      "peptideId": 18295,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human PBMC"
+      },
+      "unit": null
+    }
+  ],
+  "id": 18295,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 5851,
+      "note": "",
+      "position1": 2,
+      "position2": 32,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 5852,
+      "note": "",
+      "position1": 9,
+      "position2": 26,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 5853,
+      "note": "",
+      "position1": 16,
+      "position2": 33,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Beta defensin Am23SK",
+  "noteReference": "<p>Peptide was identified from the transcriptome analysis of the Alligator mississippiensis and synthesized.<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "SCRFSGGYCIWNWERCRSGH"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.25"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.21"
+    },
+    {
+      "name": "Net Charge",
+      "value": "6.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "9.06"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "16"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "86"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.00"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.26"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "528.58"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "30.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.21"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.05"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "SCRFSGGYCIWNWERCRSGHFLVALCPFRKRCCK",
+  "sequenceLength": 34,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7081567,
+      "lastUpdatedAt": "2026-09-05T05:06:27.919206",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc4ccccc4)NC(=O)[C@H](Cc4cnc[nH]4)NC(=O)CNC(=O)[C@H](CO)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CSSC[C@@H](C(=O)N[C@@H](CCCCN)C(=O)O)NC(=O)[C@H](CSSC[C@H](NC(=O)[C@@H](N)CO)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc4ccccc4)C(=O)N[C@@H](CO)C(=O)NCC(=O)NCC(=O)N[C@@H](Cc4ccc(O)cc4)C(=O)N2)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H]2CCCN2C3=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1iFPSRguzCUVQtLVwCiV6TWtp1fRRueUj&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7081568,
+      "lastUpdatedAt": "2026-09-05T05:06:27.92231",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc4ccccc4)NC(=O)[C@H](Cc4c[nH]cn4)NC(=O)CNC(=O)[C@H](CO)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CSSC[C@@H](C(=O)N[C@@H](CCCCN)C(=O)O)NC(=O)[C@H](CSSC[C@H](NC(=O)[C@@H](N)CO)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](Cc4ccccc4)C(=O)N[C@@H](CO)C(=O)NCC(=O)NCC(=O)N[C@@H](Cc4ccc(O)cc4)C(=O)N2)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H]2CCCN2C3=O)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1KkO5gqDDZRlkHvzur-yGNZpsiQ4SeTFc&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7081569,
+      "lastUpdatedAt": "2026-09-05T05:06:27.925293",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc4ccccc4)NC(=O)[C@H](Cc4c[nH]cn4)NC(=O)CNC(=O)[C@H](CO)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CSSC[C@@H](C(=O)N[C@@H](CCCCN)C(=O)O)NC(=O)[C@H](CSSC[C@H](NC(=O)[C@@H](N)CO)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc4ccccc4)C(=O)N[C@@H](CO)C(=O)NCC(=O)NCC(=O)N[C@@H](Cc4ccc(O)cc4)C(=O)N2)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H]2CCCN2C3=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1XZZHHGFV8oLsmyinwUprtwtTqIfkUvbX&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7081570,
+      "lastUpdatedAt": "2026-09-05T05:06:27.928085",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc4ccccc4)NC(=O)[C@H](Cc4cnc[nH]4)NC(=O)CNC(=O)[C@H](CO)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CSSC[C@@H](C(=O)N[C@@H](CCCCN)C(=O)O)NC(=O)[C@H](CSSC[C@H](NC(=O)[C@@H](N)CO)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](Cc4ccccc4)C(=O)N[C@@H](CO)C(=O)NCC(=O)NCC(=O)N[C@@H](Cc4ccc(O)cc4)C(=O)N2)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H]2CCCN2C3=O)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1wqADv7brWwIh8vWuCF9KfzlVndqVaWUo&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 141857,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "MRSA",
+      "peptideId": 18295,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus SAP 0017"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 141858,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 18295,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC 14028"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2",
+      "id": 141859,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 18295,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Acinetobacter baumannii AB5075"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 141860,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 18295,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Enterobacter cloacae 218R1",
+        "name": "Enterobacter cloacae 218R1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18295"
+}

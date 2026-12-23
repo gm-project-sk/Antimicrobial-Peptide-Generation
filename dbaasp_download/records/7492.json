@@ -1,0 +1,331 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Vila S"
+        },
+        {
+          "description": "",
+          "name": "Badosa E"
+        },
+        {
+          "description": "",
+          "name": "Montesinos E"
+        },
+        {
+          "description": "",
+          "name": "Feliu L"
+        },
+        {
+          "description": "",
+          "name": "Planas M"
+        }
+      ],
+      "id": 8483,
+      "journal": {
+        "description": "Organic & Biomolecular Chemistry",
+        "name": "Org Biomol Chem"
+      },
+      "pages": "3365-3374",
+      "pubmed": {
+        "pubmedId": "23563492",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23563492"
+      },
+      "title": "A convenient solid-phase strategy for the synthesis of antimicrobial cyclic lipopeptides.",
+      "volume": "11",
+      "year": 2013
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_7492",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 75.799,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "52% Hemolysis",
+      "concentration": "50",
+      "id": 5967,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 7492,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 227.397,
+      "activityMeasureForLysisGroup": {
+        "name": "70-80% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "78% Hemolysis",
+      "concentration": "150",
+      "id": 5968,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 7492,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 7492,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 3021,
+      "note": "",
+      "position1": 1,
+      "position2": 10,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "BPC502",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KKLKXFKKLQ",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7061410,
+      "lastUpdatedAt": "2026-09-05T05:04:09.731427",
+      "manuallyEdited": false,
+      "pubChemCid": "71665763",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/71665763",
+      "smiles": "CCCCCCCCCCCCCCCC(=O)NCCCC[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc2ccccc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1wRl16TWYxLyifXS161bfIZXBqXjFIMCS&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 75.799,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">50",
+      "id": 53474,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 7492,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Xanthomonas campestris pv. Vesicatoria 2133-2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 75.799,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">50",
+      "id": 53475,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 7492,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas syringae pv. syringae EPS 94"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 75.799,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">50",
+      "id": 53476,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 7492,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Erwinia amylovora PMV 6076"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 75.799,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">50",
+      "id": 53477,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 7492,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Fusarium oxysporum f. sp. lycopersici ATCC 201829"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 75.799,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">50",
+      "id": 53478,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 7492,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Penicillium expansum EPS 26"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 5485,
+      "modificationType": {
+        "description": "N6-hexadecanoyl-L-lysine",
+        "molarMass": 0.0,
+        "name": "Lys-C16",
+        "pubchemCid": "100425",
+        "smiles": "OC([C@](N)([H])CCCCNC(CCCCCCCCCCCCCCC)=O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1umV8RYlJK7XlCSRxx1114B9PZtpyaX9G&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_7492"
+}

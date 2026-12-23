@@ -1,0 +1,237 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Lawyer C"
+        },
+        {
+          "description": "",
+          "name": "Pai S"
+        },
+        {
+          "description": "",
+          "name": "Watabe M"
+        },
+        {
+          "description": "",
+          "name": "Borgia P"
+        },
+        {
+          "description": "",
+          "name": "Mashimo T"
+        },
+        {
+          "description": "",
+          "name": "Eagleton L"
+        },
+        {
+          "description": "",
+          "name": "Watabe K"
+        }
+      ],
+      "id": 165,
+      "journal": {
+        "description": "FEBS LETTERS",
+        "name": "FEBS Lett"
+      },
+      "pages": "95-98",
+      "pubmed": {
+        "pubmedId": "8706838",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/8706838"
+      },
+      "title": "Antimicrobial activity of a 13 amino acid tryptophan-rich peptide derived from a putative porcine precursor protein of a novel family of antibacterial peptides",
+      "volume": "390",
+      "year": 1996
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_163",
+  "hemoliticCytotoxicActivities": [],
+  "id": 163,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Tritrpticin (4-10)",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "FPWWWPF"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.75"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.04"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.50"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "13"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "90"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.23"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.50"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "50.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "2.97"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.36"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "FPWWWPF",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7047626,
+      "lastUpdatedAt": "2026-09-05T05:02:34.802408",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "N[C@@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccccc1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QoT5I8dSHDVNiKIn_u4OmoAUtZrkd7M4&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 483,
+      "ionicStrength": null,
+      "medium": {
+        "description": "GYE Medium (1% glucose, 0.5% yeast extract )",
+        "name": "GYE"
+      },
+      "note": null,
+      "peptideId": 163,
+      "ph": null,
+      "reference": "1",
+      "saltType": null,
+      "targetSpecies": {
+        "name": "Aspergillus fumigatus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1000.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">1000",
+      "id": 484,
+      "ionicStrength": null,
+      "medium": {
+        "description": "GYE Medium (1% glucose, 0.5% yeast extract )",
+        "name": "GYE"
+      },
+      "note": null,
+      "peptideId": 163,
+      "ph": null,
+      "reference": "1",
+      "saltType": null,
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 6779,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P51524",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P51524"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_163"
+}

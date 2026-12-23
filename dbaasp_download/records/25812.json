@@ -1,0 +1,856 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "name": "60-70% Inhibition"
+      },
+      "activityMeasureValue": "68.3% Inhibition",
+      "cfu": "2E7",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "37.5",
+      "id": 2632,
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Inhibition of biofilm formation",
+      "peptideId": 25812,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "40-50% Inhibition"
+      },
+      "activityMeasureValue": "47.3% Inhibition",
+      "cfu": "2E7",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "18.75",
+      "id": 2633,
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Inhibition of biofilm formation",
+      "peptideId": 25812,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus CMCC 26003"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm eradication concentration",
+        "name": "MBEC50"
+      },
+      "activityMeasureValue": "MBEC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "28.5",
+      "id": 2634,
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm eradication concentration",
+        "name": "MBEC50"
+      },
+      "activityMeasureValue": "MBEC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "9.38",
+      "id": 2635,
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus CMCC 26003"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Kong X"
+        },
+        {
+          "description": "Xu Z",
+          "name": "Xu Z"
+        },
+        {
+          "description": "",
+          "name": "Li J"
+        },
+        {
+          "description": "",
+          "name": "Liu Z"
+        },
+        {
+          "description": "",
+          "name": "Zhu Y"
+        },
+        {
+          "description": "Ye Z",
+          "name": "Ye Z"
+        },
+        {
+          "description": "",
+          "name": "Li S"
+        },
+        {
+          "description": "",
+          "name": "Zhang J"
+        },
+        {
+          "description": "Fu L",
+          "name": "Fu L"
+        },
+        {
+          "description": "",
+          "name": "Jiao X"
+        },
+        {
+          "description": "",
+          "name": "Wang Y"
+        }
+      ],
+      "id": 30306,
+      "journal": {
+        "description": "JOURNAL OF BIOLOGICAL CHEMISTRY",
+        "name": "J Biol Chem"
+      },
+      "pages": "113456",
+      "pubmed": {
+        "pubmedId": "42607887",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/42607887"
+      },
+      "title": "Bat-Derived Antimicrobial Peptide MC-CATH3 Confers Protection Against Bacterial Infections via a Potential Ferroptosis-Like Death Process",
+      "volume": "DOI: 10.1016/j.jbc.2026.113456",
+      "year": 2026
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_25812",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 319.61407,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "1.1% Hemolysis",
+      "concentration": "64",
+      "id": 25006,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 319.61407,
+      "activityMeasureForLysisGroup": {
+        "name": "LC90"
+      },
+      "activityMeasureForLysisValue": "LC90",
+      "concentration": "64",
+      "id": 25007,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human embryonic kidney HEK293 cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 25812,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cathelicidin MC-CATH3",
+  "noteReference": "MC-CATH3 induces iron-dependent oxidative stress as an antibacterial mechanism",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KLNAENLGERIKNAKKKVWEKIKSFGRRIKEFFRKPSPEGEP",
+  "sequenceLength": 42,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7094687,
+      "lastUpdatedAt": "2026-09-05T05:08:01.494138",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc1ccccc1)C(=O)NCC(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCCN)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CO)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCC(=O)O)C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)N1CCC[C@H]1C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1T1f-zCeX69iR7745Sb1vqPVSzEkeMKp_&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7094688,
+      "lastUpdatedAt": "2026-09-05T05:08:01.497336",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc1ccccc1)C(=O)NCC(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCCN)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CO)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCC(=O)O)C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)N1CCC[C@H]1C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=18W49vUsnhzYNIy8VPAzr_iNCMmb-8Cp6&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": {
+        "name": "NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/nuccore/PQ661217"
+      },
+      "gene": "",
+      "id": 5803,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Myotis chinensis",
+      "subkingdom": "Eumetazoa"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "9.38",
+      "antibioticId": 25810,
+      "antibioticName": "",
+      "antibioticPeptideActivity": "",
+      "fici": "0.25",
+      "id": 5703,
+      "peptideActivity": "4.69",
+      "peptideAntibioticActivity": "",
+      "peptideId": 25812,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Staphylococcus aureus CMCC 26003"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "9.38",
+      "antibioticId": 25811,
+      "antibioticName": "",
+      "antibioticPeptideActivity": "",
+      "fici": "0.5",
+      "id": 5704,
+      "peptideActivity": "4.69",
+      "peptideAntibioticActivity": "",
+      "peptideId": 25812,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Staphylococcus aureus CMCC 26003"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "4.69",
+      "antibioticId": 25810,
+      "antibioticName": "",
+      "antibioticPeptideActivity": "",
+      "fici": "0.5",
+      "id": 5709,
+      "peptideActivity": "4.69",
+      "peptideAntibioticActivity": "",
+      "peptideId": 25812,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "4.69",
+      "antibioticId": 25811,
+      "antibioticName": "",
+      "antibioticPeptideActivity": "",
+      "fici": "0.5",
+      "id": 5710,
+      "peptideActivity": "4.69",
+      "peptideAntibioticActivity": "",
+      "peptideId": 25812,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.34,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.34",
+      "id": 205257,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 9.38,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "9.38",
+      "id": 205258,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis CMCC 63501"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 205259,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus cereus CMCC 63301"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.69,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4.69",
+      "id": 205260,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus CMCC 26003"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 37.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "37.5",
+      "id": 205261,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Clostridium perfringens ATCC 13124"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 205262,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.69,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4.69",
+      "id": 205263,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 9.38,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "9.38",
+      "id": 205264,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 205265,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli CMCC 44102"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 9.38,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "9.38",
+      "id": 205266,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pseudomonas aeruginosa CMCC 10104"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 9.38,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "9.38",
+      "id": 205267,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Shigella flexneri ATCC 12022"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 205268,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida glabrata"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 18.75,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "18.75",
+      "id": 205269,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida albicans 08090102",
+        "name": "Candida albicans 08090102"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 319.61407,
+      "activityMeasureGroup": {
+        "name": "10-20% Cytotoxicity"
+      },
+      "activityMeasureValue": "15% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "64",
+      "id": 205270,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Murine macrophage cells RAW 264.7",
+        "name": "Murine macrophage cells RAW 264.7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 319.61407,
+      "activityMeasureGroup": {
+        "name": "LC"
+      },
+      "activityMeasureValue": "LC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "64",
+      "id": 205271,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 25812,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_25812"
+}

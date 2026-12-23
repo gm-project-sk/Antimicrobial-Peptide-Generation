@@ -1,0 +1,182 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Ramlawi S",
+          "name": "Ramlawi S"
+        },
+        {
+          "description": "Aitken A",
+          "name": "Aitken A"
+        },
+        {
+          "description": "Abusharkh S",
+          "name": "Abusharkh S"
+        },
+        {
+          "description": "McMullin DR",
+          "name": "McMullin DR"
+        },
+        {
+          "description": "Avis TJ",
+          "name": "Avis TJ"
+        }
+      ],
+      "id": 24705,
+      "journal": {
+        "description": "Natural Product Research",
+        "name": "Nat Prod Res"
+      },
+      "pages": "5715-5723",
+      "pubmed": {
+        "pubmedId": "34933636",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/34933636"
+      },
+      "title": "Arthropeptide A, an antifungal cyclic tetrapeptide from Arthrobacter psychrophenolicus isolated from disease suppressive compost.",
+      "volume": "36",
+      "year": 2022
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_20851",
+  "hemoliticCytotoxicActivities": [],
+  "id": 20851,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 6910,
+      "note": "",
+      "position1": 1,
+      "position2": 4,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Arthropeptide A",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XLPY",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086007,
+      "lastUpdatedAt": "2026-09-05T05:06:59.420938",
+      "manuallyEdited": false,
+      "pubChemCid": "170989481",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/170989481",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@@H]2CCCN2C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=10I5OM-QcCEEKzSFWC2_C0QUNxDJs1B1l&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4978,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Arthrobacter psychrophenolicus",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.5",
+      "id": 163817,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 20851,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Alternaria alternata"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Unknown",
+      "name": "Unknown"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19387,
+      "modificationType": {
+        "description": "trans-4-hydroxy-L-proline, (4R)-4-hydroxy-L-proline",
+        "molarMass": 0.0,
+        "name": "trans-4-Hyp",
+        "pubchemCid": "5810",
+        "smiles": "O=C(O)[C@H]1NC[C@H](O)C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1sEbdXEWkcc3Y1FaIVEl03oS5n_pcSyII&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_20851"
+}

@@ -1,0 +1,527 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Kapoerchan VV"
+        },
+        {
+          "description": "",
+          "name": "Knijnenburg AD"
+        },
+        {
+          "description": "",
+          "name": "Niamat M"
+        },
+        {
+          "description": "",
+          "name": "Spalburg E"
+        },
+        {
+          "description": "",
+          "name": "de Neeling AJ"
+        },
+        {
+          "description": "",
+          "name": "Nibbering PH"
+        },
+        {
+          "description": "",
+          "name": "Mars-Groenendijk RH"
+        },
+        {
+          "description": "",
+          "name": "Noort D"
+        },
+        {
+          "description": "",
+          "name": "Otero JM"
+        },
+        {
+          "description": "",
+          "name": "Llamas-Saiz AL"
+        },
+        {
+          "description": "",
+          "name": "van Raaij MJ"
+        },
+        {
+          "description": "",
+          "name": "van der Marel GA"
+        },
+        {
+          "description": "",
+          "name": "Overkleeft HS"
+        },
+        {
+          "description": "",
+          "name": "Overhand M"
+        }
+      ],
+      "id": 5386,
+      "journal": {
+        "description": "Chemistry - A European Journal",
+        "name": "Chemistry"
+      },
+      "pages": "12174-12181",
+      "pubmed": {
+        "pubmedId": "20848624",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/20848624"
+      },
+      "title": "An adamantyl amino acid containing gramicidin S analogue with broad spectrum antibacterial activity and reduced hemolytic activity.",
+      "volume": "16",
+      "year": 2010
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_4886",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 11.536702,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "7.55±1.10",
+      "id": 3778,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 4886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 4886,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 2005,
+      "note": "",
+      "position1": 1,
+      "position2": 10,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Gramicidin S-6",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "fPXXXfPXXX",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7056193,
+      "lastUpdatedAt": "2026-09-05T05:03:34.871497",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCCC[C@@H]1NC(=O)[C@H](C23C[C@H]4C[C@@H](C2)C[C@@H](C3)C4)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CC23C[C@H]4C[C@@H](C2)C[C@@H](C3)C4)NC(=O)[C@H](CCCN)NC(=O)[C@H](C23C[C@H]4C[C@@H](C2)C[C@@H](C3)C4)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CC23C[C@H]4C[C@@H](C2)C[C@@H](C3)C4)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=16Vwjyn_Dtg_WXS0OuvJRJqg-CdwXbQTE&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">64",
+      "id": 34803,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 4886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">64",
+      "id": 34804,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 4886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis ATCC 12228"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">64",
+      "id": 34805,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 4886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">64",
+      "id": 34806,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 4886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus cereus ATCC 11778"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">64",
+      "id": 34807,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 4886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">64",
+      "id": 34808,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 4886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">64",
+      "id": 34809,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 4886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Proteus mirabilis 1190901236"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">64",
+      "id": 34810,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 4886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterobacter cloacae 1190900252"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">64",
+      "id": 34811,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 4886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae 1190901525"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 3122,
+      "modificationType": {
+        "description": "(S)-adamantyl-L-glycine",
+        "molarMass": 0.0,
+        "name": "AdaGly",
+        "pubchemCid": "759427",
+        "smiles": "N[C@H](C(O)=O)C(C1)(C2)C[C@@H]3C[C@H]2C[C@H]1C3",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1yt6s4AUT5O9n3JYtGb12GQz-zJxAsY5c&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 3123,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 3124,
+      "modificationType": {
+        "description": "Adamantyl-L-alanine",
+        "molarMass": 0.0,
+        "name": "Ada-Ala",
+        "pubchemCid": "909766",
+        "smiles": "N[C@@](C(O)=O)([H])CC(C1)(C2)C[C@H]3C[C@@H]2C[C@@H]1C3",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1XoCR13wLRkh-sEBNg-Eir7NBYqESOklY&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 3125,
+      "modificationType": {
+        "description": "(S)-adamantyl-L-glycine",
+        "molarMass": 0.0,
+        "name": "AdaGly",
+        "pubchemCid": "759427",
+        "smiles": "N[C@H](C(O)=O)C(C1)(C2)C[C@@H]3C[C@H]2C[C@H]1C3",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1yt6s4AUT5O9n3JYtGb12GQz-zJxAsY5c&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 3126,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    },
+    {
+      "beforeModification": "",
+      "id": 3127,
+      "modificationType": {
+        "description": "Adamantyl-L-alanine",
+        "molarMass": 0.0,
+        "name": "Ada-Ala",
+        "pubchemCid": "909766",
+        "smiles": "N[C@@](C(O)=O)([H])CC(C1)(C2)C[C@H]3C[C@@H]2C[C@@H]1C3",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1XoCR13wLRkh-sEBNg-Eir7NBYqESOklY&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_4886"
+}

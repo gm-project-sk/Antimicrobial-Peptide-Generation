@@ -1,0 +1,475 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Kuczer M",
+          "name": "Kuczer M"
+        },
+        {
+          "description": "Majewska A",
+          "name": "Majewska A"
+        },
+        {
+          "description": "Zahorska R",
+          "name": "Zahorska R"
+        }
+      ],
+      "id": 18272,
+      "journal": {
+        "description": "Chemical Biology & Drug Design",
+        "name": "Chem Biol Drug Des"
+      },
+      "pages": "302–309",
+      "pubmed": {
+        "pubmedId": "22883213",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22883213"
+      },
+      "title": "New alloferon analogues: synthesis and antiviral properties.",
+      "volume": "81",
+      "year": 2013
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_15536",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 14090,
+      "ionicStrength": "",
+      "note": "Not active up to 826 µM",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Vero cells"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 14091,
+      "ionicStrength": "",
+      "note": "Not active up to 826 µM",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "Monkey kidney epithelial cells LLC-MK2",
+        "name": "Monkey kidney epithelial cells LLC-MK2"
+      },
+      "unit": null
+    }
+  ],
+  "id": 15536,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Alloferon (9-13)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "HGVHG"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.80"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.60"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "7.67"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "30"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "106"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.06"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.58"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "100.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.58"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.79"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "HGVHG",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || You can find the tautomers' structures on the Help page.",
+      "id": 7076386,
+      "lastUpdatedAt": "2026-09-05T05:05:52.532725",
+      "manuallyEdited": false,
+      "pubChemCid": "71520007",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/71520007",
+      "smiles": "CC(C)[C@H](NC(=O)CNC(=O)[C@@H](N)Cc1cnc[nH]1)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)NCC(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1rGXk9mbXR3ORxHDcm_0J0qFuWxZ9wVb8&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || You can find the tautomers' structures on the Help page.",
+      "id": 7076387,
+      "lastUpdatedAt": "2026-09-05T05:05:52.535555",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)[C@H](NC(=O)CNC(=O)[C@@H](N)Cc1c[nH]cn1)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)NCC(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1rkWNBGyaCxqdi2AX6Wwwh3nR-J0Eofxf&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 120016,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "Not active up to 826 µM",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human epidermoid cancer Hep2"
+      },
+      "unit": null
+    },
+    {
+      "activity": 202.21199,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 REP"
+      },
+      "activityMeasureValue": "IC50 REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "400",
+      "id": 120017,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "Clinical strain; in Vero cells",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Herpes simplex virus-1",
+        "name": "HSV-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 151.659,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 REP"
+      },
+      "activityMeasureValue": "IC50 REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "300",
+      "id": 120018,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "In Vero cells",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Herpes simplex virus 1 McIntyre strain",
+        "name": "HSV-1 McIntyre strain"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 120019,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "Not active up to 1200 µM; clinical strain; in HEp-2 cells",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Herpes simplex virus-1",
+        "name": "HSV-1"
+      },
+      "unit": null
+    },
+    {
+      "activity": 141.5484,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 REP"
+      },
+      "activityMeasureValue": "IC50 REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "280",
+      "id": 120020,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "in HEp-2 cells",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Herpes simplex virus 1 McIntyre strain",
+        "name": "HSV-1 McIntyre strain"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 146.6037,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 REP"
+      },
+      "activityMeasureValue": "IC50 REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "290",
+      "id": 120021,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "Clinical strain; in LLC-MK2 cells",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Coxsackie virus B2",
+        "name": "Coxsackie virus B2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 90.9954,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 REP"
+      },
+      "activityMeasureValue": "IC50 REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "180",
+      "id": 120022,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "In LLC-MK2 cells",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Coxsackie virus 971 PT  B2 ",
+        "name": "Coxsackie virus 971 PT  B2 "
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 176.9355,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 REP"
+      },
+      "activityMeasureValue": "IC50 REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "350",
+      "id": 120023,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "Clinical strain; in  HEp-2 cells",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Coxsackie virus B2",
+        "name": "Coxsackie virus B2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 176.9355,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 REP"
+      },
+      "activityMeasureValue": "IC50 REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "350",
+      "id": 120024,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "in HEp-2 cells",
+      "peptideId": 15536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Coxsackie virus 971 PT  B2 ",
+        "name": "Coxsackie virus 971 PT  B2 "
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus replication"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 12770,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P83412",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P83412"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15536"
+}

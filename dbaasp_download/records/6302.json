@@ -1,0 +1,409 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Tamaki M"
+        },
+        {
+          "description": "",
+          "name": "Takanashi K"
+        },
+        {
+          "description": "",
+          "name": "Harada T"
+        },
+        {
+          "description": "",
+          "name": "Fujinuma K"
+        },
+        {
+          "description": "",
+          "name": "Shindo M"
+        },
+        {
+          "description": "",
+          "name": "Kimura M"
+        },
+        {
+          "description": "",
+          "name": "Uchida Y"
+        }
+      ],
+      "id": 7097,
+      "journal": {
+        "description": "Chemical & Pharmaceutical Bulletin (Tokyo)",
+        "name": "Chem Pharm Bull (Tokyo)"
+      },
+      "pages": "1481-1484",
+      "pubmed": {
+        "pubmedId": "22130370",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22130370"
+      },
+      "title": "Novel cycloundecapeptides related to gramicidin S with both high antibiotic activity and low hemolytic activity.",
+      "volume": "59",
+      "year": 2011
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_6302",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 63.681,
+      "activityMeasureForLysisGroup": {
+        "name": "40-50% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "40% Hemolysis",
+      "concentration": "50",
+      "id": 5180,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 6302,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 127.362,
+      "activityMeasureForLysisGroup": {
+        "name": "60-70% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "60% Hemolysis",
+      "concentration": "100",
+      "id": 5181,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 6302,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 6302,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 2736,
+      "note": "",
+      "position1": 1,
+      "position2": 11,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Gramicidin S ORN5",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "VXLfXPVXLfP",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7058933,
+      "lastUpdatedAt": "2026-09-05T05:03:53.537271",
+      "manuallyEdited": false,
+      "pubChemCid": "56833903",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/56833903",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](CCCN)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCN)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CCCN2C(=O)[C@H](CCCN)NC(=O)[C@@H](Cc2ccccc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1IPkWDNGBBmpS0eqGdfFV057iQlDClruq&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 44670,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6302,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis NBRC 3513"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 44671,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6302,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus megaterium ATCC 19213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 44672,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6302,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus epidermidis NBRC 12933"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 44673,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6302,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus NBRC 12732"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "12.5",
+      "id": 44674,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6302,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pseudomonas aeruginosa NBRC 3080"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 44675,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6302,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli NBRC 12734"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 4079,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 4081,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 4082,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_6302"
+}

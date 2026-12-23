@@ -1,0 +1,366 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Du Q"
+        },
+        {
+          "description": "",
+          "name": "Chan LY"
+        },
+        {
+          "description": "Gilding EK",
+          "name": "Gilding EK"
+        },
+        {
+          "description": "",
+          "name": "Henriques ST"
+        },
+        {
+          "description": "Condon ND",
+          "name": "Condon ND"
+        },
+        {
+          "description": "Ravipati AS",
+          "name": "Ravipati AS"
+        },
+        {
+          "description": "Kaas Q",
+          "name": "Kaas Q"
+        },
+        {
+          "description": "",
+          "name": "Huang YH"
+        },
+        {
+          "description": "",
+          "name": "Craik DJ"
+        }
+      ],
+      "id": 28581,
+      "journal": {
+        "description": "JOURNAL OF BIOLOGICAL CHEMISTRY",
+        "name": "J Biol Chem"
+      },
+      "pages": "10911-10925",
+      "pubmed": {
+        "pubmedId": "32414842",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32414842"
+      },
+      "title": "Discovery and mechanistic studies of cytotoxic cyclotides from the medicinal herb Hybanthus enneaspermus",
+      "volume": "295",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_24221",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1.9733918,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "50% Cytotoxicity",
+      "concentration": "0.62±0.01",
+      "id": 23360,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24221,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human umbilical vein endothelial cells HUVEC"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 78.171776,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "24.56±2.16",
+      "id": 23361,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24221,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 24221,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 8653,
+      "note": "",
+      "position1": 1,
+      "position2": 30,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 8654,
+      "note": "",
+      "position1": 4,
+      "position2": 20,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 8655,
+      "note": "",
+      "position1": 8,
+      "position2": 22,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 8656,
+      "note": "",
+      "position1": 13,
+      "position2": 27,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclotide hyen-D",
+  "noteReference": "<p><br></p>",
+  "opms": [
+    {
+      "name": "9465",
+      "opmUrl": "https://opm.phar.umich.edu/proteins/9465"
+    }
+  ],
+  "pdbs": [
+    {
+      "name": "7RN3",
+      "pdbFileUrl": "http://files.rcsb.org/view/7RN3.pdb",
+      "pdbUrl": "https://www.rcsb.org/structure/7RN3"
+    }
+  ],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GFPCGESCVYIPCFTAAIGCSCKSKVCYKN",
+  "sequenceLength": 30,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7091741,
+      "lastUpdatedAt": "2026-09-05T05:07:40.827313",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CO)NC(=O)[C@H](CCCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CSSC[C@H](NC(=O)CNC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@H](Cc1ccccc1)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1I8efcwMXRAAqW8ozKGnH53jxnKzYgLvr&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5703,
+      "kingdom": {
+        "name": "Plantae"
+      },
+      "locus": null,
+      "note": "syn. Hybanthus enneaspermus",
+      "plasmid": null,
+      "source": "Pigea enneasperma",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.6551027,
+      "activityMeasureGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureValue": "50% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.52±0.03",
+      "id": 191406,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 24221,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human myelogenous leukemia K562",
+        "name": "Human myelogenous leukemia K562"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.8009431,
+      "activityMeasureGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureValue": "50% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.88±0.05",
+      "id": 191407,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 24221,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.3871675,
+      "activityMeasureGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureValue": "50% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.75±0.05",
+      "id": 191408,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 24221,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 17409,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "C0HLN8",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/C0HLN8"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_24221"
+}

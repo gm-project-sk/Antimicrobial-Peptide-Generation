@@ -1,0 +1,264 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Radzishevsky IS"
+        },
+        {
+          "description": "",
+          "name": "Rotem S"
+        },
+        {
+          "description": "",
+          "name": "Zaknoon F"
+        },
+        {
+          "description": "",
+          "name": "Gaidukov L"
+        },
+        {
+          "description": "",
+          "name": "Dagan A"
+        },
+        {
+          "description": "",
+          "name": "Mor A"
+        }
+      ],
+      "id": 7883,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "2412-2420",
+      "pubmed": {
+        "pubmedId": "15917541",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/15917541"
+      },
+      "title": "Effects of acyl versus aminoacyl conjugation on the properties of antimicrobial peptides.",
+      "volume": "49",
+      "year": 2005
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_7002",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 151.50099,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": ">100",
+      "id": 5638,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 7002,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 7002,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "NC4- Dermaseptin S4 (1-13)[M4K] -AMD",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XALWKTLLKKVLKA",
+  "sequenceLength": 14,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7060463,
+      "lastUpdatedAt": "2026-09-05T05:04:03.355228",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)CCCN)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](C)C(N)=O)C(C)C)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1bEzfNImkb6dqzX-UXU8U3rsfGd35Z2Vc&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 9.468812,
+      "activityMeasureGroup": {
+        "name": "LC"
+      },
+      "activityMeasureValue": "LC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 49142,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 7002,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Leishmania major (promastigote)"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 75.750496,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "50",
+      "id": 49143,
+      "ionicStrength": "",
+      "medium": {
+        "description": "16 g/liter trypton, 10 g/liter yeast extract, 5 g/liter NaCl, pH 7.4",
+        "name": "2xty"
+      },
+      "note": "",
+      "peptideId": 7002,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus B38302"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 18.937624,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "12.5",
+      "id": 49144,
+      "ionicStrength": "",
+      "medium": {
+        "description": "16 g/liter trypton, 10 g/liter yeast extract, 5 g/liter NaCl, pH 7.4",
+        "name": "2xty"
+      },
+      "note": "",
+      "peptideId": 7002,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli U16318"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Parasite"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 6074,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P80280",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P80280"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21407,
+      "modificationType": {
+        "description": "Gamma-aminobutyric acid, 4-aminobutyric acid",
+        "molarMass": 0.0,
+        "name": "GABA",
+        "pubchemCid": "119",
+        "smiles": "O=C(O)CCCN",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1tDnryVIOiPppk-BPWoa3RdDB0Y5bqXk2&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_7002"
+}

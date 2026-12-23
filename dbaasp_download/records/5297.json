@@ -1,0 +1,493 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Lee DL"
+        },
+        {
+          "description": "",
+          "name": "Hodges RS"
+        }
+      ],
+      "id": 5886,
+      "journal": {
+        "description": "BIOPOLYMERS",
+        "name": "Biopolymers"
+      },
+      "pages": "28-48",
+      "pubmed": {
+        "pubmedId": "12712499",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/12712499"
+      },
+      "title": "Structure-activity relationships of de novo designed cyclic antimicrobial peptides based on gramicidin S.",
+      "volume": "71",
+      "year": 2003
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_5297",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 150.0,
+      "activityMeasureForLysisGroup": {
+        "name": "90-100% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "100% Hemolysis",
+      "concentration": ">150",
+      "id": 4275,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 5297,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 2267,
+      "note": "",
+      "position1": 1,
+      "position2": 8,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "GS8",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "VKyPKLyP"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.19"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.70"
+    },
+    {
+      "name": "Net Charge",
+      "value": "2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.01"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "18"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "105"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.23"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.40"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "50.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "2.18"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.29"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "VKyPKLyP",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7056958,
+      "lastUpdatedAt": "2026-09-05T05:03:40.216063",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2ccc(O)cc2)NC(=O)[C@H](CCCCN)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2ccc(O)cc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=13OHRnUQrl-3_6UVCrkaQ0yi6FAh12QZp&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38145,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa H187"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38146,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa H188"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38147,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli UB1005"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38148,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli DC2"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38149,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Salmonella typhimurium C587"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38150,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Salmonella typhimurium C610"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38151,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus SAP 0017"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38152,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus K147"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38153,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38154,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38155,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 38156,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 150 micro g/ml",
+      "peptideId": 5297,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Corynebacterium xerosis"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_5297"
+}

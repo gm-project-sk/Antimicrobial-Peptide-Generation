@@ -1,0 +1,428 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Strandberg E"
+        },
+        {
+          "description": "Tiltak D",
+          "name": "Tiltak D"
+        },
+        {
+          "description": "Ieronimo M",
+          "name": "Ieronimo M"
+        },
+        {
+          "description": "Kanithasen N",
+          "name": "Kanithasen N"
+        },
+        {
+          "description": "",
+          "name": "Wadhwani P"
+        },
+        {
+          "description": "",
+          "name": "Ulrich AS"
+        }
+      ],
+      "id": 16744,
+      "journal": {
+        "description": "Pure and Applied Chemistry",
+        "name": "Pure Appl Chem"
+      },
+      "pages": "717–728",
+      "pubmed": {
+        "pubmedId": "",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/"
+      },
+      "title": "Influence of C-terminal amidation on the antimicrobial and hemolytic activities of cationic a-helical peptides",
+      "volume": "79",
+      "year": 2007
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_14202",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 32.0,
+      "activityMeasureForLysisGroup": {
+        "name": "80-90% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "86% Hemolysis",
+      "concentration": "32",
+      "id": 12977,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 14202,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1024.0,
+      "activityMeasureForLysisGroup": {
+        "name": "90-100% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "100% Hemolysis",
+      "concentration": "64-1024",
+      "id": 12978,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 14202,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 14202,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "MAP-OH",
+  "noteReference": "<p><span class=\"note\">Cell penetrating peptide</span></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KLALKLALKALKAALKLA"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.42"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.99"
+    },
+    {
+      "name": "Net Charge",
+      "value": "5.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "11.27"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "11"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "96"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.27"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.15"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "260.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.02"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.86"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KLALKLALKALKAALKLA",
+  "sequenceLength": 18,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7074016,
+      "lastUpdatedAt": "2026-09-05T05:05:35.579752",
+      "manuallyEdited": false,
+      "pubChemCid": "9964034",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/9964034",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1BAzIVBf5Qcy5gfE--MPsviDqhCmmb_ci&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 112092,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 14202,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli DSM 1103"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 112093,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 14202,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 112094,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 14202,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Acinetobacter hebeiensis DSM 586",
+        "name": "Acinetobacter hebeiensis DSM 586"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 112095,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 14202,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis ATCC 6633"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 112096,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 14202,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Micrococcus luteus DSM 1790"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 112097,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 14202,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus DSM 1104"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 112098,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 14202,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Kocuria rhizophila DSM 348"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_14202"
+}

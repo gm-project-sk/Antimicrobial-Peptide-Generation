@@ -1,0 +1,272 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "McClean S"
+        },
+        {
+          "description": "Beggs LB",
+          "name": "Beggs LB"
+        },
+        {
+          "description": "Welch RW",
+          "name": "Welch RW"
+        }
+      ],
+      "id": 14748,
+      "journal": {
+        "description": "Food Chemistry",
+        "name": "Food Chem"
+      },
+      "pages": "443-447",
+      "pubmed": {
+        "pubmedId": "24176365",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/24176365"
+      },
+      "title": "Antimicrobial activity of antihypertensive food-derived peptides and selected alanine analogues.",
+      "volume": "146",
+      "year": 2014
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_12560",
+  "hemoliticCytotoxicActivities": [],
+  "id": 12560,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "AGTAVFK"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.27"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.80"
+    },
+    {
+      "name": "Net Charge",
+      "value": "1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.18"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "8"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "41"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.35"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.55"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "14.28"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "160.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.52"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.89"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "AGTAVFK",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7071025,
+      "lastUpdatedAt": "2026-09-05T05:05:14.601937",
+      "manuallyEdited": false,
+      "pubChemCid": "102228989",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/102228989",
+      "smiles": "CC(C)[C@H](NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](C)N)[C@@H](C)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1IoOhIe5ZbzynCOmqEVDzLyH0b6agFMER&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 74.23981,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "107",
+      "id": 96360,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient agar",
+        "name": "NA"
+      },
+      "note": "",
+      "peptideId": 12560,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 11775"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 74.23981,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "107",
+      "id": 96361,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient agar",
+        "name": "NA"
+      },
+      "note": "",
+      "peptideId": 12560,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 12600"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 668.15826,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">963",
+      "id": 96362,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient agar",
+        "name": "NA"
+      },
+      "note": "",
+      "peptideId": 12560,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Micrococcus luteus ATCC 49732"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 222.71942,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "321",
+      "id": 96363,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Malt extract agar",
+        "name": "MEA"
+      },
+      "note": "",
+      "peptideId": 12560,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 14053"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_12560"
+}

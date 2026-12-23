@@ -1,0 +1,292 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Sermkaew N",
+          "name": "Sermkaew N"
+        },
+        {
+          "description": "Atipairin A",
+          "name": "Atipairin A"
+        },
+        {
+          "description": "Krobthong S",
+          "name": "Krobthong S"
+        },
+        {
+          "description": "Aonbangkhen C",
+          "name": "Aonbangkhen C"
+        },
+        {
+          "description": "Yingchutrakul Y",
+          "name": "Yingchutrakul Y"
+        },
+        {
+          "description": "Uchiyama J",
+          "name": "Uchiyama J"
+        },
+        {
+          "description": "Songnaka N",
+          "name": "Songnaka N"
+        }
+      ],
+      "id": 27004,
+      "journal": {
+        "description": "Antibiotics (Basel)",
+        "name": "Antibiotics (Basel)"
+      },
+      "pages": "846",
+      "pubmed": {
+        "pubmedId": "",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/"
+      },
+      "title": "Unveiling a New Antimicrobial Peptide with Efficacy against P. aeruginosa and K. pneumoniae from Mangrove-Derived Paenibacillus thiaminolyticus NNS5-6 and Genomic Analysis.",
+      "volume": "13",
+      "year": 2024
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_22788",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22788,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "NNS5-6 AMP",
+  "noteReference": "<p>Peptide is stable against proteolytic enzymes, pH (1.2–14), surfactants, and temperatures up to 40◦C for 12 h<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "VKGDGGPGTVYTM",
+  "sequenceLength": 13,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7089361,
+      "lastUpdatedAt": "2026-09-05T05:07:23.261363",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CSCC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@@H]1CCCN1C(=O)CNC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)CNC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)C(C)C)[C@@H](C)O)C(C)C)[C@@H](C)O)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1fDs74d2YkBWpo9rp9vhUYr-7nS7p9TAP&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5574,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Paenibacillus thiaminolyticus NNS5-6",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 179993,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 22788,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Pseudomonas aeruginosa TISTR 357",
+        "name": "Pseudomonas aeruginosa TISTR 357"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 179994,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 22788,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Pseudomonas aeruginosa TISTR 357",
+        "name": "Pseudomonas aeruginosa TISTR 357"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 179995,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 22788,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Klebsiella pneumoniae TISTR 1383",
+        "name": "Klebsiella pneumoniae TISTR 1383"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8",
+      "id": 179996,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 22788,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Klebsiella pneumoniae TISTR 1383",
+        "name": "Klebsiella pneumoniae TISTR 1383"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 179997,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "Not active",
+      "peptideId": 22788,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus TISTR 517",
+        "name": "Staphylococcus aureus TISTR 517"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 179998,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "MRSA clinical isolate 2468",
+      "peptideId": 22788,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_22788"
+}

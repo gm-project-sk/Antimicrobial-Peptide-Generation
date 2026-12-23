@@ -1,0 +1,246 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Ismail NO",
+          "name": "Ismail NO"
+        },
+        {
+          "description": "Odendaal C",
+          "name": "Odendaal C"
+        },
+        {
+          "description": "Serem JC",
+          "name": "Serem JC"
+        },
+        {
+          "description": "",
+          "name": "Strömstedt AA"
+        },
+        {
+          "description": "",
+          "name": "Bester MJ"
+        },
+        {
+          "description": "",
+          "name": "Sayed Y"
+        },
+        {
+          "description": "Neitz AWH",
+          "name": "Neitz AWH"
+        },
+        {
+          "description": "Gaspar ARM",
+          "name": "Gaspar ARM"
+        }
+      ],
+      "id": 17180,
+      "journal": {
+        "description": "JOURNAL OF PEPTIDE SCIENCE",
+        "name": "J Pept Sci"
+      },
+      "pages": "e3223",
+      "pubmed": {
+        "pubmedId": "31713951",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31713951"
+      },
+      "title": "Antimicrobial Function of Short Amidated Peptide Fragments From the Tick-Derived OsDef2 Defensin.",
+      "volume": "25",
+      "year": 2019
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_14578",
+  "hemoliticCytotoxicActivities": [],
+  "id": 14578,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "OsDef2 (22-31)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KGGYCKGAFK"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.75"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.71"
+    },
+    {
+      "name": "Net Charge",
+      "value": "3.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.09"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "18"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "120"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.28"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.47"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "70.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.61"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.83"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KGGYCKGAFK",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7074725,
+      "lastUpdatedAt": "2026-09-05T05:05:40.479245",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "C[C@H](NC(=O)CNC(=O)[C@H](CCCCN)NC(=O)[C@H](CS)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)CNC(=O)CNC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=13GCIJo6ehOrmqlbL6tQ4pB39Kw6-z7sN&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 120.0,
+      "activityMeasureGroup": {
+        "name": "LC"
+      },
+      "activityMeasureValue": "LC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">120",
+      "id": 114635,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 14578,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis ATCC 13933"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 120.0,
+      "activityMeasureGroup": {
+        "name": "LC"
+      },
+      "activityMeasureValue": "LC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">120",
+      "id": 114644,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 14578,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli ATCC 700928"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 16587,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P0DV61",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P0DV61"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_14578"
+}

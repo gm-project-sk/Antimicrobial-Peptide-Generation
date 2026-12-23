@@ -1,0 +1,474 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Luo M"
+        },
+        {
+          "description": "Zang R",
+          "name": "Zang R"
+        },
+        {
+          "description": "",
+          "name": "Wang X"
+        },
+        {
+          "description": "",
+          "name": "Chen Z"
+        },
+        {
+          "description": "",
+          "name": "Song X"
+        },
+        {
+          "description": "Huang H",
+          "name": "Huang H"
+        }
+      ],
+      "id": 26291,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "2594-2600",
+      "pubmed": {
+        "pubmedId": "31503476",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31503476"
+      },
+      "title": "Natural Hydroxamate-Containing Siderophore Acremonpeptides A-D and an Aluminum Complex of Acremonpeptide D from the Marine-Derived Acremonium persicinum SCSIO 115",
+      "volume": "82",
+      "year": 2019
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_22173",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22173,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 7905,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Acremonpeptide A",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXXSLF",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7088276,
+      "lastUpdatedAt": "2026-09-05T05:07:15.545983",
+      "manuallyEdited": false,
+      "pubChemCid": "145721238",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/145721238",
+      "smiles": "CC(=O)N(O)CCC[C@@H]1NC(=O)[C@H](CCCN(O)C(C)=O)NC(=O)[C@H](CCCN(O)C(C)=O)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CO)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UUCTmWltfapm-KJBUG73pvreWwTew4Ro&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5506,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Acremonium persicinum",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 175069,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 100 µg/mL",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Bacillus thuringiensis BT01",
+        "name": "Bacillus thuringiensis BT01"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 175070,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 100 µg/mL",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 175071,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 100 µg/mL; MRSA clinical isolate",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 175072,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 100 µg/mL",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 175073,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 100 µg/mL",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 175074,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 100 µg/mL",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 13883"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 175075,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 100 µM",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 175076,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 100 µg/mL; MDR clinical isolate",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 175077,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 100 µg/mL",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida albicans ATCC 96901",
+        "name": "Candida albicans ATCC 96901"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 175078,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 100 µM",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Candida albicans CMCC 98001"
+      },
+      "unit": null
+    },
+    {
+      "activity": 14.11168,
+      "activityMeasureGroup": {
+        "name": "EC50"
+      },
+      "activityMeasureValue": "EC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16±6",
+      "id": 175079,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "In Vero cells",
+      "peptideId": 22173,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Herpes simplex virus-1",
+        "name": "HSV-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus Reverse Transcriptase"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21001,
+      "modificationType": {
+        "description": "Delta-N-Acetyl-delta-N-hydroxy-L-ornithine",
+        "molarMass": 0.0,
+        "name": "N5-Ac-N5-OH-Orn",
+        "pubchemCid": "216641",
+        "smiles": "CC(N(O)CCC[C@H](N)C(O)=O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=15XbBO2_iAADw-c8_APv7GtkAzYmgBOFF&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21002,
+      "modificationType": {
+        "description": "Delta-N-Acetyl-delta-N-hydroxy-L-ornithine",
+        "molarMass": 0.0,
+        "name": "N5-Ac-N5-OH-Orn",
+        "pubchemCid": "216641",
+        "smiles": "CC(N(O)CCC[C@H](N)C(O)=O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=15XbBO2_iAADw-c8_APv7GtkAzYmgBOFF&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 21003,
+      "modificationType": {
+        "description": "Delta-N-Acetyl-delta-N-hydroxy-L-ornithine",
+        "molarMass": 0.0,
+        "name": "N5-Ac-N5-OH-Orn",
+        "pubchemCid": "216641",
+        "smiles": "CC(N(O)CCC[C@H](N)C(O)=O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=15XbBO2_iAADw-c8_APv7GtkAzYmgBOFF&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_22173"
+}

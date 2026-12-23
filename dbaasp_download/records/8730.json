@@ -1,0 +1,381 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Geranic acid, (2E)-3,7-dimethylocta-2,6-dienoic acid",
+    "molarMass": 0.0,
+    "name": "GER",
+    "pubchemCid": "5275520",
+    "smiles": "C/C(CC/C=C(C)/C)=C\\C(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1voxgALZS_zmMjP9exyAMKDK967Xk6GWX&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "De Zoysa GH"
+        },
+        {
+          "description": "",
+          "name": "Cameron AJ"
+        },
+        {
+          "description": "",
+          "name": "Hegde VV"
+        },
+        {
+          "description": "",
+          "name": "Raghothama S"
+        },
+        {
+          "description": "",
+          "name": "Sarojini V"
+        }
+      ],
+      "id": 10034,
+      "journal": {
+        "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+        "name": "J Med Chem"
+      },
+      "pages": "625-639",
+      "pubmed": {
+        "pubmedId": "25495219",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/25495219"
+      },
+      "title": "Antimicrobial peptides with potential for biofilm eradication: synthesis and structure activity relationship studies of battacin peptides.",
+      "volume": "58",
+      "year": 2015
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_8730",
+  "hemoliticCytotoxicActivities": [],
+  "id": 8730,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 22,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 3361,
+      "note": "",
+      "position1": 2,
+      "position2": 8,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Geranic acid, (2E)-3,7-dimethylocta-2,6-dienoic acid",
+    "molarMass": 0.0,
+    "name": "GER",
+    "pubchemCid": "5275520",
+    "smiles": "C/C(CC/C=C(C)/C)=C\\C(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1voxgALZS_zmMjP9exyAMKDK967Xk6GWX&sz=w1000"
+  },
+  "name": "Battacin 14",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xXXLfXXL",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7063889,
+      "lastUpdatedAt": "2026-09-05T05:04:25.653203",
+      "manuallyEdited": false,
+      "pubChemCid": "122189894",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/122189894",
+      "smiles": "CC(C)=CCC/C(C)=C/C(=O)N[C@H](CCN)C(=O)N[C@H]1CCNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCN)NC(=O)[C@H](CCN)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCN)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=17mF0nD4as0ycsZjcY7-YMROMihgVcN6L&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 511.17023,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "98-488",
+      "id": 62478,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 8730,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Erwinia amylovora 1501"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1022.34045,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "488-976",
+      "id": 62479,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Streptomycin resistant",
+      "peptideId": 8730,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Erwinia amylovora",
+        "name": "Erwinia amylovora"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 511.17023,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "98-488",
+      "id": 62480,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 8730,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 102.65304,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "49-98",
+      "id": 62481,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 8730,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pseudomonas syringae pv. actinidiae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 15.7122,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10-15",
+      "id": 62482,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 8730,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 511.17023,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "98-488",
+      "id": 62483,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 8730,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 6528,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 6529,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 6530,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 6532,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 6533,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_8730"
+}

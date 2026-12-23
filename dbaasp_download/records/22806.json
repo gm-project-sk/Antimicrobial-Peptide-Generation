@@ -1,0 +1,413 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Kumamoto T",
+          "name": "Kumamoto T"
+        },
+        {
+          "description": "Koshino H",
+          "name": "Koshino H"
+        },
+        {
+          "description": "Watanabe D",
+          "name": "Watanabe D"
+        },
+        {
+          "description": "Matsumoto Y",
+          "name": "Matsumoto Y"
+        },
+        {
+          "description": "Aoyama K",
+          "name": "Aoyama K"
+        },
+        {
+          "description": "Harada K",
+          "name": "Harada K"
+        },
+        {
+          "description": "",
+          "name": "Nishikawa T"
+        },
+        {
+          "description": "Mikami Y",
+          "name": "Mikami Y"
+        }
+      ],
+      "id": 27025,
+      "journal": {
+        "description": "HETEROCYCLES",
+        "name": "HETEROCYCLES"
+      },
+      "pages": "281-288",
+      "pubmed": {
+        "pubmedId": "",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/"
+      },
+      "title": "M10709, A NEW CYCLIC PEPTIDE ANTIBIOTIC FROM CLINICALLY ISOLATED STREPTOMYCES SP.",
+      "volume": "80",
+      "year": 2010
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_22806",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22806,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 8139,
+      "note": "",
+      "position1": 1,
+      "position2": 7,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "M10709",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXAXVXV",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7089396,
+      "lastUpdatedAt": "2026-09-05T05:07:23.493002",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "C=CC(C)(C)n1cc(C(O)C2NC(=O)[C@H](C(C)C)NC(=O)[C@H](CC(C)C)N(C)C(=O)[C@H](C(C)C)NC(=O)C(C(OC)c3ccccc3)NC(=O)[C@H](C)NC(=O)[C@H](C[C@H](C)CO)N(C)C2=O)c2ccccc21",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1zexb_rMbIH6cVoebx7vBjda8xC2Ez3cR&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5576,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces sp. IFM 10709",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 5.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "5",
+      "id": 180129,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 22806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Micrococcus luteus IFM 2066",
+        "name": "Micrococcus luteus IFM 2066"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 80.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">80",
+      "id": 180130,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 22806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus 209P"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 80.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">80",
+      "id": 180131,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 22806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis PCI 219"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 80.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">80",
+      "id": 180132,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 22806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli NIHJ JC-2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 80.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">80",
+      "id": 180133,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Broth",
+        "name": "SDB"
+      },
+      "note": "",
+      "peptideId": 22806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida albicans ATCC 90029",
+        "name": "Candida albicans ATCC 90029"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 80.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">80",
+      "id": 180134,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Broth",
+        "name": "SDB"
+      },
+      "note": "",
+      "peptideId": 22806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Aspergillus niger IFM 5368",
+        "name": "Aspergillus niger IFM 5368"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 80.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">80",
+      "id": 180135,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Broth",
+        "name": "SDB"
+      },
+      "note": "",
+      "peptideId": 22806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Trichophyton mentagrophytes IFM 40092",
+        "name": "Trichophyton mentagrophytes IFM 40092"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Unknown",
+      "name": "Unknown"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21763,
+      "modificationType": {
+        "description": "N-(1,1-dimethyl-1-allyl)-3−hydroxy-tryptophan, 2-amino-3-hydroxy-3-(1-(2-methylbut-3-en-2-yl)-1H-indol-3-yl)propanoic acid",
+        "molarMass": 0.0,
+        "name": "N-DMA-3-OH-Trp",
+        "smiles": "NC(C(O)=O)C(O)C1=CN(C(C)(C)C=C)C2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1i-6VsZhSFiifsGBG11QvNWJF8hsLpXh8&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21764,
+      "modificationType": {
+        "description": "(4S)-5-hydroxy-N-methyl-L-leucine",
+        "molarMass": 0.0,
+        "name": "N-Me-5-OH-Leu",
+        "pubchemCid": "138753200",
+        "smiles": "O=C(O)C(CC(C)CO)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Iu2AuMDrTOVcNGOVYO2zgoa4RPK6SPVO&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 21765,
+      "modificationType": {
+        "description": "3-Methoxy-phenylalanine, 2-amino-3-methoxy-3-phenylpropanoic acid",
+        "molarMass": 0.0,
+        "name": "3-Ome-Phe",
+        "pubchemCid": "78101",
+        "smiles": "NC(C(OC)C1=CC=CC=C1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=151T5AVIjQ8YZtXr_sjYYaCtKtvo8aJAm&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 21766,
+      "modificationType": {
+        "description": "N-methyl-L-leucine",
+        "molarMass": 0.0,
+        "name": "Me-Leu",
+        "pubchemCid": "2777993",
+        "smiles": "[H][C@](CC(C)C)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1W6HzRJ8znUTN8qZ3YmwMusxGTEkm8RE6&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_22806"
+}

@@ -1,0 +1,832 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Cammue BP"
+        },
+        {
+          "description": "",
+          "name": "De Bolle MF"
+        },
+        {
+          "description": "",
+          "name": "Terras FR"
+        },
+        {
+          "description": "",
+          "name": "Proost P"
+        },
+        {
+          "description": "",
+          "name": "Van Damme J"
+        },
+        {
+          "description": "",
+          "name": "Rees SB"
+        },
+        {
+          "description": "",
+          "name": "Vanderleyden J"
+        },
+        {
+          "description": "",
+          "name": "Broekaert WF"
+        }
+      ],
+      "id": 1233,
+      "journal": {
+        "description": "JOURNAL OF BIOLOGICAL CHEMISTRY",
+        "name": "J Biol Chem"
+      },
+      "pages": "2228-2233",
+      "pubmed": {
+        "pubmedId": "1733929",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/1733929"
+      },
+      "title": "Isolation and characterization of a novel class of plant antimicrobial peptides form Mirabilis jalapa L. seeds",
+      "volume": "267",
+      "year": 1992
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_1642",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 1131,
+      "ionicStrength": "",
+      "note": "6% cell death at 500 µg/ml",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human endothelial cells"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 1132,
+      "ionicStrength": "",
+      "note": "2% cell death at 500 µg/ml",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human fibroblasts"
+      },
+      "unit": null
+    }
+  ],
+  "id": 1642,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 436,
+      "note": null,
+      "position1": 2,
+      "position2": 19,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 437,
+      "note": null,
+      "position1": 9,
+      "position2": 23,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 438,
+      "note": null,
+      "position1": 18,
+      "position2": 34,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Antimicrobial peptide 1, MJ-AMP1, AMP1",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XCIGNGGRCNENVGPPYCCSGFCLRQPGQGYGYCKNR",
+  "sequenceLength": 37,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7050445,
+      "lastUpdatedAt": "2026-09-05T05:02:54.719301",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@@H](NC(=O)[C@@H]2CCC(=O)N2)CSSC[C@@H]2NC(=O)[C@@H]3CSSC[C@@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O)NC(=O)[C@H](Cc4ccc(O)cc4)NC(=O)CNC(=O)[C@H](Cc4ccc(O)cc4)NC(=O)CNC(=O)[C@H](CCC(N)=O)NC(=O)CNC(=O)[C@@H]4CCCN4C(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CSSC[C@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)CNC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)CNC1=O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](C(C)C)C(=O)NCC(=O)N1CCC[C@H]1C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N3)NC(=O)[C@H](Cc1ccccc1)NC(=O)CNC(=O)[C@H](CO)NC2=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1o-LvJJnCGYF3oYKjU03z_-yzeJRa39Dy&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7050446,
+      "lastUpdatedAt": "2026-09-05T05:02:54.72237",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@@H](NC(=O)[C@@H]2CCC(=O)N2)CSSC[C@@H]2NC(=O)[C@@H]3CSSC[C@@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCCN=C(N)N)C(=O)O)NC(=O)[C@H](Cc4ccc(O)cc4)NC(=O)CNC(=O)[C@H](Cc4ccc(O)cc4)NC(=O)CNC(=O)[C@H](CCC(N)=O)NC(=O)CNC(=O)[C@@H]4CCCN4C(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CSSC[C@H](NC(=O)[C@H](CCCN=C(N)N)NC(=O)CNC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)CNC1=O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](C(C)C)C(=O)NCC(=O)N1CCC[C@H]1C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N3)NC(=O)[C@H](Cc1ccccc1)NC(=O)CNC(=O)[C@H](CO)NC2=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1dqfCdan6aRRhtq7SOVaQB-s0kTxU_DqZ&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "AMP1",
+      "id": 462,
+      "kingdom": {
+        "name": "Plantae"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Mirabilis jalapa ",
+      "subkingdom": "Viridiplantae"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 20.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "20",
+      "id": 11407,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Alternaria brassicicola MUCL 20297"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "200",
+      "id": 11408,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Ascochyta pisi MUCL 30164"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 60.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "60",
+      "id": 11409,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Botrytis cinerea MUCL 30158"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 10.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10",
+      "id": 11410,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cercospora beticola K897"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6",
+      "id": 11411,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Colletotrichum lindemuthianum MUCL 9577"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 30.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "30",
+      "id": 11412,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Fusarium culmorum IMI 180420"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 15.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "15",
+      "id": 11413,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Fusarium oxysporum f. sp. pisi IMI 236441"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "200",
+      "id": 11414,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Fusarium oxysporum f. sp. lycopersici MUCL 909"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 15.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "15",
+      "id": 11415,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Fusarium haematococcum 160.2.2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "25",
+      "id": 11416,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Neocamarosporium betae MUCL 9916"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 300.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "300",
+      "id": 11417,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pyrenophora tritici-repentis MUCL 30217"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6",
+      "id": 11418,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pyricularia oryzae MUCL 30166"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 60.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "60",
+      "id": 11419,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Rhizoctonia solani CBS207.84"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "12",
+      "id": 11420,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Verticillium dahliae MUCL 19210"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "12",
+      "id": 11421,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Synthetic Low Ionic Strength Fungal Growth Medium (SFM)",
+        "name": "SMF"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Venturia inaequalis MUCL 15927"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6",
+      "id": 11422,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Agar",
+        "name": "TA"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus megaterium ATCC 13632"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 11423,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Agar",
+        "name": "TA"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Micrococcus luteus ATCC 9342"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">500",
+      "id": 11424,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Agar",
+        "name": "TA"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli HB101"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">500",
+      "id": 11425,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Agar",
+        "name": "TA"
+      },
+      "note": "",
+      "peptideId": 1642,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pectobacterium carotovorum 3912"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 1628,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P25403",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P25403"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "Gln",
+      "id": 386,
+      "modificationType": {
+        "description": "L-Pyroglutamic acid, 5-oxo-L-proline",
+        "molarMass": 0.0,
+        "name": "PYA",
+        "pubchemCid": "7405",
+        "smiles": "OC([C@H](CC1)NC1=O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1D7fo_F3eYlhyqnEImv5ErBWBhyNhki4L&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_1642"
+}

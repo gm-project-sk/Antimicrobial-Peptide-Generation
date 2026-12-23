@@ -1,0 +1,499 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Hexadecane",
+    "molarMass": 0.0,
+    "name": "C16H34",
+    "pubchemCid": "11006",
+    "smiles": "CCCCCCCCCCCCCCCC",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1r2e94vDap9WETADwBicLxihB-xAnV-tP&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Green RM",
+          "name": "Green RM"
+        },
+        {
+          "description": "Bicker KL",
+          "name": "Bicker KL"
+        }
+      ],
+      "id": 28243,
+      "journal": {
+        "description": "International Journal of Antimicrobial Agents",
+        "name": "Int J Antimicrob Agents"
+      },
+      "pages": "106048",
+      "pubmed": {
+        "pubmedId": "32540430",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32540430"
+      },
+      "title": "Evaluation of peptoid mimics of short, lipophilic peptide antimicrobials.",
+      "volume": "56",
+      "year": 2020
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_23910",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 16.2,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "16.2±4.9",
+      "id": 23000,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 23910,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Hexadecane",
+    "molarMass": 0.0,
+    "name": "C16H34",
+    "pubchemCid": "11006",
+    "smiles": "CCCCCCCCCCCCCCCC",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1r2e94vDap9WETADwBicLxihB-xAnV-tP&sz=w1000"
+  },
+  "name": "MG010",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GXXXX",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7091218,
+      "lastUpdatedAt": "2026-09-05T05:07:36.957301",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCCCCCCCNCC(=O)N(CCCCN)CC(=O)N(CC(=O)N(CC(=O)N(CCCCN)CC(N)=O)CC(C)C)CC(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1XqqhvH_wngjruqLP4Is5PKpESZQLUF4a&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 6.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.3",
+      "id": 188879,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Enterococcus faecium ATCC 6569",
+        "name": "Enterococcus faecium ATCC 6569"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.3",
+      "id": 188880,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.3",
+      "id": 188881,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "12.5",
+      "id": 188882,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 13883"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "25",
+      "id": 188883,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.3",
+      "id": 188884,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Pseudomonas aeruginosa ATCC 25619",
+        "name": "Pseudomonas aeruginosa ATCC 25619"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.3",
+      "id": 188885,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "12.5",
+      "id": 188886,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 10231"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.13,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "3.13",
+      "id": 188887,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 85.0,
+      "activityMeasureGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureValue": "50% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "85±7.8",
+      "id": 188888,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 23910,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 22865,
+      "modificationType": {
+        "description": "N-(4-aminobutyl)-glycine",
+        "molarMass": 0.0,
+        "name": "NLys",
+        "pubchemCid": "10909707",
+        "smiles": "NCCCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1JtPgVPs3dv6_pTKuFP07vhD9in74YNtX&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 22866,
+      "modificationType": {
+        "description": "N-isobutyl-glycine",
+        "molarMass": 0.0,
+        "name": "NLeu",
+        "pubchemCid": "10261121",
+        "smiles": "OC(CNCC(C)C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1S_YxTOu4U6yMYVWeHIQJdtipq2m6CqT6&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 22867,
+      "modificationType": {
+        "description": "N-isobutyl-glycine",
+        "molarMass": 0.0,
+        "name": "NLeu",
+        "pubchemCid": "10261121",
+        "smiles": "OC(CNCC(C)C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1S_YxTOu4U6yMYVWeHIQJdtipq2m6CqT6&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 22868,
+      "modificationType": {
+        "description": "N-(4-aminobutyl)-glycine",
+        "molarMass": 0.0,
+        "name": "NLys",
+        "pubchemCid": "10909707",
+        "smiles": "NCCCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1JtPgVPs3dv6_pTKuFP07vhD9in74YNtX&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23910"
+}

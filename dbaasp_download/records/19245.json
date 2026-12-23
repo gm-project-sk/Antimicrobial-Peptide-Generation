@@ -1,0 +1,605 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Pandit G",
+          "name": "Pandit G"
+        },
+        {
+          "description": "Chowdhury N",
+          "name": "Chowdhury N"
+        },
+        {
+          "description": "Abdul Mohid S",
+          "name": "Abdul Mohid S"
+        },
+        {
+          "description": "Bidkar AP",
+          "name": "Bidkar AP"
+        },
+        {
+          "description": "",
+          "name": "Bhunia A"
+        },
+        {
+          "description": "",
+          "name": "Chatterjee S"
+        }
+      ],
+      "id": 22850,
+      "journal": {
+        "description": "",
+        "name": "ChemMedChem"
+      },
+      "pages": "355-367",
+      "pubmed": {
+        "pubmedId": "33026188",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/33026188"
+      },
+      "title": "Effect of Secondary Structure and Side Chain Length of Hydrophobic Amino Acid Residues on the Antimicrobial Activity and Toxicity of 14-Residue-Long de novo AMPs.",
+      "volume": "16",
+      "year": 2021
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_19245",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 167.519,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "100",
+      "id": 18082,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 18083,
+      "ionicStrength": "",
+      "note": "Not active up to 100 µM",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human embryonic kidney HEK293 cells"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 18084,
+      "ionicStrength": "",
+      "note": "Not active up to 80 µM",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "Human normal embryonic lung cells L132",
+        "name": "Human normal embryonic lung cells L132"
+      },
+      "unit": null
+    }
+  ],
+  "id": 19245,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "BetaABetaA-14",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "LKWXKKXLKWXKKX",
+  "sequenceLength": 14,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7083107,
+      "lastUpdatedAt": "2026-09-05T05:06:39.198895",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)CCNC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)CCNC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCCC(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)NCCC(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kWJw8Vv-zx78AVr7dyw2yKBnkHA_YykQ&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 25.12785,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "15",
+      "id": 151355,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 167.519,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">100",
+      "id": 151356,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "10 mM PBS",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 25.12785,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "15",
+      "id": 151357,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 167.519,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">100",
+      "id": 151358,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "10 mM PBS",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 167.519,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "100",
+      "id": 151359,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "Also in 10 mM Phosphate Buffer Saline",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Salmonella enterica subsp. enterica serovar Typhi TY2",
+        "name": "Salmonella enterica subsp. enterica serovar Typhi TY2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 167.519,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">100",
+      "id": 151360,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "Also in 10 mM PBS",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 83.7595,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "50",
+      "id": 151361,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 167.519,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">100",
+      "id": 151362,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "10 mM PBS",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 8.37595,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "5",
+      "id": 151363,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans SC5314"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 167.519,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">100",
+      "id": 151364,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "10 mM PBS",
+      "targetSpecies": {
+        "name": "Candida albicans SC5314"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 8.37595,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "5",
+      "id": 151365,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 167.519,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">100",
+      "id": 151366,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 19245,
+      "ph": "",
+      "reference": "1",
+      "saltType": "10 mM PBS",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 18152,
+      "modificationType": {
+        "description": "beta-Alanine, 3-Aminopropanoic acid",
+        "molarMass": 0.0,
+        "name": "βALA",
+        "pubchemCid": "239",
+        "smiles": "NCCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1OxI_4rcJXxxoFFYtEhekEfwzS1bVVc3f&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 18153,
+      "modificationType": {
+        "description": "beta-Alanine, 3-Aminopropanoic acid",
+        "molarMass": 0.0,
+        "name": "βALA",
+        "pubchemCid": "239",
+        "smiles": "NCCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1OxI_4rcJXxxoFFYtEhekEfwzS1bVVc3f&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 18154,
+      "modificationType": {
+        "description": "beta-Alanine, 3-Aminopropanoic acid",
+        "molarMass": 0.0,
+        "name": "βALA",
+        "pubchemCid": "239",
+        "smiles": "NCCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1OxI_4rcJXxxoFFYtEhekEfwzS1bVVc3f&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    },
+    {
+      "beforeModification": "",
+      "id": 18155,
+      "modificationType": {
+        "description": "beta-Alanine, 3-Aminopropanoic acid",
+        "molarMass": 0.0,
+        "name": "βALA",
+        "pubchemCid": "239",
+        "smiles": "NCCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1OxI_4rcJXxxoFFYtEhekEfwzS1bVVc3f&sz=w1000"
+      },
+      "note": "",
+      "position": 14
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_19245"
+}

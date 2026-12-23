@@ -1,0 +1,739 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Deeyagahage K",
+          "name": "Deeyagahage K"
+        },
+        {
+          "description": "Ruzzini A",
+          "name": "Ruzzini A"
+        }
+      ],
+      "id": 27358,
+      "journal": {
+        "description": "Microbiology Spectrum",
+        "name": "Microbiol Spectr"
+      },
+      "pages": "e0158421",
+      "pubmed": {
+        "pubmedId": "34937169",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/34937169"
+      },
+      "title": "Cell-Penetrating Antimicrobial Peptides Derived from an Atypical Staphylococcal δ-Toxin",
+      "volume": "9",
+      "year": 2022
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_23112",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 100.0,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "16% Hemolysis",
+      "concentration": "100",
+      "id": 22150,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 23112,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Delta-Hemolysin (8-24)[D18K], STIP3-29",
+  "noteReference": "<p>Cell-Penetrating Peptide<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "TVGGLVKWILKTVKKFA",
+  "sequenceLength": 17,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7089956,
+      "lastUpdatedAt": "2026-09-05T05:07:27.359006",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)CNC(=O)[C@@H](NC(=O)[C@@H](N)[C@@H](C)O)C(C)C)C(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](C)C(N)=O)C(C)C)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1XxQ4MDMi7p1x0f5TCo6Z11MbpaR51fyv&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "12.5",
+      "id": 182415,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.25",
+      "id": 182416,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC BAA-44"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.25",
+      "id": 182417,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC BAA-41",
+        "name": "Staphylococcus aureus ATCC BAA-41"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.25",
+      "id": 182418,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33592"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.25",
+      "id": 182419,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC BAA-1683",
+        "name": "Staphylococcus aureus ATCC BAA-1683"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.25",
+      "id": 182420,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC BAA-2094",
+        "name": "Staphylococcus aureus ATCC BAA-2094"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.25",
+      "id": 182421,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC BAA-42",
+        "name": "Staphylococcus aureus ATCC BAA-42"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.25",
+      "id": 182422,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC BAA-2313",
+        "name": "Staphylococcus aureus ATCC BAA-2313"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 56.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "56±1",
+      "id": 182423,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.25",
+      "id": 182468,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": " bovid isolate",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.13,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.13",
+      "id": 182469,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "3 human and 3 canine isolates",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus pseudintermedius"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.56,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "1.56",
+      "id": 182470,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Dairy cow isolate",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus auricularis",
+        "name": "Staphylococcus auricularis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.13,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.13",
+      "id": 182471,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Dairy cow isolate",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.13,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.13",
+      "id": 182472,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Dairy cow isolate",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus equorum",
+        "name": "Staphylococcus equorum"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.13,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.13",
+      "id": 182473,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Dairy cow isolate",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Streptococcus sciuri",
+        "name": "Streptococcus sciuri"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">200",
+      "id": 182474,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">100",
+      "id": 182475,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "bovine isolate",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pasteurella multocida"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "50",
+      "id": 182476,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "12.5",
+      "id": 182477,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "DH10B",
+        "name": "Escherichia coli DH10B"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.25",
+      "id": 182478,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23112,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Mannheimia haemolytica ATCC 33396",
+        "name": "Mannheimia haemolytica ATCC 33396"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23112"
+}

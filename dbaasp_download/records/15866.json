@@ -1,0 +1,228 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Chowdhury T",
+          "name": "Chowdhury T"
+        },
+        {
+          "description": "",
+          "name": "Mandal SM"
+        },
+        {
+          "description": "Kumari R",
+          "name": "Kumari R"
+        },
+        {
+          "description": "",
+          "name": "Ghosh AK"
+        }
+      ],
+      "id": 18645,
+      "journal": {
+        "description": "BIOCHEMICAL AND BIOPHYSICAL RESEARCH COMMUNICATIONS",
+        "name": "Biochem Biophys Res Commun"
+      },
+      "pages": "411-417",
+      "pubmed": {
+        "pubmedId": "32334835",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32334835"
+      },
+      "title": "Purification and Characterization of a Novel Antimicrobial Peptide (QAK) From the Hemolymph of Antheraea Mylitta.",
+      "volume": "527",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_15866",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 10.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "5% Hemolysis",
+      "concentration": "10",
+      "id": 14289,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 15866,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rabbit erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureForLysisGroup": {
+        "name": "40-50% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "47% Hemolysis",
+      "concentration": "200",
+      "id": 14290,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 15866,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rabbit erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 15866,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "QAK",
+  "sequenceLength": 3,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7076943,
+      "lastUpdatedAt": "2026-09-05T05:05:56.532368",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1XuvVaPJhQ9JU-mILqCMQOUhbdntC9B8g&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 3.75,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.75",
+      "id": 121671,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 15866,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 7.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "7.5",
+      "id": 121672,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 15866,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15866"
+}

@@ -1,0 +1,748 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Liu R"
+        },
+        {
+          "description": "",
+          "name": "Zhang H"
+        },
+        {
+          "description": "Wu W",
+          "name": "Wu W"
+        },
+        {
+          "description": "",
+          "name": "Li H"
+        },
+        {
+          "description": "",
+          "name": "An Z"
+        },
+        {
+          "description": "Zhou F",
+          "name": "Zhou F"
+        }
+      ],
+      "id": 22487,
+      "journal": {
+        "description": "MOLECULES",
+        "name": "Molecules"
+      },
+      "pages": "3676",
+      "pubmed": {
+        "pubmedId": "32806659",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32806659"
+      },
+      "title": "C7-Prenylation of Tryptophan-Containing Cyclic Dipeptides by 7-Dimethylallyl Tryptophan Synthase Significantly Increases the Anticancer and Antimicrobial Activities.",
+      "volume": "25",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18968",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18968,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6201,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(7-DMA-WP)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XP",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7082684,
+      "lastUpdatedAt": "2026-09-05T05:06:35.948035",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)=CCc1cccc2c(C[C@@H]3NC(=O)[C@@H]4CCCN4C3=O)c[nH]c12",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=10J9T_Xv7G3MLxLmbaWf2N6c365F82gab&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 34.065132,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "92.2",
+      "id": 148184,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 30.407383,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "82.3",
+      "id": 148186,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 35.875538,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "97.1",
+      "id": 148187,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma A549"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 30.481276,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "82.5",
+      "id": 148190,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 148197,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis ATCC 23857"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "2",
+      "id": 148200,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 12600"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "256",
+      "id": 148202,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus epidermidis ATCC 51625"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "8",
+      "id": 148203,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus simulans ATCC 27848",
+        "name": "Staphylococcus simulans ATCC 27848"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "256",
+      "id": 148204,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 35218"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "16",
+      "id": 148208,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae ATCC 43816"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "NA",
+      "id": 148211,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 1024 µg/ml",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Proteus mirabilis ATCC 21100"
+      },
+      "unit": null
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "32",
+      "id": 148215,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 10145"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "16",
+      "id": 148216,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Aspergillus flavus ATCC 204304",
+        "name": "Aspergillus flavus ATCC 204304"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "4",
+      "id": 148217,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 10231"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "1",
+      "id": 148218,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Goffeauzyma gastrica ATCC 32042",
+        "name": "Goffeauzyma gastrica ATCC 32042"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "8",
+      "id": 148219,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Trichophyton rubrum ATCC 28191",
+        "name": "Trichophyton rubrum ATCC 28191"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "2",
+      "id": 148220,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Fusarium oxysporum ATCC 14838",
+        "name": "Fusarium oxysporum ATCC 14838"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "4",
+      "id": 148221,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Rhizoctonia solani ATCC 10182",
+        "name": "Rhizoctonia solani ATCC 10182"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "2",
+      "id": 148222,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Penicillium expansum ATCC 16104",
+        "name": "Penicillium expansum ATCC 16104"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "32",
+      "id": 148223,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 18968,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Alternaria brassicae ATCC 66981",
+        "name": "Alternaria brassicae ATCC 66981"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Membrane Protein"
+    },
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 17679,
+      "modificationType": {
+        "description": "7-Dimethylallyltryptophan",
+        "molarMass": 0.0,
+        "name": "7-DMA-Trp",
+        "pubchemCid": "45479458",
+        "smiles": "N[C@H](C(O)=O)CC1=CNC2=C1C=CC=C2C/C=C(C)/C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18WQ8JA8NSoQoqPP8Vyb2S4Us5w8tn-SE&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18968"
+}

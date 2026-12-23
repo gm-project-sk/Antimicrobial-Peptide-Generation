@@ -1,0 +1,515 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "3,5-bis(methyl)toluic acid, 3,4,5-Trimethylbenzoic acid",
+    "molarMass": 0.0,
+    "name": "3,5 Bis-(Me)Tol",
+    "pubchemCid": "136849",
+    "smiles": "CC1=C(C)C=C(C(O)=O)C=C1C",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13bxjPXM9rzMWVnJLLo8Rb7McAF2GU-i4&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Baeriswyl S",
+          "name": "Baeriswyl S"
+        },
+        {
+          "description": "Personne H",
+          "name": "Personne H"
+        },
+        {
+          "description": "Di Bonaventura I",
+          "name": "Di Bonaventura I"
+        },
+        {
+          "description": "Köhler T",
+          "name": "Köhler T"
+        },
+        {
+          "description": "van Delden C",
+          "name": "van Delden C"
+        },
+        {
+          "description": "Stocker A",
+          "name": "Stocker A"
+        },
+        {
+          "description": "Javor S",
+          "name": "Javor S"
+        },
+        {
+          "description": "Reymond JL",
+          "name": "Reymond JL"
+        }
+      ],
+      "id": 26781,
+      "journal": {
+        "description": "RSC Chemical Biology",
+        "name": "RSC Chem Biol"
+      },
+      "pages": "1608-1617",
+      "pubmed": {
+        "pubmedId": "34977576",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/34977576"
+      },
+      "title": "A mixed chirality α-helix in a stapled bicyclic and a linear antimicrobial peptide revealed by X-ray crystallography.",
+      "volume": "2",
+      "year": 2021
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_22572",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 16.6,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "<10% Hemolysis",
+      "concentration": "16.6",
+      "id": 21646,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 22572,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 22572,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 28,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 8049,
+      "note": "0 - N-terminal 3,5 Bis-(Meth)Tol",
+      "position1": 0,
+      "position2": 6,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 28,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 8050,
+      "note": "0 - N-terminal 3,5 Bis-(Meth)Tol",
+      "position1": 0,
+      "position2": 9,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "3,5-bis(methyl)toluic acid, 3,4,5-Trimethylbenzoic acid",
+    "molarMass": 0.0,
+    "name": "3,5 Bis-(Me)Tol",
+    "pubchemCid": "136849",
+    "smiles": "CC1=C(C)C=C(C(O)=O)C=C1C",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13bxjPXM9rzMWVnJLLo8Rb7McAF2GU-i4&sz=w1000"
+  },
+  "name": "bp65",
+  "noteReference": "<p>93% peptide is undegraded after incubation in 25% human serum after 24 h<br></p>",
+  "opms": [],
+  "pdbs": [
+    {
+      "name": "6Y14_1",
+      "pdbFileUrl": "http://files.rcsb.org/view/6Y14_1.pdb",
+      "pdbUrl": "https://www.rcsb.org/structure/6Y14"
+    }
+  ],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KKLLKCLKCLL"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "2.00"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.76"
+    },
+    {
+      "name": "Net Charge",
+      "value": "4.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.24"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "15"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "108"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.11"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.28"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "200.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.33"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.93"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KKLLKCLKCLL",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7089043,
+      "lastUpdatedAt": "2026-09-05T05:07:20.776691",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "Cc1c2cc3cc1CSC[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC3=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)CSC2",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xn5Lq3j07IWJmHsEBQykLsqmDTQVWqXr&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 178401,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22572,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 178402,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22572,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Pseudomonas aeruginosa ZEM1.A",
+        "name": "Pseudomonas aeruginosa ZEM1.A"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 178403,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22572,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Pseudomonas aeruginosa ZEM9.A",
+        "name": "Pseudomonas aeruginosa ZEM9.A"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 178404,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22572,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Klebsiella pneumoniae Oxa-48",
+        "name": "Klebsiella pneumoniae Oxa-48"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 178405,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22572,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli W3110"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 178406,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22572,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Acinetobacter baumannii BAL225",
+        "name": "Acinetobacter baumannii BAL225"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 178407,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22572,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus Newman"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 178408,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22572,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus COL"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_22572"
+}

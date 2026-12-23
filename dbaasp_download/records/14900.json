@@ -1,0 +1,527 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Luong HX",
+          "name": "Luong HX"
+        },
+        {
+          "description": "",
+          "name": "Kim DH"
+        },
+        {
+          "description": "",
+          "name": "Lee BJ"
+        },
+        {
+          "description": "",
+          "name": "Kim YW"
+        }
+      ],
+      "id": 17537,
+      "journal": {
+        "description": "Bulletin of the Korean Chemical Society",
+        "name": "Bull Korean Chem Soc"
+      },
+      "pages": "1199–1203",
+      "pubmed": {
+        "pubmedId": "",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/"
+      },
+      "title": "Antimicrobial and Hemolytic Activity of Stapled Heptapeptide Dimers",
+      "volume": "37",
+      "year": 2016
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_14900",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 25.70925,
+      "activityMeasureForLysisGroup": {
+        "name": "20-30% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "24.9% Hemolysis",
+      "concentration": "12.5",
+      "id": 13742,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 14900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 12.957462,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "14.2% Hemolysis",
+      "concentration": "6.3",
+      "id": 13743,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 14900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 14900,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 29,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 5209,
+      "note": "",
+      "position1": 2,
+      "position2": 6,
+      "type": {
+        "description": "Dicarbon Bond (C=C)",
+        "id": 6755,
+        "name": "DCB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 29,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 5210,
+      "note": "",
+      "position1": 10,
+      "position2": 14,
+      "type": {
+        "description": "Dicarbon Bond (C=C)",
+        "id": 6755,
+        "name": "DCB"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KXWKLXKXKXWKLXK",
+  "sequenceLength": 15,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7075273,
+      "lastUpdatedAt": "2026-09-05T05:05:44.544098",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(=O)N[C@@H](CCCCN)C(=O)N[C@@]1(C)CCCC=CCCC[C@@](C)(C(=O)N[C@@H](CCCCN)C(=O)NCCC(=O)N[C@@H](CCCCN)C(=O)N[C@@]2(C)CCCC=CCCC[C@@](C)(C(=O)N[C@@H](CCCCN)C(N)=O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc3c[nH]c4ccccc34)NC2=O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Ro-qmhfhkWPxXYXXByOWZQGpER_pGJoD&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6-1E8",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "2.3",
+      "id": 116998,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 14900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis ATCC 6633"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.6,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6-1E8",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "1.6",
+      "id": 116999,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 14900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538P"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6-1E8",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "3.1",
+      "id": 117000,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 14900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis ATCC 12228"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6-1E8",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "3.1",
+      "id": 117001,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 14900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6-1E8",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "6.3",
+      "id": 117002,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 14900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Shigella dysenteriae ATCC 9752"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6-1E8",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "12.5",
+      "id": 117003,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 14900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC 14028"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6-1E8",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "3.1",
+      "id": 117004,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 14900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 10031"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6-1E8",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "3.1",
+      "id": 117005,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 14900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 13533,
+      "modificationType": {
+        "description": "S-2-(4'-pentenyl) alanine",
+        "molarMass": 0.0,
+        "name": "S-ALA-4-pen",
+        "pubchemCid": "16043571",
+        "smiles": "OC([C@](N)(C)CCCC=C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ei5qZx22TdZofCvHOXQAMdJgs7CmsSRH&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 13534,
+      "modificationType": {
+        "description": "S-2-(4'-pentenyl) alanine",
+        "molarMass": 0.0,
+        "name": "S-ALA-4-pen",
+        "pubchemCid": "16043571",
+        "smiles": "OC([C@](N)(C)CCCC=C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ei5qZx22TdZofCvHOXQAMdJgs7CmsSRH&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 13535,
+      "modificationType": {
+        "description": "beta-Alanine, 3-Aminopropanoic acid",
+        "molarMass": 0.0,
+        "name": "βALA",
+        "pubchemCid": "239",
+        "smiles": "NCCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1OxI_4rcJXxxoFFYtEhekEfwzS1bVVc3f&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 13536,
+      "modificationType": {
+        "description": "S-2-(4'-pentenyl) alanine",
+        "molarMass": 0.0,
+        "name": "S-ALA-4-pen",
+        "pubchemCid": "16043571",
+        "smiles": "OC([C@](N)(C)CCCC=C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ei5qZx22TdZofCvHOXQAMdJgs7CmsSRH&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    },
+    {
+      "beforeModification": "",
+      "id": 13537,
+      "modificationType": {
+        "description": "S-2-(4'-pentenyl) alanine",
+        "molarMass": 0.0,
+        "name": "S-ALA-4-pen",
+        "pubchemCid": "16043571",
+        "smiles": "OC([C@](N)(C)CCCC=C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ei5qZx22TdZofCvHOXQAMdJgs7CmsSRH&sz=w1000"
+      },
+      "note": "",
+      "position": 14
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_14900"
+}

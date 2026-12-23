@@ -1,0 +1,413 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Oddo A"
+        },
+        {
+          "description": "",
+          "name": "Nyberg NT"
+        },
+        {
+          "description": "",
+          "name": "Frimodt-Møller N"
+        },
+        {
+          "description": "",
+          "name": "Thulstrup PW"
+        },
+        {
+          "description": "",
+          "name": "Hansen PR"
+        }
+      ],
+      "id": 11149,
+      "journal": {
+        "description": "European Journal of Medicinal Chemistry",
+        "name": "Eur J Med Chem"
+      },
+      "pages": "574-581",
+      "pubmed": {
+        "pubmedId": "26318064",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/26318064"
+      },
+      "title": "The effect of glycine replacement with flexible ω-amino acids on the antimicrobial and haemolytic activity of an amphipathic cyclic heptapeptide.",
+      "volume": "102",
+      "year": 2015
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_9660",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 16.96496,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "16",
+      "id": 7884,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 9660,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 159.0465,
+      "activityMeasureForLysisGroup": {
+        "name": "90-100% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "96% Hemolysis",
+      "concentration": "150",
+      "id": 7885,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 9660,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 9660,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 3593,
+      "note": "",
+      "position1": 1,
+      "position2": 7,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "LRXLRXG",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7065573,
+      "lastUpdatedAt": "2026-09-05T05:04:37.041302",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)CNC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@H](CCCNC(=N)N)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1gGLD2juwXjdKbt1TYhii4uVSBjRSg_-_&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7065574,
+      "lastUpdatedAt": "2026-09-05T05:04:37.044666",
+      "manuallyEdited": false,
+      "pubChemCid": "137639404",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/137639404",
+      "smiles": "CC(C)C[C@@H]1NC(=O)CNC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@H](CCCN=C(N)N)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1L5dpBkD6yafI9qmCtMGhrS99U1VkDz8a&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 8.48248,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8",
+      "id": 70128,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 9660,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33591"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 16.96496,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 70129,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 9660,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 8.48248,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8",
+      "id": 70130,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "VRE",
+      "peptideId": 9660,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterococcus faecium ATCC 700221"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 33.92992,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "32",
+      "id": 70131,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR",
+      "peptideId": 9660,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 700603"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 67.85984,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "64",
+      "id": 70132,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 9660,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 16.96496,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 70133,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 9660,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 200955"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 33.92992,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "32",
+      "id": 70134,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR",
+      "peptideId": 9660,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Acinetobacter baumannii ATCC BAA-1605"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 7585,
+      "modificationType": {
+        "description": "Biphenylalanine, L-4-phenyl-phenylalanine  ",
+        "molarMass": 0.0,
+        "name": "BIP",
+        "pubchemCid": "2761815",
+        "smiles": "OC([C@](N)([H])CC1=CC=C(C2=CC=CC=C2)C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=15DirYrPJYJsyumCyJjzJsXJ9sM4kZpqb&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 7586,
+      "modificationType": {
+        "description": "Biphenylalanine, L-4-phenyl-phenylalanine  ",
+        "molarMass": 0.0,
+        "name": "BIP",
+        "pubchemCid": "2761815",
+        "smiles": "OC([C@](N)([H])CC1=CC=C(C2=CC=CC=C2)C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=15DirYrPJYJsyumCyJjzJsXJ9sM4kZpqb&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_9660"
+}

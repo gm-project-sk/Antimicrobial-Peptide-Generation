@@ -1,0 +1,426 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Attoub S"
+        },
+        {
+          "description": "",
+          "name": "Mechkarska M"
+        },
+        {
+          "description": "",
+          "name": "Sonnevend A"
+        },
+        {
+          "description": "",
+          "name": "Radosavljevic G"
+        },
+        {
+          "description": "",
+          "name": "Jovanovic I"
+        },
+        {
+          "description": "",
+          "name": "Lukic ML"
+        },
+        {
+          "description": "",
+          "name": "Conlon JM"
+        }
+      ],
+      "id": 4810,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "95-102",
+      "pubmed": {
+        "pubmedId": "23159562",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23159562"
+      },
+      "title": "Esculentin-2CHa: a host-defense peptide with differential cytotoxicity against bacteria, erythrocytes and tumor cells.",
+      "volume": "39",
+      "year": 2013
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_4392",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 3177,
+      "ionicStrength": "",
+      "note": "Not active at 200 micro M",
+      "peptideId": 4392,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": null
+    }
+  ],
+  "id": 4392,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 1772,
+      "note": "",
+      "position1": 16,
+      "position2": 22,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Esculentin-2CHa (16-37)",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "GLGKDLAKLGVDLVACKISK"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.46"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.39"
+    },
+    {
+      "name": "Net Charge",
+      "value": "2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "8.94"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "20"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "68"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.27"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.22"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "1.41"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "90.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.72"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.90"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "GLGKDLAKLGVDLVACKISKQC",
+  "sequenceLength": 22,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7055254,
+      "lastUpdatedAt": "2026-09-05T05:03:28.412406",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)CN)C(C)C)C(C)C)CSSC[C@@H](C(=O)O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CO)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1C-ul72ZYWnlEppBeJ-hMw-Jt3jDC8l4f&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 452.76,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">200",
+      "id": 31338,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 4392,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 452.76,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">200",
+      "id": 31339,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 4392,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25726"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 452.76,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">200",
+      "id": 31340,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR clinical isolates 127/08,145/08,274/08,V4180,S908,T4/6",
+      "peptideId": 4392,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus 127/08"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 452.76,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "200",
+      "id": 31341,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR clinical isolates NM8,NM75,NM109,NM124",
+      "peptideId": 4392,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii NM8"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 452.76,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">200",
+      "id": 31342,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR clinical isolate NM35",
+      "peptideId": 4392,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii NM35"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 452.76,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">200",
+      "id": 31343,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR clinical isolates B32/1,B5/5,U8708",
+      "peptideId": 4392,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Stenotrophomonas maltophilia B32/1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 452.76,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "200",
+      "id": 31344,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR clinical isolates B32/4, B6/2",
+      "peptideId": 4392,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Stenotrophomonas maltophilia B32/4"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 3892,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "D3UA61",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/D3UA61"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_4392"
+}

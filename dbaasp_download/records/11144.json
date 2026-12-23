@@ -1,0 +1,428 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Tsutsumi LS",
+          "name": "Tsutsumi LS"
+        },
+        {
+          "description": "Elmore JM",
+          "name": "Elmore JM"
+        },
+        {
+          "description": "Dang UT",
+          "name": "Dang UT"
+        },
+        {
+          "description": "Wallace MJ",
+          "name": "Wallace MJ"
+        },
+        {
+          "description": "Marreddy R",
+          "name": "Marreddy R"
+        },
+        {
+          "description": "Lee RB",
+          "name": "Lee RB"
+        },
+        {
+          "description": "Tan GT",
+          "name": "Tan GT"
+        },
+        {
+          "description": "Hurdle JG",
+          "name": "Hurdle JG"
+        },
+        {
+          "description": "Lee RE",
+          "name": "Lee RE"
+        },
+        {
+          "description": "",
+          "name": "Sun D"
+        }
+      ],
+      "id": 13000,
+      "journal": {
+        "description": "ACS Combinatorial Science",
+        "name": "ACS Comb Sci"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "29431987",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29431987"
+      },
+      "title": "Solid-Phase Synthesis and Antibacterial Activity of Cyclohexapeptide Wollamide B Analogs.",
+      "volume": "",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_11144",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 190.5,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureForLysisValue": "IC50",
+      "concentration": "190.5",
+      "id": 9711,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 11144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Vero cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 11144,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 4069,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Wollamide B [D-Orn 6 MOR-D-Orn]",
+  "noteReference": "<p>In DBAASP the sequence of Wollamide B is written as WLlVNx (ID 7162)</p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "NVLlWx",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7068348,
+      "lastUpdatedAt": "2026-09-05T05:04:56.066837",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](C(C)C)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](CCCN2CCOCC2)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@@H](CC(C)C)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1v5AM4tRV1ohPSc6tWQvfDf9V7evwKn6z&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "12.5",
+      "id": 85026,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 11144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Rv"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "25",
+      "id": 85027,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "50",
+      "id": 85028,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis ATCC 14990"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "50",
+      "id": 85029,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Enterococcus faecalis ATCC 33186",
+        "name": "Enterococcus faecalis ATCC 33186"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "50",
+      "id": 85030,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecium ATCC 19434"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "50",
+      "id": 85031,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus cereus ATCC 14579"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">200",
+      "id": 85032,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli K-12"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">200",
+      "id": 85033,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli ΔtolC",
+        "name": "Escherichia coli ΔtolC"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Unknown",
+      "name": "Unknown"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 9498,
+      "modificationType": {
+        "description": "Morpholine-D-Ornithine, (R)-2-amino-5-morpholinopentanoic acid",
+        "molarMass": 0.0,
+        "name": "MOR-D-Orn",
+        "smiles": "N[C@H](CCCN1CCOCC1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FAI4KoKFM_O17kWkaE57-__FFyRld2kH&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_11144"
+}

@@ -1,0 +1,367 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Zhang M"
+        },
+        {
+          "description": "",
+          "name": "Wei W"
+        },
+        {
+          "description": "",
+          "name": "Sun Y"
+        },
+        {
+          "description": "",
+          "name": "Jiang X"
+        },
+        {
+          "description": "",
+          "name": "Ying X"
+        },
+        {
+          "description": "",
+          "name": "Tao R"
+        },
+        {
+          "description": "",
+          "name": "Ni L"
+        }
+      ],
+      "id": 11020,
+      "journal": {
+        "description": "Archives of Oral Biology",
+        "name": "Arch Oral Biol"
+      },
+      "pages": "79-87",
+      "pubmed": {
+        "pubmedId": "27341459",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/27341459"
+      },
+      "title": "Pleurocidin congeners demonstrate activity against Streptococcus and low toxicity on gingival fibroblasts",
+      "volume": "70",
+      "year": 2016
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_9566",
+  "hemoliticCytotoxicActivities": [],
+  "id": 9566,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Pleurocidin (2-14)[A9,10F;H11K;V12K]",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "WGKFFKKFFKKGK"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.50"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "1.07"
+    },
+    {
+      "name": "Net Charge",
+      "value": "6.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "11.37"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "17"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "67"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.55"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.36"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "60.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "2.23"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.87"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "WGKFFKKFFKKGK",
+  "sequenceLength": 13,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7065389,
+      "lastUpdatedAt": "2026-09-05T05:04:35.828642",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCCCC[C@H](NC(=O)CNC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@@H](N)Cc1c[nH]c2ccccc12)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1gMSWKfItCMeTNrJNoIpFKM6BGl27VWwX&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.  N.B. Interactions with periodic self are possible given box dimensions derived from starting conformation.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "64",
+      "id": 69257,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 9566,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus mutans UA159"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "128",
+      "id": 69258,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain heart infusion agar",
+        "name": "BHIA"
+      },
+      "note": "",
+      "peptideId": 9566,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus mutans UA159"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "256",
+      "id": 69259,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 9566,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus sanguinis ATCC 10556"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">256",
+      "id": 69260,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain heart infusion agar",
+        "name": "BHIA"
+      },
+      "note": "",
+      "peptideId": 9566,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus sanguinis ATCC 10556"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "64",
+      "id": 69261,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 9566,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Streptococcus sobrinus ATCC 6715"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "256",
+      "id": 69262,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain heart infusion agar",
+        "name": "BHIA"
+      },
+      "note": "",
+      "peptideId": 9566,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Streptococcus sobrinus ATCC 6715"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 8263,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "Q90ZY0",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/Q90ZY0"
+    },
+    {
+      "description": "",
+      "id": 8264,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P81941",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P81941"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_9566"
+}

@@ -1,0 +1,232 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Jin K",
+          "name": "Jin K"
+        },
+        {
+          "description": "Po KHL",
+          "name": "Po KHL"
+        },
+        {
+          "description": "Kong WY",
+          "name": "Kong WY"
+        },
+        {
+          "description": "Lo CH",
+          "name": "Lo CH"
+        },
+        {
+          "description": "Lo CW",
+          "name": "Lo CW"
+        },
+        {
+          "description": "Lam HY",
+          "name": "Lam HY"
+        },
+        {
+          "description": "Sirinimal A",
+          "name": "Sirinimal A"
+        },
+        {
+          "description": "Reuven JA",
+          "name": "Reuven JA"
+        },
+        {
+          "description": "",
+          "name": "Chen S"
+        },
+        {
+          "description": "",
+          "name": "Li X"
+        }
+      ],
+      "id": 26807,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry",
+        "name": "Bioorg Med Chem"
+      },
+      "pages": "1062-1068",
+      "pubmed": {
+        "pubmedId": "29398444",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29398444"
+      },
+      "title": "Synthesis and antibacterial studies of teixobactin analogues with non-isostere substitution of enduracididine.",
+      "volume": "26",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_22597",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22597,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 8072,
+      "note": "",
+      "position1": 8,
+      "position2": 11,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Teixobactin-Phe 10",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xISqxIStAFI",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7089092,
+      "lastUpdatedAt": "2026-09-05T05:07:21.099448",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H](Cc1ccccc1)NC)C(=O)N[C@@H](CO)C(=O)N[C@H](CCC(N)=O)C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@@H](CO)C(=O)N[C@H]1C(=O)N[C@@H](C)C(=O)N[C@@H](Cc2ccccc2)C(=O)N[C@@H]([C@@H](C)CC)C(=O)O[C@H]1C)[C@@H](C)CC)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UI51_gPi9ragW8EjyVyHCQq3CSd7kt4N&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 178614,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA clinical isolate",
+      "peptideId": 22597,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1",
+      "id": 178615,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22597,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Cell wall precursor Lipid II",
+      "name": "Lipid II"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21607,
+      "modificationType": {
+        "description": "N-methyl-D-phenylalanine",
+        "molarMass": 0.0,
+        "name": "D-Me-Phe",
+        "pubchemCid": "6427037",
+        "smiles": "[H][C@@](CC1=CC=CC=C1)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=16Bc0dYXJJs74QDZQR996Jpg_85EmcUin&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21608,
+      "modificationType": {
+        "description": "D allo-Isoleucine, (2R,3S)-2-amino-3-methylpentanoic acid",
+        "molarMass": 0.0,
+        "name": "D-Allo-Ile",
+        "pubchemCid": "94206",
+        "smiles": "CC[C@@H]([C@H](C(O)=O)N)C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_iWr6xr0qWuhwQ3B9MxsJQaQtRdWfEA9&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_22597"
+}

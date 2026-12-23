@@ -1,0 +1,360 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Jiang LH"
+        },
+        {
+          "description": "",
+          "name": "Wang B"
+        },
+        {
+          "description": "Li B",
+          "name": "Li B"
+        },
+        {
+          "description": "",
+          "name": "Wang C"
+        },
+        {
+          "description": "",
+          "name": "Luo Y"
+        }
+      ],
+      "id": 21114,
+      "journal": {
+        "description": "Food research international",
+        "name": "Food Res Int"
+      },
+      "pages": "91-98",
+      "pubmed": {
+        "pubmedId": "30011734",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30011734"
+      },
+      "title": "Preparation and identification of peptides and their zinc complexes with antimicrobial activities from silver carp (Hypophthalmichthys molitrix) protein hydrolysates.",
+      "volume": "64",
+      "year": 2014
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [
+    {
+      "bondNumber": 1,
+      "group": "Carboxyl",
+      "id": 227,
+      "metalIons": "Zn+2",
+      "peptideId": 17806,
+      "positionOfAa": 4,
+      "reference": "1"
+    },
+    {
+      "bondNumber": 1,
+      "group": "Carboxyl",
+      "id": 228,
+      "metalIons": "Zn+2",
+      "peptideId": 17806,
+      "positionOfAa": 6,
+      "reference": "1"
+    }
+  ],
+  "dbaaspId": "DBAASPS_17806",
+  "hemoliticCytotoxicActivities": [],
+  "id": 17806,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Myosin heavy chain fast skeletal type 2 (1635–1641)",
+  "noteReference": "<p>Listed amino acids are probably involved in coordination bonds<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "QAVEAQK"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.95"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.94"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "6.10"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "30"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "48"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.05"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.43"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "100.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.06"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.92"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "QAVEAQK",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7080696,
+      "lastUpdatedAt": "2026-09-05T05:06:21.909718",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)[C@H](NC(=O)[C@H](C)NC(=O)[C@@H](N)CCC(N)=O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=16A0hiXaHspamJOKa78WpyQTmMe3p4tTH&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E4-1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "NA",
+      "id": 138310,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 20 mg/ml",
+      "peptideId": 17806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": null
+    },
+    {
+      "activity": 625.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4-1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "625",
+      "id": 138311,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 17806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "Zn2+",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E4-1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "NA",
+      "id": 138312,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Not active up to 20 mg/ml",
+      "peptideId": 17806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1250.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4-1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "1250",
+      "id": 138313,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 17806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "Zn2+",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E4-1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "NA",
+      "id": 138314,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Not active up to 20 mg/ml; also witth Zn2+",
+      "peptideId": 17806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Saccharomyces cerevisiae AS2.430",
+        "name": "Saccharomyces cerevisiae AS2.430"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E4-1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "NA",
+      "id": 138315,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Not active up to 20 mg/ml; also witth Zn2+",
+      "peptideId": 17806,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Actinomucor elegans AS3.2778",
+        "name": "Actinomucor elegans AS3.2778"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 14557,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "A8R0Q4",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/A8R0Q4"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_17806"
+}

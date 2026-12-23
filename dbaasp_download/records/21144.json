@@ -1,0 +1,492 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Slingerland CJ",
+          "name": "Slingerland CJ"
+        },
+        {
+          "description": "Kotsogianni I",
+          "name": "Kotsogianni I"
+        },
+        {
+          "description": "Wesseling CMJ",
+          "name": "Wesseling CMJ"
+        },
+        {
+          "description": "Martin NI",
+          "name": "Martin NI"
+        }
+      ],
+      "id": 25058,
+      "journal": {
+        "description": "ACS Infectious Diseases",
+        "name": "ACS Infect Dis"
+      },
+      "pages": "2396-2404",
+      "pubmed": {
+        "pubmedId": "36342383",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/36342383"
+      },
+      "title": "Polymyxin Stereochemistry and Its Role in Antibacterial Activity and Outer Membrane Disruption.",
+      "volume": "8",
+      "year": 2022
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_21144",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21144,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 22,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 7234,
+      "note": "",
+      "position1": 4,
+      "position2": 10,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "D-Polymyxin B4",
+  "noteReference": "<p>The addition of PMBN (DBAASPS_20775) did not improve the activity of ent-PmxB 4<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xtxxxFlxxt",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086480,
+      "lastUpdatedAt": "2026-09-05T05:07:02.922039",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H]1NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H](CCN)NC(=O)[C@H](NC(=O)[C@@H](CCN)NC(=O)[C@H](NC(=O)[C@H](N)CCN)[C@H](C)O)CCNC(=O)[C@@H]([C@H](C)O)NC(=O)[C@@H](CCN)NC(=O)[C@@H](CCN)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1DF09GQqHja2mQOy8yO2VZ2zcafV3waLw&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "8",
+      "antibioticId": null,
+      "antibioticName": "Rifampicin",
+      "antibioticPeptideActivity": "0.1",
+      "fici": "0.08",
+      "id": 4922,
+      "peptideActivity": "128",
+      "peptideAntibioticActivity": "8",
+      "peptideId": 21144,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "8",
+      "antibioticId": null,
+      "antibioticName": "Rifampicin",
+      "antibioticPeptideActivity": "1",
+      "fici": "0.19",
+      "id": 4923,
+      "peptideActivity": "128",
+      "peptideAntibioticActivity": "8",
+      "peptideId": 21144,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Escherichia coli mcr",
+        "name": "Escherichia coli mcr"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "128",
+      "id": 166762,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 166763,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli BW25113"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "128",
+      "id": 166764,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli mcr",
+        "name": "Escherichia coli mcr"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "128",
+      "id": 166765,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "E. coli JW3596 (ΔwaaC)",
+      "peptideId": 21144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli JW3596",
+        "name": "Escherichia coli JW3596"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 166766,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 13883"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 166767,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 166768,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 166769,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21144,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 10145"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 20013,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 20014,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 20015,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 20016,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 20017,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 20018,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_21144"
+}

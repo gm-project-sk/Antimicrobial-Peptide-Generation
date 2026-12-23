@@ -1,0 +1,420 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Kwon JY",
+          "name": "Kwon JY"
+        },
+        {
+          "description": "Kim MK",
+          "name": "Kim MK"
+        },
+        {
+          "description": "Mereuta L",
+          "name": "Mereuta L"
+        },
+        {
+          "description": "",
+          "name": "Seo C"
+        },
+        {
+          "description": "",
+          "name": "Luchian T"
+        },
+        {
+          "description": "",
+          "name": "Park Y"
+        }
+      ],
+      "id": 16440,
+      "journal": {
+        "description": "",
+        "name": "AMB Express"
+      },
+      "pages": "122",
+      "pubmed": {
+        "pubmedId": "31363941",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31363941"
+      },
+      "title": "Mechanism of action of antimicrobial peptide P5 truncations against Pseudomonas aeruginosa and Staphylococcus aureus",
+      "volume": "9",
+      "year": 2019
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_13983",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 145.503,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Killing"
+      },
+      "activityMeasureForLysisValue": "0% Killing",
+      "concentration": "100",
+      "id": 12660,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 13983,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human keratinocytes HaCat"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 13983,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "CA-MA analogue P5 (7-18)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KKPLLKKLLKKL"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.63"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.50"
+    },
+    {
+      "name": "Net Charge",
+      "value": "7.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "14.00"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "17"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "110"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.41"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.25"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "80.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.84"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.96"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KKPLLKKLLKKL",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7073597,
+      "lastUpdatedAt": "2026-09-05T05:05:32.708864",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CCCCN)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Yu-iHDPqcOocqiX94RoSWCDEpsKFraLL&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 9.093938,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 109329,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Also with 50 mM NaCl and 0.001-0.008 FeCl3",
+      "peptideId": 13983,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 36.37575,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "25",
+      "id": 109336,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13983,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Acinetobacter baumannii KCTC 2508"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.269847,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.56",
+      "id": 109343,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13983,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.269847,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.56",
+      "id": 109350,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13983,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Bacillus subtilis KCTC 2217",
+        "name": "Bacillus subtilis KCTC 2217"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 18.187876,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "12.5",
+      "id": 109371,
+      "ionicStrength": "150/0.5",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13983,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl/MgCl2",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 36.37575,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">=25",
+      "id": 109372,
+      "ionicStrength": "1-2",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13983,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.1349235,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "0.78",
+      "id": 109373,
+      "ionicStrength": "150/2/0.008",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13983,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl/MgCl2/FeCl3",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_13983"
+}

@@ -1,0 +1,280 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wang Y"
+        },
+        {
+          "description": "Zheng Q",
+          "name": "Zheng Q"
+        },
+        {
+          "description": "",
+          "name": "Li L"
+        },
+        {
+          "description": "",
+          "name": "Pan L"
+        },
+        {
+          "description": "",
+          "name": "Zhu H"
+        }
+      ],
+      "id": 22492,
+      "journal": {
+        "description": "Marine Drugs",
+        "name": "Mar Drugs"
+      },
+      "pages": "85",
+      "pubmed": {
+        "pubmedId": "35200615",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/35200615"
+      },
+      "title": "Anti-Quorum-Sensing Activity of Tryptophan-Containing Cyclic Dipeptides.",
+      "volume": "20",
+      "year": 2022
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18964",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 291.32,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "0% Hemolysis",
+      "concentration": "1000",
+      "id": 17782,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 18964,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2913.2,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "<10% Hemolysis",
+      "concentration": "10000",
+      "id": 17791,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 18964,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 291.32,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "10% Cytotoxicity",
+      "concentration": "1000",
+      "id": 17800,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 18964,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Mouse fibroblasts NIH 3T3"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 18964,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6197,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(L-Trp-D-Ser)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "Ws",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7082680,
+      "lastUpdatedAt": "2026-09-05T05:06:35.907443",
+      "manuallyEdited": false,
+      "pubChemCid": "131902210",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/131902210",
+      "smiles": "O=C1N[C@H](CO)C(=O)N[C@H]1Cc1c[nH]c2ccccc12",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Hor-lqHzbwUyrIkMepjRU2fbV_LOY9j0&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4369.8,
+      "activityMeasureGroup": {
+        "name": "50-60% Inhibition"
+      },
+      "activityMeasureValue": "50% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "15000",
+      "id": 148188,
+      "ionicStrength": "",
+      "medium": {
+        "description": "M63 minimal medium",
+        "name": "M63"
+      },
+      "note": "mini-Tn5 mutant CV026",
+      "peptideId": 18964,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Chromobacterium violaceum ATCC 31532",
+        "name": "Chromobacterium violaceum ATCC 31532"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4369.8,
+      "activityMeasureGroup": {
+        "name": "70-80% Inhibition"
+      },
+      "activityMeasureValue": "77% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "15000",
+      "id": 148189,
+      "ionicStrength": "",
+      "medium": {
+        "description": "M63 minimal medium",
+        "name": "M63"
+      },
+      "note": "",
+      "peptideId": 18964,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 291.32,
+      "activityMeasureGroup": {
+        "name": "0-10% Cytotoxicity"
+      },
+      "activityMeasureValue": "<10% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1000",
+      "id": 148213,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18964,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma A549"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18964"
+}

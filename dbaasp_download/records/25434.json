@@ -1,0 +1,579 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Myristic acid, Tetradecanoic acid",
+    "molarMass": 0.0,
+    "name": "C14",
+    "pubchemCid": "11005",
+    "smiles": "CCCCCCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=15DEyzk-85RuSvN52u7wOAIjWuzUzESS4&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Chu J",
+          "name": "Chu J"
+        },
+        {
+          "description": "Koirala B",
+          "name": "Koirala B"
+        },
+        {
+          "description": "Forelli N",
+          "name": "Forelli N"
+        },
+        {
+          "description": "",
+          "name": "Vila-Farres X"
+        },
+        {
+          "description": "Ternei MA",
+          "name": "Ternei MA"
+        },
+        {
+          "description": "Ali T",
+          "name": "Ali T"
+        },
+        {
+          "description": "Colosimo DA",
+          "name": "Colosimo DA"
+        },
+        {
+          "description": "Brady SF",
+          "name": "Brady SF"
+        }
+      ],
+      "id": 29886,
+      "journal": {
+        "description": "JOURNAL OF THE AMERICAN CHEMICAL SOCIETY",
+        "name": "J Am Chem Soc"
+      },
+      "pages": "14158-14168",
+      "pubmed": {
+        "pubmedId": "32697091",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32697091"
+      },
+      "title": "Synthetic-Bioinformatic Natural Product Antibiotics with Diverse Modes of Action",
+      "volume": "142",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_25434",
+  "hemoliticCytotoxicActivities": [],
+  "id": 25434,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 22,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 9027,
+      "note": "",
+      "position1": 1,
+      "position2": 9,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Myristic acid, Tetradecanoic acid",
+    "molarMass": 0.0,
+    "name": "C14",
+    "pubchemCid": "11005",
+    "smiles": "CCCCCCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=15DEyzk-85RuSvN52u7wOAIjWuzUzESS4&sz=w1000"
+  },
+  "name": "SyCPA 12",
+  "noteReference": "<p><span class=\"note\">SyCPA 12 is inspired by nonribosomal peptide \nsynthetase gene cluster Dickeya dadantii Ech586; GenBank accession \nnumber NC_013592.1</span></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xnlXsPxfT",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093894,
+      "lastUpdatedAt": "2026-09-05T05:07:56.264486",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCCCCC(=O)N[C@@H]1CNC(=O)[C@H]([C@@H](C)O)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@@H](CCCN)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](CO)NC(=O)[C@H](CCCN)NC(=O)[C@@H](CC(C)C)NC(=O)[C@@H](CC(N)=O)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1NTX_BluppAuEgm9V23kfY2VImrCwDiQy&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "0.0625",
+      "antibioticId": null,
+      "antibioticName": "Polymyxin",
+      "antibioticPeptideActivity": "0.0156",
+      "fici": "0.375",
+      "id": 5634,
+      "peptideActivity": "16",
+      "peptideAntibioticActivity": "2",
+      "peptideId": 25434,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "0.15",
+      "antibioticId": null,
+      "antibioticName": "Polymyxin",
+      "antibioticPeptideActivity": "0.04",
+      "fici": "0.767",
+      "id": 5635,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 25434,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Klebsiella pneumoniae ATCC 10031"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "0.3",
+      "antibioticId": null,
+      "antibioticName": "Polymyxin",
+      "antibioticPeptideActivity": "0.07",
+      "fici": "0.358",
+      "id": 5636,
+      "peptideActivity": "32",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 25434,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Acinetobacter baumannii ATCC 17978"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "0.15",
+      "antibioticId": null,
+      "antibioticName": "Polymyxin",
+      "antibioticPeptideActivity": "0.04",
+      "fici": "0.892",
+      "id": 5637,
+      "peptideActivity": ">64",
+      "peptideAntibioticActivity": "32",
+      "peptideId": 25434,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 201858,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 25434,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis 168"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 201859,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 25434,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Enterococcus faecium Com15",
+        "name": "Enterococcus faecium Com15"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 201860,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "MRSA",
+      "peptideId": 25434,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus USA 300"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 201861,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 25434,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 201862,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 25434,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 10031"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 201863,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 25434,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 17978"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">64",
+      "id": 201864,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 25434,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Enterobacter cloacae ATCC 14037",
+        "name": "Enterobacter cloacae ATCC 14037"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">64",
+      "id": 201865,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 25434,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">12.5",
+      "id": 201866,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 25434,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Rv"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 201867,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Not active up to 100 µg/ml",
+      "peptideId": 25434,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 25333,
+      "modificationType": {
+        "description": "(2R)-2,3-diaminopropanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAP",
+        "pubchemCid": "638152",
+        "smiles": "O=C(O)[C@H](N)CN",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1pM7peEbrHB5hV9riHIuKpbzfeg0RTz1q&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 25334,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 25335,
+      "modificationType": {
+        "description": "D-Ornithine",
+        "molarMass": 0.0,
+        "name": "D-Orn",
+        "pubchemCid": "57211671",
+        "smiles": "OC([C@@](N)([H])CCCN)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1WMdgrXVwL-JDXd9uUJfFKWwdrXOD0gV2&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_25434"
+}

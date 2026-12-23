@@ -1,0 +1,179 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Kuczer M",
+          "name": "Kuczer M"
+        },
+        {
+          "description": "Majewska A",
+          "name": "Majewska A"
+        },
+        {
+          "description": "Zahorska R",
+          "name": "Zahorska R"
+        }
+      ],
+      "id": 18282,
+      "journal": {
+        "description": "Chemical Biology & Drug Design",
+        "name": "Chem Biol Drug Des"
+      },
+      "pages": "302–309",
+      "pubmed": {
+        "pubmedId": "22883213",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22883213"
+      },
+      "title": "New alloferon analogues: synthesis and antiviral properties.",
+      "volume": "81",
+      "year": 2013
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_15556",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 14102,
+      "ionicStrength": "",
+      "note": "Not active up to 255 µM",
+      "peptideId": 15556,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Vero cells"
+      },
+      "unit": null
+    }
+  ],
+  "id": 15556,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Alloferon [H14-Cl-PHE]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XGVSGHGQHGVHG",
+  "sequenceLength": 13,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || You can find the tautomers' structures on the Help page.",
+      "id": 7076428,
+      "lastUpdatedAt": "2026-09-05T05:05:52.813729",
+      "manuallyEdited": false,
+      "pubChemCid": "71520130",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/71520130",
+      "smiles": "CC(C)[C@H](NC(=O)CNC(=O)[C@@H](N)Cc1ccc(Cl)cc1)C(=O)N[C@@H](CO)C(=O)NCC(=O)N[C@@H](Cc1cnc[nH]1)C(=O)NCC(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)NCC(=O)O)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=154A3KFhLqop4ZTQHzWozGMRzuR0175oX&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || You can find the tautomers' structures on the Help page.",
+      "id": 7076429,
+      "lastUpdatedAt": "2026-09-05T05:05:52.816721",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)[C@H](NC(=O)CNC(=O)[C@@H](N)Cc1ccc(Cl)cc1)C(=O)N[C@@H](CO)C(=O)NCC(=O)N[C@@H](Cc1c[nH]cn1)C(=O)NCC(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)NCC(=O)O)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Qp4mm5zIus-vKvqeT7KPx1MOrQ7GwvQ0&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 144.0758,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 REP"
+      },
+      "activityMeasureValue": "IC50 REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "110",
+      "id": 120075,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "In VERO cells",
+      "peptideId": 15556,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Herpes simplex virus 1 McIntyre strain",
+        "name": "HSV-1 McIntyre strain"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus replication"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 12780,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P83412",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P83412"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 13849,
+      "modificationType": {
+        "description": "4-Chloro-L-phenylalanine",
+        "molarMass": 0.0,
+        "name": "4-Cl-Phe",
+        "pubchemCid": "736190",
+        "smiles": "N[C@@H](CC1=CC=C(Cl)C=C1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1K3Pl1cMcagRD6HwIS1TgycTZjDWcsJ6C&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15556"
+}

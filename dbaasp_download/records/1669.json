@@ -1,0 +1,462 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Ma Y"
+        },
+        {
+          "description": "",
+          "name": "Liu C"
+        },
+        {
+          "description": "",
+          "name": "Liu X"
+        },
+        {
+          "description": "",
+          "name": "Wu J"
+        },
+        {
+          "description": "",
+          "name": "Yang H"
+        },
+        {
+          "description": "",
+          "name": "Wang Y"
+        },
+        {
+          "description": "",
+          "name": "Li J"
+        },
+        {
+          "description": "",
+          "name": "Yu H"
+        },
+        {
+          "description": "",
+          "name": "Lai R"
+        }
+      ],
+      "id": 1262,
+      "journal": {
+        "description": "GENOMICS",
+        "name": "Genomics"
+      },
+      "pages": "66-71",
+      "pubmed": {
+        "pubmedId": "19778602",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/19778602"
+      },
+      "title": "Peptidomics and genomics analysis of novel antimicrobial peptides from the frog, Rana nigrovittata",
+      "volume": "95",
+      "year": 2010
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_1669",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 1162,
+      "ionicStrength": "",
+      "note": "No detectable hemolytic activity at 100 µg/ml",
+      "peptideId": 1669,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rabbit erythrocytes"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 1163,
+      "ionicStrength": "",
+      "note": "No detectable degranulation up to 50 µg/ml",
+      "peptideId": 1669,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rat mast cells"
+      },
+      "unit": null
+    }
+  ],
+  "id": 1669,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 448,
+      "note": null,
+      "position1": 1,
+      "position2": 13,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Nigroain-D3",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "CVHWQTNTARTSCIGP"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.44"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.31"
+    },
+    {
+      "name": "Net Charge",
+      "value": "1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "8.14"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "22"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "11"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.08"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.44"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "60.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.75"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.11"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "CVHWQTNTARTSCIGP",
+  "sequenceLength": 16,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7050493,
+      "lastUpdatedAt": "2026-09-05T05:02:55.062847",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H]1CSSC[C@H](N)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc2cnc[nH]2)C(=O)N[C@@H](Cc2c[nH]c3ccccc23)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CO)C(=O)N1)C(=O)NCC(=O)N1CCC[C@H]1C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Pjzgz4evnMMfyLXpPlkbeGVUByQQ_Rbi&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7050494,
+      "lastUpdatedAt": "2026-09-05T05:02:55.06608",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H]1CSSC[C@H](N)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc2c[nH]cn2)C(=O)N[C@@H](Cc2c[nH]c3ccccc23)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CO)C(=O)N1)C(=O)NCC(=O)N1CCC[C@H]1C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1k8SRuwi5vIx57LyXhI51VqQ8W_oyqk0T&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7050495,
+      "lastUpdatedAt": "2026-09-05T05:02:55.069097",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H]1CSSC[C@H](N)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc2c[nH]cn2)C(=O)N[C@@H](Cc2c[nH]c3ccccc23)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CO)C(=O)N1)C(=O)NCC(=O)N1CCC[C@H]1C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Eirm3Z6eebBWsEp3g80KSkmvUX8rjUjr&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7050496,
+      "lastUpdatedAt": "2026-09-05T05:02:55.072145",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H]1CSSC[C@H](N)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc2cnc[nH]2)C(=O)N[C@@H](Cc2c[nH]c3ccccc23)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CO)C(=O)N1)C(=O)NCC(=O)N1CCC[C@H]1C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1uZYrzNW1fPjVj0cVSFc2ZFb_imw2hQhv&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": null,
+      "id": 481,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": null,
+      "plasmid": null,
+      "source": "Rana nigrovittata",
+      "subkingdom": "Eumetazoa"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 11582,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "No detectable antimicrobial activity up to 100 µg/ml",
+      "peptideId": 1669,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 11583,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "MRSA; No detectable antimicrobial activity up to 100 µg/ml",
+      "peptideId": 1669,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 43300"
+      },
+      "unit": null
+    },
+    {
+      "activity": 55.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "55.00",
+      "id": 11584,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 1669,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 110.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "110.00",
+      "id": 11585,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 1669,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 2002"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 11586,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "No detectable antimicrobial activity up to 100 µg/ml",
+      "peptideId": 1669,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ML-35p"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 11587,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "No detectable antimicrobial activity up to 100 µg/ml",
+      "peptideId": 1669,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 11588,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "No detectable antimicrobial activity up to 100 µg/ml",
+      "peptideId": 1669,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 1823,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "C0IL99",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/C0IL99"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_1669"
+}

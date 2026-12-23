@@ -1,0 +1,225 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Torrent M"
+        },
+        {
+          "description": "",
+          "name": "Valle J"
+        },
+        {
+          "description": "",
+          "name": "Nogués MV"
+        },
+        {
+          "description": "",
+          "name": "Boix E"
+        },
+        {
+          "description": "",
+          "name": "Andreu D"
+        }
+      ],
+      "id": 2308,
+      "journal": {
+        "description": "ANGEWANDTE CHEMIE INTERNATIONAL EDITION",
+        "name": "Angew Chem Int Ed Engl"
+      },
+      "pages": "10686-10689",
+      "pubmed": {
+        "pubmedId": "21928454",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/21928454"
+      },
+      "title": "The generation of antimicrobial peptide activity: a trade-off between charge and aggregation?",
+      "volume": "50",
+      "year": 2011
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_1293",
+  "hemoliticCytotoxicActivities": [],
+  "id": 1293,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "ADAMP17",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "AGTSLVKFFSSKMNK"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.13"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.09"
+    },
+    {
+      "name": "Net Charge",
+      "value": "3.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "11.00"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "14"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "35"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.01"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.31"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "60.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.73"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.99"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "AGTSLVKFFSSKMNK",
+  "sequenceLength": 15,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7049723,
+      "lastUpdatedAt": "2026-09-05T05:02:49.832967",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CSCC[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](C)N)[C@@H](C)O)C(C)C)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=180bEXnYKtezTiuTYGpSGPqyQENX9GH3x&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.9664,
+      "activityMeasureGroup": {
+        "name": "MIC50"
+      },
+      "activityMeasureValue": "MIC50",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.8",
+      "id": 8323,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 1293,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli BL21(DE3)"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.296,
+      "activityMeasureGroup": {
+        "name": "MIC50"
+      },
+      "activityMeasureValue": "MIC50",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.0",
+      "id": 8324,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 1293,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Micrococcus luteus ATCC 7468"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_1293"
+}

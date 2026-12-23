@@ -1,0 +1,241 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Xiao Y"
+        },
+        {
+          "description": "",
+          "name": "Meng F"
+        },
+        {
+          "description": "",
+          "name": "Qiu D"
+        },
+        {
+          "description": "",
+          "name": "Yang X"
+        }
+      ],
+      "id": 4309,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "253-260",
+      "pubmed": {
+        "pubmedId": "22497806",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22497806"
+      },
+      "title": "Two novel antimicrobial peptides purified from the symbiotic bacteria Xenorhabdus budapestensis NMC-10.",
+      "volume": "35",
+      "year": 2012
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_3927",
+  "hemoliticCytotoxicActivities": [],
+  "id": 3927,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Antimicrobial peptide EP-20",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "EGPVGLADPDGPASAPLGAP"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.38"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.10"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-3.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "2.79"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "30"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "94"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.36"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.31"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "60.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.06"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.13"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "EGPVGLADPDGPASAPLGAP",
+  "sequenceLength": 20,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7054497,
+      "lastUpdatedAt": "2026-09-05T05:03:22.718724",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)CNC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)CNC(=O)[C@@H](N)CCC(=O)O)C(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(=O)O)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)N1CCC[C@H]1C(=O)N[C@@H](C)C(=O)N[C@@H](CO)C(=O)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CC(C)C)C(=O)NCC(=O)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1aKa-meQq--W0MeOu5Bs8TccRiIIN4hoo&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 1643,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Xenorhabdus budapestensis",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 3.14,
+      "activityMeasureGroup": {
+        "name": "EC50"
+      },
+      "activityMeasureValue": "EC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "3.14",
+      "id": 28349,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 3927,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Phytophthora capsici"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 22.37,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "EC90"
+      },
+      "activityMeasureValue": "EC90",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "22.37",
+      "id": 28353,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 3927,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Phytophthora capsici"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 3042,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "B3A0L3",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/B3A0L3"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_3927"
+}

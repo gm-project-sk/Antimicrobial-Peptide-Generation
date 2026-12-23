@@ -1,0 +1,218 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Rotem S"
+        },
+        {
+          "description": "",
+          "name": "Radzishevsky I"
+        },
+        {
+          "description": "",
+          "name": "Mor A"
+        }
+      ],
+      "id": 7498,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "2666-2672",
+      "pubmed": {
+        "pubmedId": "16870756",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/16870756"
+      },
+      "title": "Physicochemical properties that enhance discriminative antibacterial activity of short dermaseptin derivatives.",
+      "volume": "50",
+      "year": 2006
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_6667",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 24.66285,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "15±3",
+      "id": 5367,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 6667,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 6667,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "NC12-K-Dermaseptin S4 (1-13) [M4K]",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XKALWKTLLKKVLKA",
+  "sequenceLength": 15,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7059854,
+      "lastUpdatedAt": "2026-09-05T05:03:59.023365",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)CCCCCCCCCCCN)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](C)C(N)=O)C(C)C)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1bRNp8V8Be5bNDL7xbMPUEYB7z-EreMMX&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 3.617218,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "2.2±0.8",
+      "id": 46456,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 6667,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.466285,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "1.5±0",
+      "id": 46457,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 6667,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 5918,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P80280",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P80280"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21178,
+      "modificationType": {
+        "description": "12-Aminododecanoic acid, 12-Aminolauric acid",
+        "molarMass": 0.0,
+        "name": "12-NH2-C12",
+        "pubchemCid": "69661",
+        "smiles": "NCCCCCCCCCCCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1zalYSCxisw585fETc6HRFvAECTYRmiti&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_6667"
+}

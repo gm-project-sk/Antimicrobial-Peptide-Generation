@@ -1,0 +1,328 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Pettit GR",
+          "name": "Pettit GR"
+        },
+        {
+          "description": "Gao F",
+          "name": "Gao F"
+        },
+        {
+          "description": "Schmidt JM",
+          "name": "Schmidt JM"
+        },
+        {
+          "description": "Chapuis JC",
+          "name": "Chapuis JC"
+        },
+        {
+          "description": "Cerny RL",
+          "name": "Cerny RL"
+        }
+      ],
+      "id": 27582,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry Letters",
+        "name": "Bioorg Med Chem Lett"
+      },
+      "pages": "2935-2940",
+      "pubmed": {
+        "pubmedId": "",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/"
+      },
+      "title": "Isolation and structure of axinastatin 5 from a republic of comoros marine sponge",
+      "volume": "4",
+      "year": 1994
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_23318",
+  "hemoliticCytotoxicActivities": [],
+  "id": 23318,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 8491,
+      "note": "",
+      "position1": 1,
+      "position2": 8,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Hymenistatin I",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "IIPPYVPL",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7090319,
+      "lastUpdatedAt": "2026-09-05T05:07:29.919629",
+      "manuallyEdited": false,
+      "pubChemCid": "10102206",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/10102206",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@H](CC(C)C)NC(=O)[C@@H]2CCCN2C(=O)[C@H](C(C)C)NC(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@@H]2CCCN2C(=O)[C@@H]2CCCN2C(=O)[C@H]([C@@H](C)CC)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FxuCtEZzCLw-8CST-JT4TqC_HloAhnkI&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5668,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Phakellia fusca",
+      "subkingdom": "Porifera"
+    },
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5669,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Stylissa carteri",
+      "subkingdom": "Porifera"
+    },
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5670,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Hymeniacidon sp.",
+      "subkingdom": "Porifera"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.04,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.04",
+      "id": 184003,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 23318,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human epithelial carcinoma OVCAR-3",
+        "name": "Human epithelial carcinoma OVCAR-3"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.3,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.3",
+      "id": 184004,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 23318,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human glioblastoma SF-295",
+        "name": "Human glioblastoma SF-295"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.7,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.7",
+      "id": 184005,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 23318,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human renal carcinoma A498"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.3,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.3",
+      "id": 184006,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 23318,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma NCI-H460"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.1,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.1",
+      "id": 184007,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 23318,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human colon adenocarcinoma KM20L2",
+        "name": "Human colon adenocarcinoma KM20L2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.06,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.06",
+      "id": 184008,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 23318,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human skin melanoma SK-MEL-5",
+        "name": "Human skin melanoma SK-MEL-5"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Mitochondrial membrane",
+      "name": "Mitochondrial membrane"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_23318"
+}

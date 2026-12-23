@@ -1,0 +1,666 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "50",
+      "id": 374,
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 9994,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "",
+        "name": "Candida tropicalis ATCC 13803"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Singh K"
+        },
+        {
+          "description": "",
+          "name": "Shekhar S"
+        },
+        {
+          "description": "Yadav Y",
+          "name": "Yadav Y"
+        },
+        {
+          "description": "",
+          "name": "Xess I"
+        },
+        {
+          "description": "",
+          "name": "Dey S"
+        }
+      ],
+      "id": 11560,
+      "journal": {
+        "description": "JOURNAL OF PEPTIDE SCIENCE",
+        "name": "J Pept Sci"
+      },
+      "pages": "228-235",
+      "pubmed": {
+        "pubmedId": "28120548",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28120548"
+      },
+      "title": "DS6: anticandidal, antibiofilm peptide against Candida tropicalis and exhibit synergy with commercial drug.",
+      "volume": "23",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_9994",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 400.0,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "400",
+      "id": 8297,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 8298,
+      "ionicStrength": "",
+      "note": "Not active up to 80 µM",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human embryonic kidney HEK293 cells"
+      },
+      "unit": null
+    }
+  ],
+  "id": 9994,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "DS6",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "CKYLLKWR"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.19"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.55"
+    },
+    {
+      "name": "Net Charge",
+      "value": "3.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.42"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "15"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "79"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.30"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.43"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "80.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "2.72"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.00"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "CKYLLKWR",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7066259,
+      "lastUpdatedAt": "2026-09-05T05:04:41.49451",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CS)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1TJ0a8mDITATrxAfRTL-EtLtraxdvmdgC&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7066260,
+      "lastUpdatedAt": "2026-09-05T05:04:41.497441",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CS)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCCN=C(N)N)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=17mcR6OV_ILgKVvdWdILbCuFKuud6RAt7&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.  N.B. Interactions with periodic self are possible given box dimensions derived from starting conformation.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "2",
+      "antibioticId": null,
+      "antibioticName": "Fluconazole",
+      "antibioticPeptideActivity": "",
+      "fici": "0.56",
+      "id": 516,
+      "peptideActivity": "12.5",
+      "peptideAntibioticActivity": "",
+      "peptideId": 9994,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Candida tropicalis ATCC 13803"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Amphotericin B",
+      "antibioticPeptideActivity": "",
+      "fici": "0.37",
+      "id": 517,
+      "peptideActivity": "12.5",
+      "peptideAntibioticActivity": "",
+      "peptideId": 9994,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Candida tropicalis ATCC 13803"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Fluconazole",
+      "antibioticPeptideActivity": "",
+      "fici": "0.3",
+      "id": 518,
+      "peptideActivity": "12.5",
+      "peptideAntibioticActivity": "",
+      "peptideId": 9994,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Candida tropicalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Amphotericin B",
+      "antibioticPeptideActivity": "",
+      "fici": "0.5",
+      "id": 519,
+      "peptideActivity": "12.5",
+      "peptideAntibioticActivity": "",
+      "peptideId": 9994,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Candida tropicalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E2-2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "25",
+      "id": 73740,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans SC5314"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E2-2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "12.5",
+      "id": 73741,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Candida tropicalis ATCC 13803"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E2-2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "50",
+      "id": 73742,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida parapsilosis ATCC 22019"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E2-2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "25",
+      "id": 73743,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Candida glabrata ATCC 15126"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E2-2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "25",
+      "id": 73744,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida krusei ATCC 6258"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E2-2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "25-50",
+      "id": 73745,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "clinical isolates 5315 and 5389",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida parapsilosis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E2-2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "50-100",
+      "id": 73746,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "Clinical isolates 5348, 5385, 5529, 5600, 5642",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E2-2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "12.5",
+      "id": 73747,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "clinical isolates 5395, 5300, 5487, 5525, 5699, 5641, 5645",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida tropicalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E2-2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "50",
+      "id": 73748,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "Clinical isolates 5427, 5442, 5700, 5481",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida glabrata"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MFC"
+      },
+      "activityMeasureValue": "MFC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "25",
+      "id": 73749,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Agar",
+        "name": "SDA"
+      },
+      "note": "",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Candida tropicalis ATCC 13803"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MFC"
+      },
+      "activityMeasureValue": "MFC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "50",
+      "id": 73750,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Agar",
+        "name": "SDA"
+      },
+      "note": "clinical isolate",
+      "peptideId": 9994,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida tropicalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_9994"
+}

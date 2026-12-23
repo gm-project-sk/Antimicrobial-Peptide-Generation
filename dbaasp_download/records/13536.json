@@ -1,0 +1,432 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Hai Nan Y",
+          "name": "Hai Nan Y"
+        },
+        {
+          "description": "",
+          "name": "Jacob B"
+        },
+        {
+          "description": "",
+          "name": "Kim Y"
+        },
+        {
+          "description": "",
+          "name": "Yub Shin SY"
+        }
+      ],
+      "id": 15938,
+      "journal": {
+        "description": "JOURNAL OF PEPTIDE SCIENCE",
+        "name": "J Pept Sci"
+      },
+      "pages": "740-747",
+      "pubmed": {
+        "pubmedId": "23109411",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23109411"
+      },
+      "title": "Linear bactenecin analogs with cell selectivity and anti-endotoxic activity.",
+      "volume": "18",
+      "year": 2012
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_13536",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 400.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "<10% Hemolysis",
+      "concentration": "400",
+      "id": 12214,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 13536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 13536,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Bactenecin-1, Bac1 [R1,4,9,12K][C3,11L]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KLLKIVVIKVLK"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.32"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-1.45"
+    },
+    {
+      "name": "Net Charge",
+      "value": "5.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "14.00"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "10"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "94"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.36"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.27"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "200.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.22"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.92"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KLLKIVVIKVLK",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7072808,
+      "lastUpdatedAt": "2026-09-05T05:05:27.095158",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(N)=O)C(C)C)[C@@H](C)CC)C(C)C)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1d2kdAqbME4DWbCgP1FnDBIejb9ofe7ml&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "12.5",
+      "id": 105521,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 13536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli KCTC 1682"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "12.5",
+      "id": 105522,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 13536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa KCTC 1637"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "6.25",
+      "id": 105523,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 13536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Salmonella typhimurium KCTC 1926"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "12.5",
+      "id": 105524,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 13536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis KCTC 3068"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "12.5",
+      "id": 105525,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 13536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis KCTC 1917"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "12.5",
+      "id": 105526,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 13536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus KCTC 1621"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 400.0,
+      "activityMeasureGroup": {
+        "name": "10-20% Killing"
+      },
+      "activityMeasureValue": "<20% Killing",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "400",
+      "id": 105527,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 13536,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Murine macrophage cells RAW 264.7",
+        "name": "Murine macrophage cells RAW 264.7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 11201,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P22226",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P22226"
+    },
+    {
+      "description": "",
+      "id": 11202,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "L8HPZ1",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/L8HPZ1"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_13536"
+}

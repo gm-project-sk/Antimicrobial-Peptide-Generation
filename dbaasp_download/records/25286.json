@@ -1,0 +1,201 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "2-(penta-1,3-diene)-cinnamic acid",
+    "molarMass": 0.0,
+    "name": "2-(E)1,3-C5-CIN",
+    "smiles": "C/C=C/C=C/C1=C(/C=C/C(O)=O)C=CC=C1",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=12rf8zAMGRynrg9xg7zb9-dd7i1IAQ4YM&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Yang Z",
+          "name": "Yang Z"
+        },
+        {
+          "description": "Sun C",
+          "name": "Sun C"
+        },
+        {
+          "description": "",
+          "name": "Liu Z"
+        },
+        {
+          "description": "",
+          "name": "Liu Q"
+        },
+        {
+          "description": "Zhang T",
+          "name": "Zhang T"
+        },
+        {
+          "description": "Ju J",
+          "name": "Ju J"
+        },
+        {
+          "description": "",
+          "name": "Ma J"
+        }
+      ],
+      "id": 29727,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "1666-1673",
+      "pubmed": {
+        "pubmedId": "32338895",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32338895"
+      },
+      "title": "Production of Antitubercular Depsipeptides via Biosynthetic Engineering of Cinnamoyl Units",
+      "volume": "83",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_25286",
+  "hemoliticCytotoxicActivities": [],
+  "id": 25286,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 9002,
+      "note": "",
+      "position1": 1,
+      "position2": 10,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "2-(penta-1,3-diene)-cinnamic acid",
+    "molarMass": 0.0,
+    "name": "2-(E)1,3-C5-CIN",
+    "smiles": "C/C=C/C=C/C1=C(/C=C/C(O)=O)C=CC=C1",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=12rf8zAMGRynrg9xg7zb9-dd7i1IAQ4YM&sz=w1000"
+  },
+  "name": "Atratumycin B",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "TSWnXPvGly",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093652,
+      "lastUpdatedAt": "2026-09-05T05:07:54.421083",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "C/C=C/C=C/c1ccccc1/C=C/C(=O)N[C@@H]1C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc2c[nH]c3ccccc23)C(=O)N[C@H](CC(N)=O)C(=O)N[C@@H]([C@H](O)c2ccccc2)C(=O)N2CCC[C@H]2C(=O)N[C@H](C(C)C)C(=O)NCC(=O)N[C@H](CC(C)C)C(=O)N[C@H](Cc2ccc(O)cc2)C(=O)O[C@@H]1C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ydnjWHgfBDl1nHkH5zLd7iHl78_XlO6_&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5756,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "deep sea-derived Streptomyces",
+      "plasmid": null,
+      "source": "Streptomyces atratus SCSIO ZH16",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 3.2075338,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.3",
+      "id": 200546,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 25286,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Rv"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 25270,
+      "modificationType": {
+        "description": "3-hydroxy-L-phenylalanine; L-threo-3-Phenylserine",
+        "molarMass": 0.0,
+        "name": "3-OH-Phe",
+        "pubchemCid": "111178",
+        "smiles": "N[C@@H]([C@@](O)([H])C1=CC=CC=C1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UEPsWQLwsFyP4jfmUy6B1wraU4WyOEI4&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_25286"
+}

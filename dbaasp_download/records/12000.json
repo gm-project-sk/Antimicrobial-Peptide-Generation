@@ -1,0 +1,307 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "3,5-bis(methyl)toluic acid, 3,4,5-Trimethylbenzoic acid",
+    "molarMass": 0.0,
+    "name": "3,5 Bis-(Me)Tol",
+    "pubchemCid": "136849",
+    "smiles": "CC1=C(C)C=C(C(O)=O)C=C1C",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13bxjPXM9rzMWVnJLLo8Rb7McAF2GU-i4&sz=w1000"
+  },
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "Minimum Biofilm Inhibitory Concentration",
+        "name": "MBIC"
+      },
+      "activityMeasureValue": "MBIC",
+      "cfu": "1E7",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": ">128",
+      "id": 2393,
+      "medium": {
+        "description": "M63 minimal medium",
+        "name": "M63"
+      },
+      "note": "",
+      "peptideId": 12000,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Di Bonaventura I",
+          "name": "Di Bonaventura I"
+        },
+        {
+          "description": "",
+          "name": "et al."
+        }
+      ],
+      "id": 14019,
+      "journal": {
+        "description": "Chemical Communications (Camb)",
+        "name": "Chem Commun (Camb)"
+      },
+      "pages": "5130-5133",
+      "pubmed": {
+        "pubmedId": "29717727",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29717727"
+      },
+      "title": "An antimicrobial bicyclic peptide from chemical space against multidrug resistant Gram-negative bacteria.",
+      "volume": "54",
+      "year": 2018
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_12000",
+  "hemoliticCytotoxicActivities": [],
+  "id": 12000,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 28,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 7129,
+      "note": "0 - N terminal 3,5 Bis-(Meth)Tol",
+      "position1": 0,
+      "position2": 7,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 28,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 7130,
+      "note": "0 - N terminal 3,5 Bis-(Meth)Tol",
+      "position1": 0,
+      "position2": 9,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "3,5-bis(methyl)toluic acid, 3,4,5-Trimethylbenzoic acid",
+    "molarMass": 0.0,
+    "name": "3,5 Bis-(Me)Tol",
+    "pubchemCid": "136849",
+    "smiles": "CC1=C(C)C=C(C(O)=O)C=C1C",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13bxjPXM9rzMWVnJLLo8Rb7McAF2GU-i4&sz=w1000"
+  },
+  "name": "bp15",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "LKLKKKCKCLLLKKLL"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.56"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.27"
+    },
+    {
+      "name": "Net Charge",
+      "value": "7.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.81"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "20"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "153"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.11"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.27"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "60.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.61"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.91"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "LKLKKKCKCLLLKKLL",
+  "sequenceLength": 16,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7069918,
+      "lastUpdatedAt": "2026-09-05T05:05:07.062303",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "Cc1c2cc3cc1CSC[C@@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CSC2)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC3=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1GG-53HtEWK2xiA_rQ-p3uZAigse1VJet&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2",
+      "id": 91855,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 12000,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis BR151"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 91856,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 12000,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_12000"
+}

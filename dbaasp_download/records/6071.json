@@ -1,0 +1,238 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wang G"
+        },
+        {
+          "description": "",
+          "name": "Watson KM"
+        },
+        {
+          "description": "",
+          "name": "Peterkofsky A"
+        },
+        {
+          "description": "",
+          "name": "Buckheit RW Jr"
+        }
+      ],
+      "id": 6845,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "1343-1346",
+      "pubmed": {
+        "pubmedId": "20086159",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/20086159"
+      },
+      "title": "Identification of novel human immunodeficiency virus type 1-inhibitory peptides based on the antimicrobial peptide database.",
+      "volume": "54",
+      "year": 2010
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_6071",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 50.005222,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureForLysisValue": "50% Cell death",
+      "concentration": ">25.1",
+      "id": 5081,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 6071,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "CEM-SS cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 6071,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "GFNEIVQDIEDFLQNLV"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "2.25"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.13"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-3.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.42"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "16"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "93"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.52"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.19"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "5.55"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "160.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.30"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.91"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "GFNEIVQDIEDFLQNLV",
+  "sequenceLength": 17,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7058499,
+      "lastUpdatedAt": "2026-09-05T05:03:50.536331",
+      "manuallyEdited": false,
+      "pubChemCid": "49777322",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/49777322",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc1ccccc1)NC(=O)CN)[C@@H](C)CC)C(C)C)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(N)=O)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1rHMmJMMEJJ_3S1Sn5Ym4pd1PEmqnwtNv&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 50.005222,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 REP"
+      },
+      "activityMeasureValue": "IC50 REP",
+      "cfu": null,
+      "cfuGroup": null,
+      "concentration": ">25.1",
+      "id": 43433,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 6071,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1 IIIB"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    },
+    {
+      "description": "",
+      "name": "Virus replication"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 5515,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P49913",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P49913"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_6071"
+}

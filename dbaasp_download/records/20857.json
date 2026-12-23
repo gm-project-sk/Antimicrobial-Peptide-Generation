@@ -1,0 +1,525 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Johnston CW",
+          "name": "Johnston CW"
+        },
+        {
+          "description": "Skinnider MA",
+          "name": "Skinnider MA"
+        },
+        {
+          "description": "Dejong CA",
+          "name": "Dejong CA"
+        },
+        {
+          "description": "Rees PN",
+          "name": "Rees PN"
+        },
+        {
+          "description": "Chen GM",
+          "name": "Chen GM"
+        },
+        {
+          "description": "Walker CG",
+          "name": "Walker CG"
+        },
+        {
+          "description": "French S",
+          "name": "French S"
+        }
+      ],
+      "id": 24711,
+      "journal": {
+        "description": "Nature Chemical Biology",
+        "name": "Nat Chem Biol"
+      },
+      "pages": "233-239",
+      "pubmed": {
+        "pubmedId": "26829473",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/26829473"
+      },
+      "title": "Assembly and clustering of natural antibiotics guides target identification.",
+      "volume": "12",
+      "year": 2016
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_20857",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 20028,
+      "ionicStrength": "",
+      "note": "Not active up to 256 µg/ml",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 20029,
+      "ionicStrength": "",
+      "note": "Not active up to 128 µg/ml",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human embryonic kidney HEK293 cells"
+      },
+      "unit": null
+    }
+  ],
+  "id": 20857,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 6912,
+      "note": "",
+      "position1": 3,
+      "position2": 11,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Telomycin A",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "DSTXAGXXXXX",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086017,
+      "lastUpdatedAt": "2026-09-05T05:06:59.491892",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C(O)C1NC(=O)C(C(C)c2c[nH]c3ccccc23)NC(=O)/C(=C\\c2c[nH]c3ccccc23)NC(=O)[C@@H]2[C@@H](O)CCN2C(=O)CNC(=O)[C@H](C)NC(=O)[C@H]([C@H](C)O)NC(=O)[C@@H](NC(=O)[C@H](CO)NC(=O)[C@@H](N)CC(=O)O)[C@@H](C)OC(=O)[C@@H]2[C@H](O)CCN2C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1y-rhJxf9DduyYmCetmus_AeiMb4X0ypQ&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4980,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces canus",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8",
+      "id": 163948,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus Newman"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 163949,
+      "ionicStrength": "500",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus Newman"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 163950,
+      "ionicStrength": "1000",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus Newman"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1",
+      "id": 163951,
+      "ionicStrength": "1500",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus Newman"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "128",
+      "id": 163952,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "telomycin-resistant mutant; also with 0.5M NaCl",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus Newman ClsA Q148stop",
+        "name": "Staphylococcus aureus Newman ClsA Q148stop"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "64",
+      "id": 163953,
+      "ionicStrength": "1000",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "telomycin-resistant mutant",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus Newman ClsA Q148stop",
+        "name": "Staphylococcus aureus Newman ClsA Q148stop"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 163954,
+      "ionicStrength": "1500",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "telomycin-resistant mutant",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus Newman ClsA Q148stop",
+        "name": "Staphylococcus aureus Newman ClsA Q148stop"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1",
+      "id": 163955,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis 168"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 163956,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "telomycin-resistant mutant",
+      "peptideId": 20857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Bacillus subtilis 168 Telo R",
+        "name": "Bacillus subtilis 168 Telo R"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Mitochondrial membrane",
+      "name": "Mitochondrial membrane"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19390,
+      "modificationType": {
+        "description": "Allo-Threonine",
+        "molarMass": 0.0,
+        "name": "Allo-Thr",
+        "pubchemCid": "99289",
+        "smiles": "C[C@@H]([C@@H](C(O)=O)N)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=172SloZQXjKuCd_2XdxtSsVRblk4IaKe4&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 19391,
+      "modificationType": {
+        "description": "trans-3-Hydroxyproline",
+        "molarMass": 0.0,
+        "name": "trans-3-Hyp",
+        "pubchemCid": "440575",
+        "smiles": "O=C([C@H]1NCC[C@@H]1O)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=19P0PgmqHAaVyrMxRBfKnOHvI7BIAd0Ai&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 19392,
+      "modificationType": {
+        "description": "2,3-Didehydrotryptophan, (E)-2-amino-3-(1H-indol-3-yl)prop-2-enoic acid",
+        "molarMass": 0.0,
+        "name": "DHTrp",
+        "pubchemCid": "9815605",
+        "smiles": "N/C(C(O)=O)=C/C1=CNC2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1LSb1yHBf1Z_PRgWyghUzv2WqG5cUVwKI&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 19393,
+      "modificationType": {
+        "description": "3-Methyl-L-Tryptophan",
+        "name": "3-Me-Trp",
+        "pubchemCid": "292170",
+        "smiles": "NC(C(O)=O)C(C)C1=CNC2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1qViRcWrM-PccK3UxRIV0lDG6rghj0Veo&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    },
+    {
+      "beforeModification": "",
+      "id": 19394,
+      "modificationType": {
+        "description": "3-Hydroxy-L-leucine",
+        "molarMass": 0.0,
+        "name": "3-OH-Leu",
+        "pubchemCid": "277776",
+        "smiles": "CC(C(O)C(C(O)=O)N)C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=10vGC3b0F46V8y_YGV_3wq8f-pzEKTUr-&sz=w1000"
+      },
+      "note": "erythro-OH-leu",
+      "position": 10
+    },
+    {
+      "beforeModification": "",
+      "id": 19395,
+      "modificationType": {
+        "description": "cis-3-Hydroxyproline",
+        "molarMass": 0.0,
+        "name": "cis-3-Hyp",
+        "pubchemCid": "7098652",
+        "smiles": "O=C(O)[C@@H]1[C@H](O)CCN1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=14y2Pufq1lAWEIZl8O3Lk1fmhSqa0hC3D&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_20857"
+}

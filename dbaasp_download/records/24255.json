@@ -1,0 +1,269 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "(E)-2-Heptenoic acid",
+    "molarMass": 0.0,
+    "name": "(E)2-C7",
+    "pubchemCid": "5282709",
+    "smiles": "CCCC/C=C/C(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=11go6yGwvYR0ISDtoOVFX84g6kpzeziux&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Carney DW",
+          "name": "Carney DW"
+        },
+        {
+          "description": "Schmitz KR",
+          "name": "Schmitz KR"
+        },
+        {
+          "description": "Truong JV",
+          "name": "Truong JV"
+        },
+        {
+          "description": "Sauer RT",
+          "name": "Sauer RT"
+        },
+        {
+          "description": "Sello JK",
+          "name": "Sello JK"
+        }
+      ],
+      "id": 28622,
+      "journal": {
+        "description": "JOURNAL OF THE AMERICAN CHEMICAL SOCIETY",
+        "name": "J Am Chem Soc"
+      },
+      "pages": "1922-1929",
+      "pubmed": {
+        "pubmedId": "24422534",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/24422534"
+      },
+      "title": "Restriction of the conformational dynamics of the cyclic acyldepsipeptide antibiotics improves their antibacterial activity",
+      "volume": "136",
+      "year": 2014
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24255",
+  "hemoliticCytotoxicActivities": [],
+  "id": 24255,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 8711,
+      "note": "",
+      "position1": 2,
+      "position2": 6,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "(E)-2-Heptenoic acid",
+    "molarMass": 0.0,
+    "name": "(E)2-C7",
+    "pubchemCid": "5282709",
+    "smiles": "CCCC/C=C/C(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=11go6yGwvYR0ISDtoOVFX84g6kpzeziux&sz=w1000"
+  },
+  "name": "ADEP 1e",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXPXAP",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7091800,
+      "lastUpdatedAt": "2026-09-05T05:07:41.257956",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCC/C=C/C(=O)N[C@@H](Cc1cc(F)cc(F)c1)C(=O)N[C@@H]1C(=O)N2CCC[C@H]2C(=O)N(C)[C@@H](C)C(=O)N[C@@H](C)C(=O)N2CCC[C@H]2C(=O)O[C@H]1C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1VjEiqF4db0Qw2drAOV-7xlbcWRiDDeq4&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.098,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "0.098",
+      "id": 191624,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24255,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.003,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "3.65E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "0.003",
+      "id": 191625,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24255,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus pneumoniae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.00076,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "8.55E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "0.00076",
+      "id": 191626,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24255,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 24084,
+      "modificationType": {
+        "description": "3,5-Difluoro-L-phenylalanine",
+        "molarMass": 0.0,
+        "name": "3,5-F-PHE",
+        "pubchemCid": "716307",
+        "smiles": "N[C@@H](CC1=CC(F)=CC(F)=C1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1oOX5Rcb95Utodn37cPDsQgI5LfH-nzTs&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 24085,
+      "modificationType": {
+        "description": "Allo-Threonine",
+        "molarMass": 0.0,
+        "name": "Allo-Thr",
+        "pubchemCid": "99289",
+        "smiles": "C[C@@H]([C@@H](C(O)=O)N)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=172SloZQXjKuCd_2XdxtSsVRblk4IaKe4&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 24086,
+      "modificationType": {
+        "description": "N-methyl-L-alanine",
+        "molarMass": 0.0,
+        "name": "Me-Ala",
+        "pubchemCid": "5288725",
+        "smiles": "C[C@](C(O)=O)([H])NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1cUuwYiXg4e0i1whO0gWsS0-iJqDiXg5L&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24255"
+}

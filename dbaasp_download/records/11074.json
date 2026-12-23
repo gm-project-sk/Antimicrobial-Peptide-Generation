@@ -1,0 +1,796 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Jodoin J",
+          "name": "Jodoin J"
+        },
+        {
+          "description": "Hincke MT",
+          "name": "Hincke MT"
+        }
+      ],
+      "id": 12918,
+      "journal": {
+        "description": "Scientific Reports",
+        "name": "Sci Rep"
+      },
+      "pages": "2411",
+      "pubmed": {
+        "pubmedId": "29402952",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29402952"
+      },
+      "title": "Histone H5 is a potent Antimicrobial Agent and a template for novel Antimicrobial Peptides.",
+      "volume": "8",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_11074",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1000.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "2.0±1.4% Hemolysis",
+      "concentration": "1000",
+      "id": 9598,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rat erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 11074,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Histone H5",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "MTESLVLSPAPAKPKRVKAS"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.09"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "1.15"
+    },
+    {
+      "name": "Net Charge",
+      "value": "61.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "12.34"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "20"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "6"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.44"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.37"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "108.18"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "20.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.28"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.06"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "MTESLVLSPAPAKPKRVKASRRSASHPTYSEMIAAAIRAEKSRGGSSRQSIQKYIKSHYKVGHNADLQIKLSIRRLLAAGVLKQTKGVGASGSFRLAKSDKAKRSPGKKKKAVRRSTSPKKAARPRKARSPAKKPKATARKARKKSRASPKKAKKPKTVKAKSRKASKAKKVKRSKPRAKSGARKSPKKK",
+  "sequenceLength": 190,
+  "smiles": [],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": {
+        "name": "NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/protein/211862/"
+      },
+      "gene": "",
+      "id": 3470,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Gallus gallus",
+      "subkingdom": "Eumetazoa"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 3.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.8±1.7",
+      "id": 84293,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus cereus ATCC 11778"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.8,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.8±1.7",
+      "id": 84294,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus cereus ATCC 11778"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 84295,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 84296,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4±0",
+      "id": 84297,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Listeria monocytogenes ATCC 19112"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.4,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4.4±0.8",
+      "id": 84298,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain heart infusion agar",
+        "name": "BHIA"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Listeria monocytogenes ATCC 19112"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.4,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.4±0.8",
+      "id": 84299,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "MRSA",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 29247",
+        "name": "Staphylococcus aureus ATCC 29247"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.7,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.7±1.2",
+      "id": 84300,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "MRSA",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 29247",
+        "name": "Staphylococcus aureus ATCC 29247"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.8±0.4",
+      "id": 84301,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4±0",
+      "id": 84302,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.9,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4.9±1.5",
+      "id": 84303,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "E. coli ATCC 29425",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli K-12"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.7,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.7±2.3",
+      "id": 84304,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "E. coli ATCC 29425",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli K-12"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.9,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4.9±1.5",
+      "id": 84305,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli O157:H7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.9,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4.9±1.5",
+      "id": 84306,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli O157:H7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.9,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.9±1",
+      "id": 84307,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 15442"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.9,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.9±1",
+      "id": 84308,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 15442"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.9,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.9±1.8",
+      "id": 84309,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Salmonella typhimurium ATCC 1535",
+        "name": "Salmonella typhimurium ATCC 1535"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.9,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.9±1.8",
+      "id": 84310,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Salmonella typhimurium ATCC 1535",
+        "name": "Salmonella typhimurium ATCC 1535"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4±1.2",
+      "id": 84311,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "VRE",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 51299"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.4,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4.4±1.9",
+      "id": 84312,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "VRE",
+      "peptideId": 11074,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 51299"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    },
+    {
+      "name": "DNA / RNA"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 9118,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P02259",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P02259"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_11074"
+}

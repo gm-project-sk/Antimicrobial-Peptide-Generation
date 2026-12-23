@@ -1,0 +1,296 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Slingerland CJ",
+          "name": "Slingerland CJ"
+        },
+        {
+          "description": "Kotsogianni I",
+          "name": "Kotsogianni I"
+        },
+        {
+          "description": "Wesseling CMJ",
+          "name": "Wesseling CMJ"
+        },
+        {
+          "description": "Martin NI",
+          "name": "Martin NI"
+        }
+      ],
+      "id": 25060,
+      "journal": {
+        "description": "ACS Infectious Diseases",
+        "name": "ACS Infect Dis"
+      },
+      "pages": "2396-2404",
+      "pubmed": {
+        "pubmedId": "36342383",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/36342383"
+      },
+      "title": "Polymyxin Stereochemistry and Its Role in Antibacterial Activity and Outer Membrane Disruption.",
+      "volume": "8",
+      "year": 2022
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_21145",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21145,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 22,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 7235,
+      "note": "",
+      "position1": 3,
+      "position2": 9,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "D-Polymyxin AM02, D-PMBN",
+  "noteReference": "<p>PMBN retains the membrane disrupting abilities of Polymyxin despite lacking antibiotic activity.<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "txxxFlxxt",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086481,
+      "lastUpdatedAt": "2026-09-05T05:07:02.93196",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H]1NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H](CCN)NC(=O)[C@H](NC(=O)[C@@H](CCN)NC(=O)[C@H](N)[C@H](C)O)CCNC(=O)[C@@H]([C@H](C)O)NC(=O)[C@@H](CCN)NC(=O)[C@@H](CCN)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1GPFCt5xSRqGSRvmGBhEHNMxK25uWSbNK&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "8",
+      "antibioticId": null,
+      "antibioticName": "Rifampicin",
+      "antibioticPeptideActivity": "2",
+      "fici": "<=0.38",
+      "id": 4926,
+      "peptideActivity": ">=256",
+      "peptideAntibioticActivity": "32",
+      "peptideId": 21145,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "8",
+      "antibioticId": null,
+      "antibioticName": "Rifampicin",
+      "antibioticPeptideActivity": "2",
+      "fici": "<=0.38",
+      "id": 4927,
+      "peptideActivity": ">=256",
+      "peptideAntibioticActivity": "32",
+      "peptideId": 21145,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Escherichia coli mcr",
+        "name": "Escherichia coli mcr"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">=256",
+      "id": 166772,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21145,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">=256",
+      "id": 166773,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21145,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli mcr",
+        "name": "Escherichia coli mcr"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 20019,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 20020,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 20021,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 20022,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 20023,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_21145"
+}

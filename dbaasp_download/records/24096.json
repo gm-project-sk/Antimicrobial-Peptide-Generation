@@ -1,0 +1,349 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Huang ML",
+          "name": "Huang ML"
+        },
+        {
+          "description": "Shin SB",
+          "name": "Shin SB"
+        },
+        {
+          "description": "Torres VJ",
+          "name": "Torres VJ"
+        },
+        {
+          "description": "Benson MA",
+          "name": "Benson MA"
+        },
+        {
+          "description": "Kirshenbaum K",
+          "name": "Kirshenbaum K"
+        }
+      ],
+      "id": 28442,
+      "journal": {
+        "description": "",
+        "name": "ChemMedChem"
+      },
+      "pages": "114-122",
+      "pubmed": {
+        "pubmedId": "21990117",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/21990117"
+      },
+      "title": "A comparison of linear and cyclic peptoid oligomers as potent antimicrobial agents",
+      "volume": "7",
+      "year": 2012
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24096",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 250.0,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": ">250",
+      "id": 23210,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24096,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 250.0,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": ">250",
+      "id": 23211,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24096,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 24096,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "(NapNpm)3",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXXXXX",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7091560,
+      "lastUpdatedAt": "2026-09-05T05:07:39.364669",
+      "manuallyEdited": false,
+      "pubChemCid": "117797784",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/117797784",
+      "smiles": "CC(=O)N(CCCN)CC(=O)N(CC(=O)N(CCCN)CC(=O)N(CC(=O)N(CCCN)CC(=O)N(CC(N)=O)Cc1ccccc1)Cc1ccccc1)Cc1ccccc1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ssc8sNkWhb8oIDijaV6930buxkiJSqCa&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 125.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "125",
+      "id": 190610,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 24096,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis ATCC 6633"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 125.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "125",
+      "id": 190611,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 24096,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 250.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "250",
+      "id": 190612,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 24096,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 23567,
+      "modificationType": {
+        "description": "N-(3-aminopropyl)glycine",
+        "molarMass": 0.0,
+        "name": "Nap",
+        "pubchemCid": "10034670",
+        "smiles": "NCCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1IpC-ci-x4g_HKLbPb6cMN8WEseXhDRVi&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 23568,
+      "modificationType": {
+        "description": "N-(phenylmethyl)-glycine, N-Benzylglycine, Nphe",
+        "molarMass": 0.0,
+        "name": "Npm",
+        "pubchemCid": "86965",
+        "smiles": "OC(CNCC1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1G2FkLZOtE-49dxflBNbflCg76v6IjkSW&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 23569,
+      "modificationType": {
+        "description": "N-(3-aminopropyl)glycine",
+        "molarMass": 0.0,
+        "name": "Nap",
+        "pubchemCid": "10034670",
+        "smiles": "NCCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1IpC-ci-x4g_HKLbPb6cMN8WEseXhDRVi&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 23570,
+      "modificationType": {
+        "description": "N-(phenylmethyl)-glycine, N-Benzylglycine, Nphe",
+        "molarMass": 0.0,
+        "name": "Npm",
+        "pubchemCid": "86965",
+        "smiles": "OC(CNCC1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1G2FkLZOtE-49dxflBNbflCg76v6IjkSW&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 23571,
+      "modificationType": {
+        "description": "N-(3-aminopropyl)glycine",
+        "molarMass": 0.0,
+        "name": "Nap",
+        "pubchemCid": "10034670",
+        "smiles": "NCCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1IpC-ci-x4g_HKLbPb6cMN8WEseXhDRVi&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 23572,
+      "modificationType": {
+        "description": "N-(phenylmethyl)-glycine, N-Benzylglycine, Nphe",
+        "molarMass": 0.0,
+        "name": "Npm",
+        "pubchemCid": "86965",
+        "smiles": "OC(CNCC1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1G2FkLZOtE-49dxflBNbflCg76v6IjkSW&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24096"
+}

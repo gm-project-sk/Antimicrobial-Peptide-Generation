@@ -1,0 +1,418 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Capric acid, Decanoic acid",
+    "molarMass": 0.0,
+    "name": "C10",
+    "pubchemCid": "2969",
+    "smiles": "CCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jyta_aVOht6Yx4cnyav2PyqMqrdnkGgg&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Rabanal F",
+          "name": "Rabanal F"
+        },
+        {
+          "description": "Grau-Campistany A",
+          "name": "Grau-Campistany A"
+        },
+        {
+          "description": "",
+          "name": "Vila-Farres X"
+        },
+        {
+          "description": "Gonzalez-Linares J",
+          "name": "Gonzalez-Linares J"
+        },
+        {
+          "description": "Borràs M",
+          "name": "Borràs M"
+        },
+        {
+          "description": "",
+          "name": "Vila J"
+        },
+        {
+          "description": "Manresa A",
+          "name": "Manresa A"
+        },
+        {
+          "description": "Cajal Y",
+          "name": "Cajal Y"
+        }
+      ],
+      "id": 12819,
+      "journal": {
+        "description": "Scientific Reports",
+        "name": "Sci Rep"
+      },
+      "pages": "10558",
+      "pubmed": {
+        "pubmedId": "26024044",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/26024044"
+      },
+      "title": "A bioinspired peptide scaffold with high antibiotic activity and low in vivo toxicity.",
+      "volume": "5",
+      "year": 2015
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_10990",
+  "hemoliticCytotoxicActivities": [],
+  "id": 10990,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 4014,
+      "note": "",
+      "position1": 4,
+      "position2": 10,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Capric acid, Decanoic acid",
+    "molarMass": 0.0,
+    "name": "C10",
+    "pubchemCid": "2969",
+    "smiles": "CCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jyta_aVOht6Yx4cnyav2PyqMqrdnkGgg&sz=w1000"
+  },
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XTXCXfXXXc",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7068083,
+      "lastUpdatedAt": "2026-09-05T05:04:54.182298",
+      "manuallyEdited": false,
+      "pubChemCid": "132569530",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/132569530",
+      "smiles": "CCCCCCCCCC(=O)N[C@@H](CCN)C(=O)N[C@H](C(=O)N[C@@H](CCN)C(=O)N[C@H]1CSSC[C@H](C(N)=O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCN)NC(=O)[C@H](CCCC)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CCN)NC1=O)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=14kE8ycjWXmwmC9FW60cNBh1tPwfrqZBV&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 83723,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1",
+      "id": 83724,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 9027"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 83725,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 8739"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.5",
+      "id": 83726,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR E. coli NDM-1, MAC 21a, VAL 10, nalidixic acid resistant VAL 5",
+      "peptideId": 10990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli NDM-1",
+        "name": "Escherichia coli NDM-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 83727,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "imipenem resistant P. aeruginosa 40b",
+      "peptideId": 10990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.5",
+      "id": 83728,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR P. aeruginosa 38a",
+      "peptideId": 10990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Pseudomonas aeruginosa 38a",
+        "name": "Pseudomonas aeruginosa 38a"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 9275,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 9276,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 9277,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 9279,
+      "modificationType": {
+        "description": "Norleucine, 2-aminohexanoic acid",
+        "molarMass": 0.0,
+        "name": "NLE",
+        "pubchemCid": "21236",
+        "smiles": "N[C@](CCCC)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1cGyQsdfP5XJhof8rdWZga7sI1YYNq7xm&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 9280,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 9281,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_10990"
+}

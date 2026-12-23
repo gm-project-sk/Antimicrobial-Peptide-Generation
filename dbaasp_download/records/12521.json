@@ -1,0 +1,326 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Lv M",
+          "name": "Lv M"
+        },
+        {
+          "description": "",
+          "name": "Wang M"
+        },
+        {
+          "description": "Lu K",
+          "name": "Lu K"
+        },
+        {
+          "description": "",
+          "name": "Peng L"
+        },
+        {
+          "description": "",
+          "name": "Zhao Y"
+        }
+      ],
+      "id": 14698,
+      "journal": {
+        "description": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
+        "name": "Spectrochim Acta A Mol Biomol Spectrosc"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "30384016",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30384016"
+      },
+      "title": "DNA/Lysozyme-binding affinity study of novel peptides from TAT (47-57) and BRCA1 (782-786) in vitro by spectroscopic analysis.",
+      "volume": "",
+      "year": 2019
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_12521",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 250.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "5% Hemolysis",
+      "concentration": ">250",
+      "id": 11012,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 12521,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 12521,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "BRCA1 (782–786)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "SISLL"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.11"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-2.10"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.50"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "10"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "142"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.89"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.31"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "130.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.00"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.03"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "SISLL",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7070942,
+      "lastUpdatedAt": "2026-09-05T05:05:14.076826",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H](N)CO)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1P9QimLk6N9TS6TNp42y0mSwDRYVaYTne&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 83.85,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "83.85",
+      "id": 96069,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 12521,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 70.62,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "70.62",
+      "id": 96070,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 12521,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis KCTC 3068"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 91.41,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "91.41",
+      "id": 96071,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 12521,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 98.62,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "98.62",
+      "id": 96072,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 12521,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella typhimurium CMCC 50013"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    },
+    {
+      "name": "DNA / RNA"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 10587,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "P38398",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P38398"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_12521"
+}

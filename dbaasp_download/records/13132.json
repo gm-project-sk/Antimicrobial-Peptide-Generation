@@ -1,0 +1,472 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Mojsoska B"
+        },
+        {
+          "description": "Zuckermann RN",
+          "name": "Zuckermann RN"
+        },
+        {
+          "description": "",
+          "name": "Jenssen H"
+        }
+      ],
+      "id": 15458,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "4112-4120",
+      "pubmed": {
+        "pubmedId": "25941221",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/25941221"
+      },
+      "title": "Structure-activity relationship study of novel peptoids that mimic the structure of antimicrobial peptides.",
+      "volume": "59",
+      "year": 2015
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_13132",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "4",
+      "id": 11782,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 13132,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 13132,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "1,3,4,7-NLys-2,5,6,8-Ndpe-NLeu",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXXXXXXXX",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7072080,
+      "lastUpdatedAt": "2026-09-05T05:05:21.946509",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)CN(CC(N)=O)C(=O)CN(CC(c1ccccc1)c1ccccc1)C(=O)CN(CCCCN)C(=O)CN(CC(c1ccccc1)c1ccccc1)C(=O)CN(CC(c1ccccc1)c1ccccc1)C(=O)CN(CCCCN)C(=O)CN(CCCCN)C(=O)CN(CC(c1ccccc1)c1ccccc1)C(=O)CNCCCCN",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1lVFpTgk8sFQ0XXtzWZzEi3uTBr1BfsA8&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5-8E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 102813,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13132,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5-8E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2",
+      "id": 102814,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 13132,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus C623"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5-8E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 102815,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13132,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5-8E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 102816,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 13132,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli ESBL 63103"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5-8E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 102817,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13132,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1 H103"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5-8E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 102818,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR",
+      "peptideId": 13132,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa H1027"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 67.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "67",
+      "id": 102819,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 13132,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 11617,
+      "modificationType": {
+        "description": "N-(4-aminobutyl)-glycine",
+        "molarMass": 0.0,
+        "name": "NLys",
+        "pubchemCid": "10909707",
+        "smiles": "NCCCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1JtPgVPs3dv6_pTKuFP07vhD9in74YNtX&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 11618,
+      "modificationType": {
+        "description": "N-(2,2-diphenylethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "Ndpe",
+        "pubchemCid": "21902543",
+        "smiles": "OC(CNCC(C1=CC=CC=C1)C2=CC=CC=C2)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1F0vV1fb1MQSB-3wHq3Prbs7cpCHX6sMv&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 11619,
+      "modificationType": {
+        "description": "N-(4-aminobutyl)-glycine",
+        "molarMass": 0.0,
+        "name": "NLys",
+        "pubchemCid": "10909707",
+        "smiles": "NCCCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1JtPgVPs3dv6_pTKuFP07vhD9in74YNtX&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 11620,
+      "modificationType": {
+        "description": "N-(4-aminobutyl)-glycine",
+        "molarMass": 0.0,
+        "name": "NLys",
+        "pubchemCid": "10909707",
+        "smiles": "NCCCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1JtPgVPs3dv6_pTKuFP07vhD9in74YNtX&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 11621,
+      "modificationType": {
+        "description": "N-(2,2-diphenylethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "Ndpe",
+        "pubchemCid": "21902543",
+        "smiles": "OC(CNCC(C1=CC=CC=C1)C2=CC=CC=C2)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1F0vV1fb1MQSB-3wHq3Prbs7cpCHX6sMv&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 11622,
+      "modificationType": {
+        "description": "N-(2,2-diphenylethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "Ndpe",
+        "pubchemCid": "21902543",
+        "smiles": "OC(CNCC(C1=CC=CC=C1)C2=CC=CC=C2)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1F0vV1fb1MQSB-3wHq3Prbs7cpCHX6sMv&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 11623,
+      "modificationType": {
+        "description": "N-(4-aminobutyl)-glycine",
+        "molarMass": 0.0,
+        "name": "NLys",
+        "pubchemCid": "10909707",
+        "smiles": "NCCCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1JtPgVPs3dv6_pTKuFP07vhD9in74YNtX&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 11624,
+      "modificationType": {
+        "description": "N-(2,2-diphenylethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "Ndpe",
+        "pubchemCid": "21902543",
+        "smiles": "OC(CNCC(C1=CC=CC=C1)C2=CC=CC=C2)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1F0vV1fb1MQSB-3wHq3Prbs7cpCHX6sMv&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 11625,
+      "modificationType": {
+        "description": "N-isobutyl-glycine",
+        "molarMass": 0.0,
+        "name": "NLeu",
+        "pubchemCid": "10261121",
+        "smiles": "OC(CNCC(C)C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1S_YxTOu4U6yMYVWeHIQJdtipq2m6CqT6&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_13132"
+}

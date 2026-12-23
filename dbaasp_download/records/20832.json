@@ -1,0 +1,494 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Son S",
+          "name": "Son S"
+        },
+        {
+          "description": "Hong YS",
+          "name": "Hong YS"
+        },
+        {
+          "description": "Jang M",
+          "name": "Jang M"
+        },
+        {
+          "description": "Heo KT",
+          "name": "Heo KT"
+        },
+        {
+          "description": "",
+          "name": "Lee B"
+        },
+        {
+          "description": "Jang JP",
+          "name": "Jang JP"
+        },
+        {
+          "description": "",
+          "name": "Kim JW"
+        },
+        {
+          "description": "Ryoo IJ",
+          "name": "Ryoo IJ"
+        },
+        {
+          "description": "Kim WG",
+          "name": "Kim WG"
+        },
+        {
+          "description": "Ko SK",
+          "name": "Ko SK"
+        },
+        {
+          "description": "",
+          "name": "Kim BY"
+        },
+        {
+          "description": "",
+          "name": "Jang JH"
+        },
+        {
+          "description": "Ahn JS",
+          "name": "Ahn JS"
+        }
+      ],
+      "id": 24686,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "3025-3031",
+      "pubmed": {
+        "pubmedId": "29083895",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29083895"
+      },
+      "title": "Genomics-Driven Discovery of Chlorinated Cyclic Hexapeptides Ulleungmycins A and B from a Streptomyces Species.",
+      "volume": "80",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_20832",
+  "hemoliticCytotoxicActivities": [],
+  "id": 20832,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 6900,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Ulleungmycin A",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xXvxXX",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7085974,
+      "lastUpdatedAt": "2026-09-05T05:06:59.194663",
+      "manuallyEdited": false,
+      "pubChemCid": "139589859",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/139589859",
+      "smiles": "CC[C@@H](C)[C@@H]1NC(=O)[C@@H](CCC(C)C)NC(=O)[C@@H](C(C)C)NC(=O)[C@H](Cc2c[nH]c3ccc(Cl)cc23)NC(=O)[C@@H]([C@@H](O)C(N)=O)NC(=O)[C@H](CCCN)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1svDhXuPYmoyR17eNwxQBUyvAPL_ZGcCy&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": {
+        "name": "NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/nuccore/MF541667"
+      },
+      "gene": "",
+      "id": 4972,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces sp. KCB13F003",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "16",
+      "id": 163485,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20832,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus RN4220"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "16",
+      "id": 163486,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 20832,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus CCARM 3167",
+        "name": "Staphylococcus aureus CCARM 3167"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "8",
+      "id": 163487,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "quinolone-resistant (QRSA)",
+      "peptideId": 20832,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus CCARM 3505",
+        "name": "Staphylococcus aureus CCARM 3505"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "8",
+      "id": 163488,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20832,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis KCTC 1021"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "16",
+      "id": 163489,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "",
+      "peptideId": 20832,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Streptococcus pneumoniae KCTC 5412",
+        "name": "Streptococcus pneumoniae KCTC 5412"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "8",
+      "id": 163490,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20832,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Enterococcus faecalis KCTC 5191",
+        "name": "Enterococcus faecalis KCTC 5191"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "128",
+      "id": 163491,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20832,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli CCARM 1356",
+        "name": "Escherichia coli CCARM 1356"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "128",
+      "id": 163492,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20832,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pseudomonas aeruginosa KCTC 2004"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Unknown",
+      "name": "Unknown"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19366,
+      "modificationType": {
+        "description": "(R3)-3-Hydroxy-D-asparagine",
+        "molarMass": 0.0,
+        "name": "D-3-OH-Asn",
+        "pubchemCid": "11275092",
+        "smiles": "N[C@@H](C(O)=O)[C@](O)([H])C(N)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1NotHoMoFDrI88b173Eu1ucGv9lixI0at&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 19367,
+      "modificationType": {
+        "description": "5-chloro-L-tryptophan",
+        "molarMass": 0.0,
+        "name": "5-Cl-Trp",
+        "pubchemCid": "644330",
+        "smiles": "N[C@H](C(O)=O)CC1=CNC2=C1C=C(Cl)C=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1-tYm1RXYKr8WKkfNVj81R5NTW1GgCR02&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 19368,
+      "modificationType": {
+        "description": "Homo-D-leucine",
+        "molarMass": 0.0,
+        "name": "D-HLeu",
+        "pubchemCid": "40537121",
+        "smiles": "N[C@](C(O)=O)([H])CCC(C)C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1oyWniL5BwTXckO5qg-eSv9yY3LyyZi12&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 19369,
+      "modificationType": {
+        "description": "allo-Isoleucine",
+        "molarMass": 0.0,
+        "name": "Allo-Ile",
+        "pubchemCid": "99288",
+        "smiles": "N[C@@]([C@@](CC)(C)[H])(C(O)=O)[H]",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1wcsYAG0xYuFgLtJ_NIVTQfKnBCU2jZh2&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 19370,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_20832"
+}

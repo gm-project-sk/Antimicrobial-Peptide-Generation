@@ -1,0 +1,266 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Conlon JM"
+        },
+        {
+          "description": "",
+          "name": "Abdel-Wahab YH"
+        },
+        {
+          "description": "",
+          "name": "Flatt PR"
+        },
+        {
+          "description": "",
+          "name": "Leprince J"
+        },
+        {
+          "description": "",
+          "name": "Vaudry H"
+        },
+        {
+          "description": "",
+          "name": "Jouenne T"
+        },
+        {
+          "description": "",
+          "name": "Condamine E"
+        }
+      ],
+      "id": 17209,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "888-892",
+      "pubmed": {
+        "pubmedId": "19428765",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/19428765"
+      },
+      "title": "A glycine-leucine-rich peptide structurally related to the plasticins from skin secretions of the frog Leptodactylus laticeps (Leptodactylidae).",
+      "volume": "30",
+      "year": 2009
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_14617",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 13402,
+      "ionicStrength": "",
+      "note": "Not active up to 500 µM",
+      "peptideId": 14617,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": null
+    }
+  ],
+  "id": 14617,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Plasticin-L1",
+  "noteReference": "<p>Showed significant activity in stimulating insulin release from BRIN-BD11 cells<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "GLVNGLLSSVLGGGQGGGGL"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.17"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-1.06"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.50"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "11"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "94"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.57"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.27"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "32.43"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "40.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.05"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.70"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "GLVNGLLSSVLGGGQGGGGLLGGIL",
+  "sequenceLength": 25,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7074799,
+      "lastUpdatedAt": "2026-09-05T05:05:40.988978",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)CNC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)CNC(=O)CNC(=O)CNC(=O)[C@H](CCC(N)=O)NC(=O)CNC(=O)CNC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)CN)C(C)C)C(C)C)C(=O)N[C@@H](CC(C)C)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1TSEjplP_8-ElL9ia6ed2_nzxXzlCT-Ly&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 3989,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Leptodactylus laticeps",
+      "subkingdom": "Eumetazoa"
+    }
+  ],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 114765,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 500 µM",
+      "peptideId": 14617,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 114766,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 500 µM",
+      "peptideId": 14617,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25726"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 13499,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P0DTD7",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P0DTD7"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_14617"
+}

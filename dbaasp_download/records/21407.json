@@ -1,0 +1,650 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "3-hydroxytetradecanoic acid",
+    "molarMass": 0.0,
+    "name": "3-OH-C14",
+    "pubchemCid": "16064",
+    "smiles": "CCCCCCCCCCCC(O)CC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Lm9VphbCKNmXWhqHGHdnw_eUm3wGX_Ne&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Sorensen KN",
+          "name": "Sorensen KN"
+        },
+        {
+          "description": "Kim KH",
+          "name": "Kim KH"
+        },
+        {
+          "description": "Takemoto JY",
+          "name": "Takemoto JY"
+        }
+      ],
+      "id": 25417,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "2710-2713",
+      "pubmed": {
+        "pubmedId": "9124827",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/9124827"
+      },
+      "title": "In vitro antifungal and fungicidal activities and erythrocyte toxicities of cyclic lipodepsinonapeptides produced by Pseudomonas syringae pv. syringae.",
+      "volume": "40",
+      "year": 1996
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_21407",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 12.0,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "12",
+      "id": 20443,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 21407,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 7426,
+      "note": "",
+      "position1": 1,
+      "position2": 9,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "3-hydroxytetradecanoic acid",
+    "molarMass": 0.0,
+    "name": "3-OH-C14",
+    "pubchemCid": "16064",
+    "smiles": "CCCCCCCCCCCC(O)CC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Lm9VphbCKNmXWhqHGHdnw_eUm3wGX_Ne&sz=w1000"
+  },
+  "name": "Syringotoxin B",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "SXGXXTXXX",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086932,
+      "lastUpdatedAt": "2026-09-05T05:07:06.060852",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "C/C=C1\\NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CCCN)NC(=O)[C@H](CCO)NC(=O)CNC(=O)[C@H](CCN)NC(=O)[C@@H](NC(=O)CC(O)CCCCCCCCCCC)COC(=O)[C@H]([C@H](O)CCl)NC(=O)[C@H](C(O)C(=O)O)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1PW5UiedxYqXEaOg-ZQWSG1UCk0a-4p1O&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5207,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Pseudomonas syringae pv. syringae",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.2-12.5",
+      "id": 169064,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "20 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.2,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.2",
+      "id": 169065,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida kefyr",
+        "name": "Candida kefyr"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "12.5-25",
+      "id": 169066,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "2 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida krusei"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 169067,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "2 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Candida lusitaniae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25-12.5",
+      "id": 169068,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "2 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida parapsilosis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.2-25",
+      "id": 169069,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "2 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida rugosa",
+        "name": "Candida rugosa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.2,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.2",
+      "id": 169070,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "2 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida tropicalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "0.8-6.25",
+      "id": 169071,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "14 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Cryptococcus neoformans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 169072,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Saccharomyces cerevisiae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25-25",
+      "id": 169073,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "16 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Aspergillus fumigatus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25-100",
+      "id": 169074,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "5 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Mucor sp.",
+        "name": "Mucor sp."
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "25-200",
+      "id": 169075,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "2 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Microsporum sp.",
+        "name": "Microsporum sp."
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "25-200",
+      "id": 169076,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "3 Clinical isolates",
+      "peptideId": 21407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Trichophyton sp.",
+        "name": "Trichophyton sp."
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 20132,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 20133,
+      "modificationType": {
+        "description": "L-Homoserine",
+        "molarMass": 0.0,
+        "name": "HSer",
+        "pubchemCid": "12647",
+        "smiles": "N[C@@H](CCO)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1nQRRqJjmjKIBzHiIVpo6GfLvSuuOTDu7&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 20134,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 20136,
+      "modificationType": {
+        "description": "2,3-didehydrobutyric acid, (2Z)-2-Amino-2-butenoic acid",
+        "molarMass": 0.0,
+        "name": "DHB",
+        "pubchemCid": "6449989",
+        "smiles": "N/C(C(O)=O)=C\\C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_mvwqiS3d1baAQIYUG9T52V3Gu2dXhKM&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 20137,
+      "modificationType": {
+        "description": "3-Hydroxy-L-aspartic acid",
+        "molarMass": 0.0,
+        "name": "3-OH-Asp",
+        "pubchemCid": "440175",
+        "smiles": "N[C@H](C(O)=O)C(O)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1AhOpCpjY3vQqAvwouDDbRzrmpQv5S1ah&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 20138,
+      "modificationType": {
+        "description": "4-Chloro-L-threonine",
+        "molarMass": 0.0,
+        "name": "Thr-Cl",
+        "pubchemCid": "5460796",
+        "smiles": "O[C@@H]([C@@H](C(O)=O)N)CCl",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FmG-oofPrr0qoP-1Ex-PoJRuQyghoMoA&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_21407"
+}

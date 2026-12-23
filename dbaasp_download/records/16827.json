@@ -1,0 +1,1015 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Zai Y",
+          "name": "Zai Y"
+        },
+        {
+          "description": "Ying Y",
+          "name": "Ying Y"
+        },
+        {
+          "description": "Ye Z",
+          "name": "Ye Z"
+        },
+        {
+          "description": "",
+          "name": "Zhou M"
+        },
+        {
+          "description": "",
+          "name": "Ma C"
+        },
+        {
+          "description": "Shi Z",
+          "name": "Shi Z"
+        },
+        {
+          "description": "",
+          "name": "Chen X"
+        },
+        {
+          "description": "",
+          "name": "Xi X"
+        },
+        {
+          "description": "",
+          "name": "Chen T"
+        },
+        {
+          "description": "",
+          "name": "Wang L"
+        }
+      ],
+      "id": 19872,
+      "journal": {
+        "description": "Antibiotics (Basel)",
+        "name": "Antibiotics (Basel)"
+      },
+      "pages": "627",
+      "pubmed": {
+        "pubmedId": "32967333",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32967333"
+      },
+      "title": "Broad-Spectrum Antimicrobial Activity and Improved Stability of a D-Amino Acid Enantiomer of DMPC-10A, the Designed Derivative of Dermaseptin Truncates.",
+      "volume": "9",
+      "year": 2020
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_16827",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 657.27997,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "<5% Hemolysis",
+      "concentration": "512",
+      "id": 15604,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Horse erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 164.31999,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "<5% Cytotoxicity",
+      "concentration": "128",
+      "id": 15606,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human keratinocytes HaCat"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 16827,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "DM-PC (1-10)[A10Cha, L>l, K>k]",
+  "noteReference": "<p>Resistant to hydrolysis by Chymotrypsin, and slightly (10%) degraded by Trypsin after incubation for 2 h.<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "AlWkkllkkX",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7078748,
+      "lastUpdatedAt": "2026-09-05T05:06:08.983726",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H](NC(=O)[C@H](C)N)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@H](CCCCN)C(=O)N[C@H](CCCCN)C(=O)N[C@H](CC(C)C)C(=O)N[C@H](CC(C)C)C(=O)N[C@H](CCCCN)C(=O)N[C@H](CCCCN)C(=O)N[C@@H](CC1CCCCC1)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1iavt67ILUX_O2m_cgtmqK6hfxcK6O7fz&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Gentamicin",
+      "antibioticPeptideActivity": "0.25",
+      "fici": "0.375",
+      "id": 2779,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "1",
+      "peptideId": 16827,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Klebsiella pneumoniae ATCC 43816"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Norfloxacin",
+      "antibioticPeptideActivity": "0.125",
+      "fici": "0.625",
+      "id": 2780,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 16827,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Klebsiella pneumoniae ATCC 43816"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "2",
+      "antibioticId": null,
+      "antibioticName": "Gentamicin",
+      "antibioticPeptideActivity": "0.5",
+      "fici": "0.375",
+      "id": 2781,
+      "peptideActivity": "32",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 16827,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Klebsiella pneumoniae ATCC BAA-1705"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": ">32",
+      "antibioticId": null,
+      "antibioticName": "Norfloxacin",
+      "antibioticPeptideActivity": "0.0625",
+      "fici": ">1",
+      "id": 2782,
+      "peptideActivity": "32",
+      "peptideAntibioticActivity": "32",
+      "peptideId": 16827,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Klebsiella pneumoniae ATCC BAA-1705"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "4",
+      "antibioticId": null,
+      "antibioticName": "Gentamicin",
+      "antibioticPeptideActivity": "1",
+      "fici": "0.375",
+      "id": 2783,
+      "peptideActivity": "16",
+      "peptideAntibioticActivity": "2",
+      "peptideId": 16827,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Klebsiella pneumoniae ATCC BAA-2342",
+        "name": "Klebsiella pneumoniae ATCC BAA-2342"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": ">2",
+      "antibioticId": null,
+      "antibioticName": "Norfloxacin",
+      "antibioticPeptideActivity": "0.0625",
+      "fici": ">1",
+      "id": 2784,
+      "peptideActivity": "16",
+      "peptideAntibioticActivity": "16",
+      "peptideId": 16827,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Klebsiella pneumoniae ATCC BAA-2342",
+        "name": "Klebsiella pneumoniae ATCC BAA-2342"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 5.1349998,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 129472,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus NCTC 10788"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 20.539999,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 129473,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus NCTC 10788"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 5.1349998,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 129474,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus NCTC 12493",
+        "name": "Staphylococcus aureus NCTC 12493"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 10.2699995,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8",
+      "id": 129475,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "MRSA",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus NCTC 12493",
+        "name": "Staphylococcus aureus NCTC 12493"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 82.159996,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "64",
+      "id": 129479,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterococcus faecalis NCTC 12697"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 82.159996,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "64",
+      "id": 129481,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterococcus faecalis NCTC 12697"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.5674999,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 129482,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli NCTC 10418"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 5.1349998,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 129483,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli NCTC 10418"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 10.2699995,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8",
+      "id": 129484,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae ATCC 43816"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 10.2699995,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8",
+      "id": 129485,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae ATCC 43816"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 41.079998,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "32",
+      "id": 129489,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae ATCC BAA-1705"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 41.079998,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "32",
+      "id": 129490,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae ATCC BAA-1705"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 20.539999,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 129491,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Klebsiella pneumoniae ATCC BAA-2342",
+        "name": "Klebsiella pneumoniae ATCC BAA-2342"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 20.539999,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 129492,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Klebsiella pneumoniae ATCC BAA-2342",
+        "name": "Klebsiella pneumoniae ATCC BAA-2342"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 5.1349998,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 129493,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 41.079998,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "32",
+      "id": 129494,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 41.079998,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "32",
+      "id": 129495,
+      "ionicStrength": "2/2",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2/CaCl2",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus NCTC 10788"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 82.159996,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "64",
+      "id": 129496,
+      "ionicStrength": "5/5/150",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2/CaCl2/NaCl",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus NCTC 10788"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 164.31999,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "128",
+      "id": 129497,
+      "ionicStrength": "375",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus NCTC 10788"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 10.2699995,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8",
+      "id": 129498,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "10% serum",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus NCTC 10788"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 20.539999,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 129499,
+      "ionicStrength": "2/2/150",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2/CaCl2/NaCl",
+      "targetSpecies": {
+        "name": "Escherichia coli NCTC 10418"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 41.079998,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "32",
+      "id": 129500,
+      "ionicStrength": "5/5/375",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2/CaCl2/NaCl",
+      "targetSpecies": {
+        "name": "Escherichia coli NCTC 10418"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 5.1349998,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4",
+      "id": 129501,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "10% serum",
+      "targetSpecies": {
+        "name": "Escherichia coli NCTC 10418"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 129538,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Not Active up to 20 µg/g; Reduced mortality of infected (with K. pneumoniae or MRSA) larvae",
+      "peptideId": 16827,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Galleria mellonella",
+        "name": "Galleria mellonella"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Insect"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 15191,
+      "modificationType": {
+        "description": "3-Cyclohexyl-L-alanine",
+        "molarMass": 0.0,
+        "name": "Cha",
+        "pubchemCid": "712421",
+        "smiles": "N[C@](CC1CCCCC1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1KkHjKPuagNp2tB6-T0JlLlopGP3qa_9L&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_16827"
+}

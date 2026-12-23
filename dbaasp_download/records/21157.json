@@ -1,0 +1,340 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "May Zin WW",
+          "name": "May Zin WW"
+        },
+        {
+          "description": "Buttachon S",
+          "name": "Buttachon S"
+        },
+        {
+          "description": "Dethoup T",
+          "name": "Dethoup T"
+        },
+        {
+          "description": "Fernandes C",
+          "name": "Fernandes C"
+        },
+        {
+          "description": "Cravo S",
+          "name": "Cravo S"
+        },
+        {
+          "description": "Pinto MM",
+          "name": "Pinto MM"
+        },
+        {
+          "description": "Gales L",
+          "name": "Gales L"
+        },
+        {
+          "description": "Silva AM",
+          "name": "Pereira JA"
+        },
+        {
+          "description": "Silva AM",
+          "name": "Silva AM"
+        },
+        {
+          "description": "Sekeroglu N",
+          "name": "Sekeroglu N"
+        },
+        {
+          "description": "Kijjoa A",
+          "name": "Kijjoa A"
+        }
+      ],
+      "id": 25075,
+      "journal": {
+        "description": "Marine Drugs",
+        "name": "Mar Drugs"
+      },
+      "pages": "136",
+      "pubmed": {
+        "pubmedId": "27447650",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/27447650"
+      },
+      "title": "New Cyclotetrapeptides and a New Diketopiperzine Derivative from the Marine Sponge-Associated Fungus Neosartorya glabra KUFA 0702.",
+      "volume": "14",
+      "year": 2016
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_21157",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21157,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 7251,
+      "note": "",
+      "position1": 1,
+      "position2": 4,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Sartoryglabramide B",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XPFW",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086494,
+      "lastUpdatedAt": "2026-09-05T05:07:03.046239",
+      "manuallyEdited": false,
+      "pubChemCid": "139590388",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/139590388",
+      "smiles": "O=C1Nc2ccccc2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccccc2)C(=O)N[C@H]1Cc1c[nH]c2ccccc12",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1wXsPOQ_0IBUTbB81MW2MR89iIizqSx6A&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5101,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Aspergillus fischeri",
+      "subkingdom": ""
+    },
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5102,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Neosartorya glabra KUFA 0702",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": null,
+      "concentration": ">256",
+      "id": 166847,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 21157,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">256",
+      "id": 166848,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 21157,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 512.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4-4E4",
+      "cfuGroup": null,
+      "concentration": ">512",
+      "id": 166849,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 21157,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Aspergillus fumigatus ATCC 46645"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 512.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4-4E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">512",
+      "id": 166850,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 21157,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Trichophyton rubrum ATCC FF5",
+        "name": "Trichophyton rubrum ATCC FF5"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 512.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4-4E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">512",
+      "id": 166851,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 21157,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 10231"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19763,
+      "modificationType": {
+        "description": "2-aminobenzoic acid, Anthranilic acid",
+        "molarMass": 0.0,
+        "name": "2-Abz",
+        "pubchemCid": "227",
+        "smiles": "NC1=CC=CC=C1C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1DmTeedXuixHaVGV60DrUx3MDzNf0RWVX&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_21157"
+}

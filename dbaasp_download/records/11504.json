@@ -1,0 +1,206 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Bagheri M"
+        },
+        {
+          "description": "Amininasab M",
+          "name": "Amininasab M"
+        },
+        {
+          "description": "",
+          "name": "Dathe M"
+        }
+      ],
+      "id": 13467,
+      "journal": {
+        "description": "Chemistry - A European Journal",
+        "name": "Chemistry"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "29969522",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29969522"
+      },
+      "title": "\tArg/Trp-Rich Cyclic ?/?-Antimicrobial Peptides: The Roles of H-bonding and Hydrophobic/Hydrophilic Solvent Accessible Surface Areas upon the Activity and Membrane Selectivity.",
+      "volume": "",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_11504",
+  "hemoliticCytotoxicActivities": [],
+  "id": 11504,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 4171,
+      "note": "",
+      "position1": 1,
+      "position2": 4,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "WwXX",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7069042,
+      "lastUpdatedAt": "2026-09-05T05:05:00.739603",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "N=C(N)NCCC[C@H]1CC(=O)N[C@@H](Cc2c[nH]c3ccccc23)C(=O)N[C@H](Cc2c[nH]c3ccccc23)C(=O)N[C@@H](CCCNC(=N)N)CC(=O)N1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1oEQ70cSUe9JR0he04QfWzkjxB9lWwn_A&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 292.35202,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.6E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": ">400",
+      "id": 88563,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 11504,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 146.17601,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.6E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "200",
+      "id": 88564,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 11504,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis DSM 347"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 9792,
+      "modificationType": {
+        "description": "Beta-homoarginine, (3S)-3-amino-6-(diaminomethylideneamino)hexanoic acid",
+        "molarMass": 0.0,
+        "name": "β-hArg",
+        "pubchemCid": "40148136",
+        "smiles": "N[C@@H](CCCNC(N)=N)CC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1YKGy15FzvlfM4Kmj6wyetAC5vrFHjNhB&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 9793,
+      "modificationType": {
+        "description": "Beta-homoarginine, (3S)-3-amino-6-(diaminomethylideneamino)hexanoic acid",
+        "molarMass": 0.0,
+        "name": "β-hArg",
+        "pubchemCid": "40148136",
+        "smiles": "N[C@@H](CCCNC(N)=N)CC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1YKGy15FzvlfM4Kmj6wyetAC5vrFHjNhB&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_11504"
+}

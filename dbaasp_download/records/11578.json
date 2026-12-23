@@ -1,0 +1,252 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Houyvet B",
+          "name": "Houyvet B"
+        },
+        {
+          "description": "Leduc A",
+          "name": "Leduc A"
+        },
+        {
+          "description": "Cornet V",
+          "name": "Cornet V"
+        },
+        {
+          "description": "Pontin J",
+          "name": "Pontin J"
+        },
+        {
+          "description": "Benoist L",
+          "name": "Benoist L"
+        },
+        {
+          "description": "Bernay B",
+          "name": "Bernay B"
+        },
+        {
+          "description": "",
+          "name": "Henry J"
+        },
+        {
+          "description": "Vetois E",
+          "name": "Vetois E"
+        },
+        {
+          "description": "Zatylny-Gaudin C",
+          "name": "Zatylny-Gaudin C"
+        }
+      ],
+      "id": 13564,
+      "journal": {
+        "description": "Probiotics and Antimicrobial Proteins",
+        "name": "Probiotics Antimicrob Proteins"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "30143998",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30143998"
+      },
+      "title": "Behavior of Antimicrobial Peptide K4 in a Marine Environment.",
+      "volume": "",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_11578",
+  "hemoliticCytotoxicActivities": [],
+  "id": 11578,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "K4-7",
+  "noteReference": "<p>Peptide is non-toxic on marine organism Artemia salina<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KKKKPLF"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.01"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "1.51"
+    },
+    {
+      "name": "Net Charge",
+      "value": "4.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "11.15"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "20"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "156"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.80"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.53"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "50.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "2.10"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.09"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KKKKPLF",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7069180,
+      "lastUpdatedAt": "2026-09-05T05:05:01.68898",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](Cc1ccccc1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=18MDlKYZjL44MAZHtacZ_CGUWcy2ncXsQ&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 89050,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "Not active up to 50 µM; Saline PBM",
+      "peptideId": 11578,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Vibrio splendidus LGP-32",
+        "name": "Vibrio splendidus LGP-32"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 89051,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "Not active up to 50 µM; Saline PBM",
+      "peptideId": 11578,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Vibrio splendidus SATMAR",
+        "name": "Vibrio splendidus SATMAR"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 89052,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Poor Broth medium (Peptone/Tryptone, NaCl)",
+        "name": "PBM"
+      },
+      "note": "Not active up to 50 µM; Saline PBM",
+      "peptideId": 11578,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Vibrio aestuarianus CIP 109791T",
+        "name": "Vibrio aestuarianus CIP 109791T"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_11578"
+}

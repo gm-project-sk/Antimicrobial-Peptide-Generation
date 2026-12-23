@@ -1,0 +1,250 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Maccari G"
+        },
+        {
+          "description": "",
+          "name": "Di Luca M"
+        },
+        {
+          "description": "",
+          "name": "Nifosí R"
+        },
+        {
+          "description": "",
+          "name": "Cardarelli F"
+        },
+        {
+          "description": "",
+          "name": "Signore G"
+        },
+        {
+          "description": "",
+          "name": "Boccardi C"
+        },
+        {
+          "description": "",
+          "name": "Bifone A"
+        }
+      ],
+      "id": 10284,
+      "journal": {
+        "description": "PLoS Computational Biology",
+        "name": "PLoS Comput Biol"
+      },
+      "pages": "e1003212",
+      "pubmed": {
+        "pubmedId": "24039565",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/24039565"
+      },
+      "title": "Antimicrobial peptides design by evolutionary multiobjective optimization.",
+      "volume": "9",
+      "year": 2013
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_8953",
+  "hemoliticCytotoxicActivities": [],
+  "id": 8953,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cecropin (1-7)+Melittin (2-12), CM18",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KWKLFKKIGAVLKVLTTG"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.25"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.35"
+    },
+    {
+      "name": "Net Charge",
+      "value": "5.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "11.27"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "12"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "116"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.07"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.32"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "2.34"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "80.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.40"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.88"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KWKLFKKIGAVLKVLTTG",
+  "sequenceLength": 18,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7064287,
+      "lastUpdatedAt": "2026-09-05T05:04:28.402777",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H](N)CCCCN)C(=O)NCC(=O)N[C@@H](C)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)NCC(=O)O)[C@@H](C)O)[C@@H](C)O)C(C)C)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1YB0tbyMglpYNbtLrvPa4YcEcWBN-r33K&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.01781,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.5",
+      "id": 64113,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 8953,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33591"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.07124,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 64114,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 8953,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 7828,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P01507",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P01507"
+    },
+    {
+      "description": "",
+      "id": 7829,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P01501",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P01501"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_8953"
+}

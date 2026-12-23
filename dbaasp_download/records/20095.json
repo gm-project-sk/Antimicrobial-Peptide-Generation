@@ -1,0 +1,234 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "(2R,4S,5S)-5-hydroxy-2,4-dimethyl-3-oxooctanoic acid",
+    "molarMass": 0.0,
+    "name": "5-OH-2,4-Me-3-oxo-C8",
+    "smiles": "OC([C@H](C)C([C@H]([C@H](CCC)O)C)=O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1nFxF9Ryp4Q2Z8KQRFCyKblg2Xya-kAlH&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Ghosh AK"
+        },
+        {
+          "description": "Xu CX",
+          "name": "Xu CX"
+        }
+      ],
+      "id": 23794,
+      "journal": {
+        "description": "Organic Letters",
+        "name": "Org Lett"
+      },
+      "pages": "1963-1966",
+      "pubmed": {
+        "pubmedId": "19354233",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/19354233"
+      },
+      "title": "A convergent synthesis of the proposed structure of antitumor depsipeptide stereocalpin A.",
+      "volume": "11",
+      "year": 2009
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_20095",
+  "hemoliticCytotoxicActivities": [],
+  "id": 20095,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 6663,
+      "note": "0 - N-terminal fatty acid",
+      "position1": 0,
+      "position2": 2,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "(2R,4S,5S)-5-hydroxy-2,4-dimethyl-3-oxooctanoic acid",
+    "molarMass": 0.0,
+    "name": "5-OH-2,4-Me-3-oxo-C8",
+    "smiles": "OC([C@H](C)C([C@H]([C@H](CCC)O)C)=O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1nFxF9Ryp4Q2Z8KQRFCyKblg2Xya-kAlH&sz=w1000"
+  },
+  "name": "Stereocalpin A",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "FX",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7084660,
+      "lastUpdatedAt": "2026-09-05T05:06:50.055802",
+      "manuallyEdited": false,
+      "pubChemCid": "24777590",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/24777590",
+      "smiles": "CCC[C@@H]1OC(=O)[C@H](Cc2ccccc2)N(C)C(=O)[C@H](Cc2ccccc2)NC(=O)[C@H](C)C(=O)[C@H]1C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1uO7xwq5ffVAnHzmPxn6GX2QK12a6wGiX&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4880,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Stereocaulon alpinum",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.271295,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.5",
+      "id": 158003,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20095,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human colon adenocarcinoma HT29"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.158217,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "11.9",
+      "id": 158004,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20095,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mouse skin melanoma B16-F10"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.682362,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "13.4",
+      "id": 158005,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20095,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Membrane Protein"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19125,
+      "modificationType": {
+        "description": "N-Methyl-L-phenylalanine",
+        "molarMass": 0.0,
+        "name": "Me-Phe",
+        "pubchemCid": "6951135",
+        "smiles": "[H][C@](CC1=CC=CC=C1)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1i4dQGgYdrjwtE0vQl3YNKQndS4iUlptj&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_20095"
+}

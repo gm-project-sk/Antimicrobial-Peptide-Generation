@@ -1,0 +1,221 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Grond SC",
+          "name": "Grond SC"
+        },
+        {
+          "description": "Schilling NA",
+          "name": "Schilling NA"
+        },
+        {
+          "description": "Berscheid A",
+          "name": "Berscheid A"
+        },
+        {
+          "description": "Schumacher J",
+          "name": "Schumacher J"
+        },
+        {
+          "description": "Saur JS",
+          "name": "Saur JS"
+        },
+        {
+          "description": "Konnerth MC",
+          "name": "Konnerth MC"
+        },
+        {
+          "description": "Wirtz SN",
+          "name": "Wirtz SN"
+        },
+        {
+          "description": "Beltran Belena JM",
+          "name": "Beltran Belena JM"
+        },
+        {
+          "description": "Zipperer A",
+          "name": "Zipperer A"
+        },
+        {
+          "description": "Krismer B",
+          "name": "Krismer B"
+        },
+        {
+          "description": "",
+          "name": "Peschel A"
+        },
+        {
+          "description": "",
+          "name": "Kalbacher H"
+        },
+        {
+          "description": "Brötz-Oesterhelt H",
+          "name": "Brötz-Oesterhelt H"
+        },
+        {
+          "description": "Steinem C",
+          "name": "Steinem C"
+        }
+      ],
+      "id": 15689,
+      "journal": {
+        "description": "ANGEWANDTE CHEMIE INTERNATIONAL EDITION",
+        "name": "Angew Chem Int Ed Engl"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "31059155",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31059155"
+      },
+      "title": "Synthetic Lugdunin Analogues Reveal Essential Structural Motifs for Antimicrobial Action and Proton Translocation Capability.",
+      "volume": "",
+      "year": 2019
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_13318",
+  "hemoliticCytotoxicActivities": [],
+  "id": 13318,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 4796,
+      "note": "",
+      "position1": 1,
+      "position2": 7,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Thiazinane",
+        "id": 10,
+        "intraChainBondTypeId": 0,
+        "name": "THZiN"
+      },
+      "id": 4797,
+      "note": "",
+      "position1": 1,
+      "position2": 7,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "1,3-Thiazinane Lugdunin",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XvWlVvV",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7072468,
+      "lastUpdatedAt": "2026-09-05T05:05:24.497002",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H]1NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@@H](C(C)C)NC(=O)[C@@H]2CCSC(N2)[C@H](C(C)C)NC(=O)[C@@H](C(C)C)NC(=O)[C@H](C(C)C)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ZLny03Bp6FuCFw9aGrCs9dtulpgfIvct&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">=100",
+      "id": 103997,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 13318,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus USA 300"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21034,
+      "modificationType": {
+        "description": "L-Homocysteine",
+        "molarMass": 0.0,
+        "name": "HCys",
+        "pubchemCid": "91552",
+        "smiles": "N[C@@H](CCS)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1KBDOh5rUHDUiG2fhpt2YPOiCm-d8RV5I&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_13318"
+}

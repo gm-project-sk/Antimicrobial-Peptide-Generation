@@ -1,0 +1,421 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Ng V",
+          "name": "Ng V"
+        },
+        {
+          "description": "Kuehne SA",
+          "name": "Kuehne SA"
+        },
+        {
+          "description": "Chan WC",
+          "name": "Chan WC"
+        }
+      ],
+      "id": 26954,
+      "journal": {
+        "description": "",
+        "name": "Biochemistry"
+      },
+      "pages": "9136-9147",
+      "pubmed": {
+        "pubmedId": "29741277",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29741277"
+      },
+      "title": "Rational Design and Synthesis of Modified Teixobactin Analogues: In Vitro Antibacterial Activity against Staphylococcus aureus, Propionibacterium acnes and Pseudomonas aeruginosa",
+      "volume": "24",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_22740",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22740,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 8114,
+      "note": "",
+      "position1": 8,
+      "position2": 11,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Teixobactin (10SDMArg,11Nle)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xISqxIStAXX",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": null,
+      "id": 6852792,
+      "lastUpdatedAt": "2026-08-23T05:07:14.438377",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCC[C@@H]1NC(=O)[C@H](CCCN/C(=N/C)NC)NC(=O)[C@H](C)NC(=O)[C@H](NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@@H](CCC(N)=O)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@@H](Cc2ccccc2)NC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@H](C)OC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1miPVWH8Sy1x5xMxehMRnLryMZ2c01D4s&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 23.015955,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "17.82±3.42",
+      "id": 179575,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22740,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus SH1000"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 179576,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22740,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus SH1000"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 179577,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22740,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus Newman"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 179578,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 22740,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus USA 300"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 179579,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 22740,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus MU50"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 179580,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22740,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cutibacterium acnes ATCC 11828"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 179581,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22740,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cutibacterium acnes ATCC 6919"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">256",
+      "id": 179582,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 22740,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Cell wall precursor Lipid II",
+      "name": "Lipid II"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21714,
+      "modificationType": {
+        "description": "N-methyl-D-phenylalanine",
+        "molarMass": 0.0,
+        "name": "D-Me-Phe",
+        "pubchemCid": "6427037",
+        "smiles": "[H][C@@](CC1=CC=CC=C1)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=16Bc0dYXJJs74QDZQR996Jpg_85EmcUin&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21715,
+      "modificationType": {
+        "description": "D allo-Isoleucine, (2R,3S)-2-amino-3-methylpentanoic acid",
+        "molarMass": 0.0,
+        "name": "D-Allo-Ile",
+        "pubchemCid": "94206",
+        "smiles": "CC[C@@H]([C@H](C(O)=O)N)C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_iWr6xr0qWuhwQ3B9MxsJQaQtRdWfEA9&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 21716,
+      "modificationType": {
+        "description": "Symmetric dimethylarginine, N(G1),N(G2)-Dimethylarginine",
+        "molarMass": 0.0,
+        "name": "SDMArg",
+        "pubchemCid": "169148",
+        "smiles": "N[C@H](C(O)=O)CCCN/C(NC)=N/C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18rhJLixaODuB3ziFoBztXXoFCXSLCRWs&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    },
+    {
+      "beforeModification": "",
+      "id": 21717,
+      "modificationType": {
+        "description": "Norleucine, 2-aminohexanoic acid",
+        "molarMass": 0.0,
+        "name": "NLE",
+        "pubchemCid": "21236",
+        "smiles": "N[C@](CCCC)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1cGyQsdfP5XJhof8rdWZga7sI1YYNq7xm&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_22740"
+}

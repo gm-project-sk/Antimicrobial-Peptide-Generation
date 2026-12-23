@@ -1,0 +1,574 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Pessi A",
+          "name": "Pessi A"
+        },
+        {
+          "description": "Bixler SL",
+          "name": "Bixler SL"
+        },
+        {
+          "description": "Soloveva V",
+          "name": "Soloveva V"
+        },
+        {
+          "description": "",
+          "name": "et al."
+        }
+      ],
+      "id": 22891,
+      "journal": {
+        "description": "Antiviral Research",
+        "name": "Antiviral Res"
+      },
+      "pages": "104592",
+      "pubmed": {
+        "pubmedId": "31473342",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31473342"
+      },
+      "title": "Cholesterol-conjugated stapled peptides inhibit Ebola and Marburg viruses in vitro and in vivo.",
+      "volume": "171",
+      "year": 2019
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_19279",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 94.865,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "50% Cytotoxicity",
+      "concentration": ">=25",
+      "id": 18122,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human embryonic kidney HEK293T cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 19279,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 22,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 6397,
+      "note": "",
+      "position1": 7,
+      "position2": 11,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 22,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 6398,
+      "note": "",
+      "position1": 12,
+      "position2": 16,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "EBOV-GP (614-639)[T620K,Q625K]-C",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "DWTKNIKDKIDKIIHDFVDKTLPDQGX",
+  "sequenceLength": 27,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || You can find the tautomers' structures on the Help page.",
+      "id": 7083164,
+      "lastUpdatedAt": "2026-09-05T05:06:39.614021",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CC(=O)O)NC(C)=O)[C@@H](C)O)[C@@H](C)CC)CCCCNC(=O)C[C@@H](C(=O)N[C@H]2CCCCNC(=O)C[C@@H](C(=O)N[C@@H](Cc3ccccc3)C(=O)N[C@H](C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N3CCC[C@H]3C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)NCC(=O)NC(CSCC(=O)NCCOCCC(=O)OC3CCC4(C)C(=CCC5C4CCC4(C)C(C(C)CCCC(C)C)CCC54)C3)C(N)=O)[C@@H](C)O)C(C)C)NC(=O)[C@H](Cc3cnc[nH]3)NC(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H]([C@@H](C)CC)NC2=O)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1745_SsM-5IXrpv-bfUKmWRg1qrnSmqOt&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || You can find the tautomers' structures on the Help page.",
+      "id": 7083165,
+      "lastUpdatedAt": "2026-09-05T05:06:39.617491",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CC(=O)O)NC(C)=O)[C@@H](C)O)[C@@H](C)CC)CCCCNC(=O)C[C@@H](C(=O)N[C@H]2CCCCNC(=O)C[C@@H](C(=O)N[C@@H](Cc3ccccc3)C(=O)N[C@H](C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N3CCC[C@H]3C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)NCC(=O)NC(CSCC(=O)NCCOCCC(=O)OC3CCC4(C)C(=CCC5C4CCC4(C)C(C(C)CCCC(C)C)CCC54)C3)C(N)=O)[C@@H](C)O)C(C)C)NC(=O)[C@H](Cc3c[nH]cn3)NC(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H]([C@@H](C)CC)NC2=O)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1fySj3YOcy9dug6NHHgvu0uiSVndee1Cd&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 14.760994,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "3.89±0.61",
+      "id": 151714,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in HeLa cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Ebola virus EBOV",
+        "name": "Ebola virus EBOV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 63.976955,
+      "activityMeasureGroup": {
+        "description": "90% Inhibition of Infection",
+        "name": "IC90 I"
+      },
+      "activityMeasureValue": "IC90 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16.86",
+      "id": 151715,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in HeLa cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Ebola virus EBOV",
+        "name": "Ebola virus EBOV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 43.789684,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "11.54±1.50",
+      "id": 151716,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in HeLa cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Marburg virus MARV",
+        "name": "Marburg virus MARV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 119.07455,
+      "activityMeasureGroup": {
+        "description": "90% Inhibition of Infection",
+        "name": "IC90 I"
+      },
+      "activityMeasureValue": "IC90 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "31.38",
+      "id": 151717,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in HeLa cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Marburg virus MARV",
+        "name": "Marburg virus MARV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.336982,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.67±0.22",
+      "id": 151718,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in HeLa cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Sudan virus SUDV",
+        "name": "Sudan virus SUDV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 26.068901,
+      "activityMeasureGroup": {
+        "description": "90% Inhibition of Infection",
+        "name": "IC90 I"
+      },
+      "activityMeasureValue": "IC90 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.87",
+      "id": 151719,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in HeLa cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Sudan virus SUDV",
+        "name": "Sudan virus SUDV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 379.46,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">100",
+      "id": 151720,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in U2OS cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Chikungunya virus (CHIKV)",
+        "name": "Chikungunya virus (CHIKV)"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 113.838,
+      "activityMeasureGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureValue": "50% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">30",
+      "id": 151721,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 113.838,
+      "activityMeasureGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureValue": "50% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">30",
+      "id": 151722,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human osteosarcoma U2OS",
+        "name": "Human osteosarcoma U2OS"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 9.29677,
+      "activityMeasureGroup": {
+        "description": "Inhibition of cell entry",
+        "name": "IC50 E"
+      },
+      "activityMeasureValue": "IC50 E",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.45±1.09",
+      "id": 151723,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of entry in HEK 293T cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Ebola virus EBOV-GP PsV",
+        "name": "Ebola virus EBOV-GP PsV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 111.78892,
+      "activityMeasureGroup": {
+        "description": "IC90",
+        "name": "IC90"
+      },
+      "activityMeasureValue": "IC90",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "29.46",
+      "id": 151724,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of entry in HEK 293T cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Ebola virus EBOV-GP PsV",
+        "name": "Ebola virus EBOV-GP PsV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 23.52652,
+      "activityMeasureGroup": {
+        "description": "Inhibition of cell entry",
+        "name": "IC50 E"
+      },
+      "activityMeasureValue": "IC50 E",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.20±1.38",
+      "id": 151725,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of entry in HEK 293T cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Marburg virus MARV-GP PsV",
+        "name": "Marburg virus MARV-GP PsV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 97.065865,
+      "activityMeasureGroup": {
+        "description": "IC90",
+        "name": "IC90"
+      },
+      "activityMeasureValue": "IC90",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "25.58",
+      "id": 151726,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of entry in HEK 293T cells",
+      "peptideId": 19279,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Marburg virus MARV-GP PsV",
+        "name": "Marburg virus MARV-GP PsV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus entry"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 15312,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "Q05320",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/Q05320"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 18212,
+      "modificationType": {
+        "description": "Cystein-S-acetylethylamine-(PEG4)-cholesterol",
+        "molarMass": 0.0,
+        "name": "CYS-Aea-PEG4-Chol",
+        "smiles": "NC(CSCC(NCCOCCC(OC1CC2=CCC(C(CCC3C(CCCC(C)C)C)C3(C)CC4)C4C2(C)CC1)=O)=O)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1PPkmCw5wZx--d8mpF-4opurnNJ-UT3YO&sz=w1000"
+      },
+      "note": "",
+      "position": 27
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_19279"
+}

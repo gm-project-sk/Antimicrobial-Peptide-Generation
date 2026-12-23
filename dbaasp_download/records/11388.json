@@ -1,0 +1,778 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Tam JP"
+        },
+        {
+          "description": "",
+          "name": "Wu CJ"
+        },
+        {
+          "description": "",
+          "name": "Yang JL"
+        }
+      ],
+      "id": 13340,
+      "journal": {
+        "description": "EUROPEAN JOURNAL OF BIOCHEMISTRY",
+        "name": "Eur J Biochem"
+      },
+      "pages": "3289-3300",
+      "pubmed": {
+        "pubmedId": "10824115",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/10824115"
+      },
+      "title": "Membranolytic selectivity of cystine-stabilized cyclic protegrins.",
+      "volume": "267",
+      "year": 2000
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_11388",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 298.90735,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "129.8",
+      "id": 9951,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 11388,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 4147,
+      "note": "",
+      "position1": 8,
+      "position2": 13,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 4148,
+      "note": "",
+      "position1": 1,
+      "position2": 18,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclic Protegrin 1 [C6,15Acm-Cys], Cyclic PG-1 [C6,15Acm-Cys]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "RGGRLXYCRRRFCVXVGR",
+  "sequenceLength": 18,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7068828,
+      "lastUpdatedAt": "2026-09-05T05:04:59.268244",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(=O)NCSC[C@@H]1NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)CNC(=O)CNC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)CNC(=O)[C@H](C(C)C)NC(=O)[C@H](CSCNC(C)=O)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CSSC[C@H](NC(=O)[C@H](Cc3ccc(O)cc3)NC1=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1ccccc1)C(=O)N2",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1B-xMtCL9_B1RtR9VwSXNIOIWefOTKIDI&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7068829,
+      "lastUpdatedAt": "2026-09-05T05:04:59.271233",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(=O)NCSC[C@@H]1NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCN=C(N)N)NC(=O)CNC(=O)CNC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCN=C(N)N)NC(=O)CNC(=O)[C@H](C(C)C)NC(=O)[C@H](CSCNC(C)=O)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CSSC[C@H](NC(=O)[C@H](Cc3ccc(O)cc3)NC1=O)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](Cc1ccccc1)C(=O)N2",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1y2yi_d0incSMFgyD8apCvm2-BAciX4lm&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.1053584,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.48",
+      "id": 88076,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.7962074,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.78",
+      "id": 88077,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 5.204396,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.26",
+      "id": 88078,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.4409997,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.06",
+      "id": 88079,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.099037,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.78",
+      "id": 88080,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Proteus vulgaris ATCC 49132"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.1779053,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.38",
+      "id": 88081,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Proteus vulgaris ATCC 49132"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.7962074,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.78",
+      "id": 88082,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella oxytoca ATCC 49131"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.8555093,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.24",
+      "id": 88083,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Klebsiella oxytoca ATCC 49131"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.0132452,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.44",
+      "id": 88084,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.1053584,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.48",
+      "id": 88085,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.7138773,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.31",
+      "id": 88086,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Micrococcus luteus ATCC 49732"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.7369056,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.32",
+      "id": 88087,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Micrococcus luteus ATCC 49732"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.8750754,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.38",
+      "id": 88088,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.7962074,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.78",
+      "id": 88089,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.1744432,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.51",
+      "id": 88090,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 37092"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.7040942,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.74",
+      "id": 88091,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 37092"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.8094525,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.22",
+      "id": 88092,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida kefyr ATCC 37095"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.7501508,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.76",
+      "id": 88093,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Candida kefyr ATCC 37095"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.4738111,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.64",
+      "id": 88094,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida tropicalis ATCC 37097"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.0857923,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.34",
+      "id": 88095,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Tryptone Soya Agar",
+        "name": "TSA"
+      },
+      "note": "",
+      "peptideId": 11388,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Candida tropicalis ATCC 37097"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 9574,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P32194",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P32194"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 9729,
+      "modificationType": {
+        "description": "S-Acetamidomethyl-Cysteine",
+        "molarMass": 0.0,
+        "name": "Acm-Cys",
+        "pubchemCid": "1590100",
+        "smiles": "N[C@H](C(O)=O)CSCNC(C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_j_lXNblvwOIqPj9NZoa2opUS7ZSR62Z&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 9730,
+      "modificationType": {
+        "description": "S-Acetamidomethyl-Cysteine",
+        "molarMass": 0.0,
+        "name": "Acm-Cys",
+        "pubchemCid": "1590100",
+        "smiles": "N[C@H](C(O)=O)CSCNC(C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_j_lXNblvwOIqPj9NZoa2opUS7ZSR62Z&sz=w1000"
+      },
+      "note": "",
+      "position": 15
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_11388"
+}

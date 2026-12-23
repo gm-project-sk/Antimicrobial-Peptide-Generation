@@ -1,0 +1,244 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wu Z"
+        },
+        {
+          "description": "",
+          "name": "Cai Y"
+        },
+        {
+          "description": "",
+          "name": "Han Y"
+        },
+        {
+          "description": "",
+          "name": "Su Y"
+        },
+        {
+          "description": "Zhang T",
+          "name": "Zhang T"
+        },
+        {
+          "description": "",
+          "name": "Wang X"
+        },
+        {
+          "description": "Yan A",
+          "name": "Yan A"
+        },
+        {
+          "description": "",
+          "name": "Wang L"
+        },
+        {
+          "description": "",
+          "name": "Wu S"
+        },
+        {
+          "description": "",
+          "name": "Wang G"
+        },
+        {
+          "description": "",
+          "name": "Zhang Z"
+        }
+      ],
+      "id": 27250,
+      "journal": {
+        "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+        "name": "J Med Chem"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "39484706",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/39484706"
+      },
+      "title": "Development of α-Helical Antimicrobial Peptides with Imperfect Amphipathicity for Superior Activity and Selectivity",
+      "volume": "doi: 10.1021/acs.jmedchem.4c01855",
+      "year": 2024
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_23018",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 100.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "<5% Hemolysis",
+      "concentration": "100",
+      "id": 22035,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 23018,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Mouse erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 22036,
+      "ionicStrength": "",
+      "note": "Not active up to 200 µg/ml",
+      "peptideId": 23018,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human embryonic kidney HEK293 cells"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 22037,
+      "ionicStrength": "",
+      "note": "Not active up to 100 µg/ml",
+      "peptideId": 23018,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human keratinocytes HaCat"
+      },
+      "unit": null
+    }
+  ],
+  "id": 23018,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cathelicidin Gj-CATH2 (22-30)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "IKKGIKKLL",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7089809,
+      "lastUpdatedAt": "2026-09-05T05:07:26.230291",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](N)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Q7ghqA8xgMY122FUXK-vKdZzw6cMlCwX&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">200",
+      "id": 181739,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 23018,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">200",
+      "id": 181740,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 23018,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23018"
+}

@@ -1,0 +1,235 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wang Y"
+        },
+        {
+          "description": "",
+          "name": "Yang YJ"
+        },
+        {
+          "description": "",
+          "name": "Chen YN"
+        },
+        {
+          "description": "",
+          "name": "Zhao HY"
+        },
+        {
+          "description": "",
+          "name": "Zhang S"
+        }
+      ],
+      "id": 11180,
+      "journal": {
+        "description": "Computer Methods and Programs in Biomedicine",
+        "name": "Comput Methods Programs Biomed"
+      },
+      "pages": "215-223",
+      "pubmed": {
+        "pubmedId": "27480745",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/27480745"
+      },
+      "title": "Computer-aided design, structural dynamics analysis, and in vitro susceptibility test of antibacterial peptides incorporating unnatural amino acids against microbial infections",
+      "volume": "134",
+      "year": 2016
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_9689",
+  "hemoliticCytotoxicActivities": [],
+  "id": 9689,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "LKXVRRWXYXF",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7065635,
+      "lastUpdatedAt": "2026-09-05T05:04:37.437453",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](N)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC1CCCCC1)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](Cc1cccc2ccccc12)C(=O)N[C@@H](Cc1ccccc1)C(=O)O)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1TwRoRGdJCiCrAmt3KcVGYVRcGjhK9jau&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7065636,
+      "lastUpdatedAt": "2026-09-05T05:04:37.439997",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](N)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC1CCCCC1)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](Cc1cccc2ccccc12)C(=O)N[C@@H](Cc1ccccc1)C(=O)O)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=14qJXUFhJm0jRnfS87WAy7GW3LlILBwgk&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 70412,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 9689,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": null
+    },
+    {
+      "activity": 78.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "78.3",
+      "id": 70413,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 9689,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 70414,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 9689,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 7598,
+      "modificationType": {
+        "description": "L-Homoarginine",
+        "molarMass": 0.0,
+        "name": "hArg",
+        "pubchemCid": "9085",
+        "smiles": "NC(NCCCC[C@@](N)([H])C(O)=O)=N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1haHYrCjtubt4bRia-LXEObTvEv7EsUMn&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 7599,
+      "modificationType": {
+        "description": "3-Cyclohexyl-L-alanine",
+        "molarMass": 0.0,
+        "name": "Cha",
+        "pubchemCid": "712421",
+        "smiles": "N[C@](CC1CCCCC1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1KkHjKPuagNp2tB6-T0JlLlopGP3qa_9L&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 7600,
+      "modificationType": {
+        "description": "1-Naphthyl-L-alanine, (S)-2-amino-3-(naphthalen-1-yl)propanoic acid",
+        "molarMass": 0.0,
+        "name": "1-NAL",
+        "pubchemCid": "2724883",
+        "smiles": "N[C@](CC1=CC=CC2=CC=CC=C21)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1MRlCkVP25TUdHtbCQEMfHG9xludUCI5f&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_9689"
+}

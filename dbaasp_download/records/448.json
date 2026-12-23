@@ -1,0 +1,271 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Chicharro C"
+        },
+        {
+          "description": "",
+          "name": "Granata C"
+        },
+        {
+          "description": "",
+          "name": "Lozano R"
+        },
+        {
+          "description": "",
+          "name": "Andreu D"
+        },
+        {
+          "description": "",
+          "name": "Rivas L"
+        }
+      ],
+      "id": 1553,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "2441-2449",
+      "pubmed": {
+        "pubmedId": "11502512",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/11502512"
+      },
+      "title": "N-terminal fatty acid substitution increases the leishmanicidal activity of CA(1-7)M(2-9), a cecropin-melittin hybrid peptide",
+      "volume": "45",
+      "year": 2001
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_448",
+  "hemoliticCytotoxicActivities": [],
+  "id": 448,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cecropin(1-7)+Melittin(2-9)",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KWKLFKXIGAVLKVL",
+  "sequenceLength": 15,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7048209,
+      "lastUpdatedAt": "2026-09-05T05:02:39.045353",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCCC(=O)NCCCC[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@H](C(=O)NCC(=O)N[C@@H](C)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(N)=O)C(C)C)C(C)C)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1wdphKuqCWXfcAccs_kKECcDS-b8OyFYz&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 39.587627,
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureValue": "LD50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "20.4",
+      "id": 1739,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "95% confidence interval (11.5-40.3)",
+      "peptideId": 448,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Leishmania sp. (promastigote)"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 63.068523,
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureValue": "LD50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "32.5",
+      "id": 1740,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "95% confidence interval (25.9-40.8) ",
+      "peptideId": 448,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Leishmania sp. (amastigote)"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 97.0285,
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureValue": "LD50",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">50 ",
+      "id": 1741,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 448,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Micrococcus luteus ATCC 15307"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 97.0285,
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureValue": "LD50",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">50 ",
+      "id": 1742,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 448,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ML-35"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Parasite"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 2116,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P01501",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P01501"
+    },
+    {
+      "description": "",
+      "id": 2117,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P01507",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P01507"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "Lys",
+      "id": 36,
+      "modificationType": {
+        "description": "N6-dodecanoyl-L-lysine",
+        "molarMass": 0.0,
+        "name": "Lys-C12",
+        "pubchemCid": "104151",
+        "smiles": "OC([C@](N)([H])CCCCNC(CCCCCCCCCCC)=O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1zSuPbMjM6yYQBN6whbRVA-vBvrO0P9jJ&sz=w1000"
+      },
+      "note": "C12 at position of lysine N-epsilon",
+      "position": 7
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_448"
+}

@@ -1,0 +1,191 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Oh D"
+        },
+        {
+          "description": "",
+          "name": "Sun J"
+        },
+        {
+          "description": "",
+          "name": "Nasrolahi Shirazi A"
+        },
+        {
+          "description": "",
+          "name": "LaPlante KL"
+        },
+        {
+          "description": "",
+          "name": "Rowley DC"
+        },
+        {
+          "description": "",
+          "name": "Parang K"
+        }
+      ],
+      "id": 9287,
+      "journal": {
+        "description": "Molecular Pharmaceutics",
+        "name": "Mol Pharm"
+      },
+      "pages": "3528-3536",
+      "pubmed": {
+        "pubmedId": "25157458",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/25157458"
+      },
+      "title": "Antibacterial activities of amphiphilic cyclic cell-penetrating peptides against multidrug-resistant pathogens.",
+      "volume": "11",
+      "year": 2014
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_8119",
+  "hemoliticCytotoxicActivities": [],
+  "id": 8119,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "KR5",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XRRRRR",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7062646,
+      "lastUpdatedAt": "2026-09-05T05:04:17.868923",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCCC(=O)NCCCC[C@H](N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1PcML9l7dyHf4oTQiM_gE-_XiNQsZkRao&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7062647,
+      "lastUpdatedAt": "2026-09-05T05:04:17.871478",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCCC(=O)NCCCC[C@H](N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CCCN=C(N)N)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1gjdUM6kGNe9GeRY_jOJxZYfV6a_88b5_&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 69.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "69.3",
+      "id": 58503,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "MRSA",
+      "peptideId": 8119,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 43300"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 139.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">139",
+      "id": 58504,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 8119,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 25543,
+      "modificationType": {
+        "description": "N6-dodecanoyl-L-lysine",
+        "molarMass": 0.0,
+        "name": "Lys-C12",
+        "pubchemCid": "104151",
+        "smiles": "OC([C@](N)([H])CCCCNC(CCCCCCCCCCC)=O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1zSuPbMjM6yYQBN6whbRVA-vBvrO0P9jJ&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_8119"
+}

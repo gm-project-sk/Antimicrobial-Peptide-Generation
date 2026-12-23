@@ -1,0 +1,379 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Caprylic acid, Octanoic acid",
+    "molarMass": 0.0,
+    "name": "C8",
+    "pubchemCid": "379",
+    "smiles": "CCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=110l6pJkQYmpMedyoLpXE5lIHOeQloeQT&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Brown P",
+          "name": "Brown P"
+        },
+        {
+          "description": "Abbott E",
+          "name": "Abbott E"
+        },
+        {
+          "description": "Abdulle O",
+          "name": "Abdulle O"
+        },
+        {
+          "description": "Boakes S",
+          "name": "Boakes S"
+        },
+        {
+          "description": "Coleman S",
+          "name": "Coleman S"
+        },
+        {
+          "description": "Divall N",
+          "name": "Divall N"
+        },
+        {
+          "description": "Duperchy E",
+          "name": "Duperchy E"
+        },
+        {
+          "description": "Moss S",
+          "name": "Moss S"
+        },
+        {
+          "description": "Rivers D",
+          "name": "Rivers D"
+        },
+        {
+          "description": "Simonovic M",
+          "name": "Simonovic M"
+        },
+        {
+          "description": "Singh J",
+          "name": "Singh J"
+        },
+        {
+          "description": "Stanway S",
+          "name": "Stanway S"
+        },
+        {
+          "description": "Wilson A",
+          "name": "Wilson A"
+        },
+        {
+          "description": "Dawson MJ",
+          "name": "Dawson MJ"
+        }
+      ],
+      "id": 27571,
+      "journal": {
+        "description": "ACS Infectious Diseases",
+        "name": "ACS Infect Dis"
+      },
+      "pages": "1645-1656",
+      "pubmed": {
+        "pubmedId": "31525992",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31525992"
+      },
+      "title": "Design of Next Generation Polymyxins with Lower Toxicity: The Discovery of SPR206",
+      "volume": "5",
+      "year": 2019
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_23309",
+  "hemoliticCytotoxicActivities": [],
+  "id": 23309,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 22,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 8483,
+      "note": "",
+      "position1": 4,
+      "position2": 10,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Caprylic acid, Octanoic acid",
+    "molarMass": 0.0,
+    "name": "C8",
+    "pubchemCid": "379",
+    "smiles": "CCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=110l6pJkQYmpMedyoLpXE5lIHOeQloeQT&sz=w1000"
+  },
+  "name": "Polymyxin 1D-Dab",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xTXXXfLXXT",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7090310,
+      "lastUpdatedAt": "2026-09-05T05:07:29.8298",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCC(=O)N[C@H](CCN)C(=O)N[C@H](C(=O)N[C@@H](CCN)C(=O)N[C@H]1CCNC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CCN)NC1=O)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1LSUrt31HKtCAmwO9omW8RTf6otW25qDF&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 183923,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23309,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 183924,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23309,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Klebsiella pneumoniae ATCC 4352",
+        "name": "Klebsiella pneumoniae ATCC 4352"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1",
+      "id": 183925,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23309,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 183926,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23309,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Acinetobacter baumannii NCTC 13424",
+        "name": "Acinetobacter baumannii NCTC 13424"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 22136,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 22137,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 22138,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 22139,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 22140,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 22141,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23309"
+}

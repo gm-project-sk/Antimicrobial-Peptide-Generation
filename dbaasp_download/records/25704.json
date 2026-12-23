@@ -1,0 +1,460 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Formic acid, Methanoic acid",
+    "molarMass": 0.0,
+    "name": "FOR",
+    "pubchemCid": "284",
+    "smiles": "O=CO",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1VAua7xyE-1OJI71MGMEP3lXxTzEft4wS&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Anwar AF",
+          "name": "Anwar AF"
+        },
+        {
+          "description": "Elbatrawi YM",
+          "name": "Elbatrawi YM"
+        },
+        {
+          "description": "Degen D",
+          "name": "Degen D"
+        },
+        {
+          "description": "Ebright RH",
+          "name": "Ebright RH"
+        },
+        {
+          "description": "Del Valle JR",
+          "name": "Del Valle JR"
+        }
+      ],
+      "id": 30170,
+      "journal": {
+        "description": "Organic Letters",
+        "name": "Org Lett"
+      },
+      "pages": "10056-10060",
+      "pubmed": {
+        "pubmedId": "39531363",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/39531363"
+      },
+      "title": "Total Synthesis of Marformycins A and D",
+      "volume": "26",
+      "year": 2024
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_25704",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 24892,
+      "ionicStrength": "",
+      "note": "Not active up to 100 µg/ml",
+      "peptideId": 25704,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": null
+    }
+  ],
+  "id": 25704,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 9066,
+      "note": "",
+      "position1": 2,
+      "position2": 7,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Formic acid, Methanoic acid",
+    "molarMass": 0.0,
+    "name": "FOR",
+    "pubchemCid": "284",
+    "smiles": "O=CO",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1VAua7xyE-1OJI71MGMEP3lXxTzEft4wS&sz=w1000"
+  },
+  "name": "Marformycin D",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XTxxXLX",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7094489,
+      "lastUpdatedAt": "2026-09-05T05:08:00.121936",
+      "manuallyEdited": false,
+      "pubChemCid": "122203792",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/122203792",
+      "smiles": "CC[C@@H](C)[C@H](NC=O)C(=O)N[C@@H]1C(=O)N[C@H](Cc2ccc(OC)cc2)C(=O)N[C@H]([C@@H](C)CC)C(=O)N2NC[C@@H](O)C[C@H]2C(=O)N[C@@H](CC(C)C)C(=O)N(C)[C@@H](C(C)C)C(=O)O[C@@H]1C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1WW40aDkUDxWDSbEjFnH9oUvT_y6NELd_&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5790,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces drozdowiczii",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.098,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "0.098",
+      "id": 204484,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "",
+      "peptideId": 25704,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Micrococcus luteus ATCC 4698"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 204485,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 25704,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecium ATCC 19434"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 204486,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 25704,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 12600"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 204487,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 25704,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 13883"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 204488,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 25704,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 204489,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 25704,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 10145"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 204490,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 25704,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterobacter cloacae ATCC 13047"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    },
+    {
+      "description": "Mitochondrial membrane",
+      "name": "Mitochondrial membrane"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 25505,
+      "modificationType": {
+        "description": "allo-Isoleucine",
+        "molarMass": 0.0,
+        "name": "Allo-Ile",
+        "pubchemCid": "99288",
+        "smiles": "N[C@@]([C@@](CC)(C)[H])(C(O)=O)[H]",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1wcsYAG0xYuFgLtJ_NIVTQfKnBCU2jZh2&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 25506,
+      "modificationType": {
+        "description": "O-Methyl-D-tyrosine, 4-Methoxy-D-phenylalanine",
+        "molarMass": 0.0,
+        "name": "D-O-Me-Tyr",
+        "pubchemCid": "6950205",
+        "smiles": "COC1=CC=C(C[C@@H](N)C(O)=O)C=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1c3hjZ_JeNMJ2VXeNXjSsWFyfwuDKzy0j&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 25507,
+      "modificationType": {
+        "description": "D allo-Isoleucine, (2R,3S)-2-amino-3-methylpentanoic acid",
+        "molarMass": 0.0,
+        "name": "D-Allo-Ile",
+        "pubchemCid": "94206",
+        "smiles": "CC[C@@H]([C@H](C(O)=O)N)C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_iWr6xr0qWuhwQ3B9MxsJQaQtRdWfEA9&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 25508,
+      "modificationType": {
+        "description": "4-hydroxy piperazic acid, (3S,5S)-Hexahydro-5-hydroxy-3-pyridazinecarboxylic acid",
+        "molarMass": 0.0,
+        "name": "4-OH-Piz",
+        "pubchemCid": "11062517",
+        "smiles": "OC([C@H]1NNC[C@@H](O)C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1sASywNziMNvrx8CaDOptF5271grz50Au&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 25509,
+      "modificationType": {
+        "description": "N-methyl-L-valine",
+        "molarMass": 0.0,
+        "name": "Me-Val",
+        "pubchemCid": "444080",
+        "smiles": "[H][C@](C(C)C)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1tkR9gEMxQ8NIpRq9n8D64UlxJyjMBQ3q&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_25704"
+}

@@ -1,0 +1,228 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Fremlin LJ",
+          "name": "Fremlin LJ"
+        },
+        {
+          "description": "Piggott AM",
+          "name": "Piggott AM"
+        },
+        {
+          "description": "",
+          "name": "Lacey E"
+        },
+        {
+          "description": "",
+          "name": "Capon RJ"
+        }
+      ],
+      "id": 21917,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "666-670",
+      "pubmed": {
+        "pubmedId": "19245260",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/19245260"
+      },
+      "title": "Cottoquinazoline A and cotteslosins A and B, metabolites from an Australian marine-derived strain of Aspergillus versicolor.",
+      "volume": "72",
+      "year": 2009
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_18498",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18498,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 5951,
+      "note": "",
+      "position1": 1,
+      "position2": 5,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cotteslosin A",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "PVVXY",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7081904,
+      "lastUpdatedAt": "2026-09-05T05:06:30.316176",
+      "manuallyEdited": false,
+      "pubChemCid": "42638629",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/42638629",
+      "smiles": "CC(C)[C@@H]1NC(=O)[C@@H]2CCCN2C(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](Cc2ccc(O)cc2)N(C)C(=O)[C@H](C(C)C)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1uRdeJpDqalsQliwKukEpWadOjzsnIlDS&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4513,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Aspergillus Versicolor MST-MF495",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 66.0,
+      "activityMeasureGroup": {
+        "name": "EC50"
+      },
+      "activityMeasureValue": "EC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "66",
+      "id": 143354,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18498,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human melanoma MM418c5",
+        "name": "Human melanoma MM418c5"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 90.0,
+      "activityMeasureGroup": {
+        "name": "EC50"
+      },
+      "activityMeasureValue": "EC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "90",
+      "id": 143355,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18498,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human prostate cancer DU145"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 94.0,
+      "activityMeasureGroup": {
+        "name": "EC50"
+      },
+      "activityMeasureValue": "EC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "94",
+      "id": 143356,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18498,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human breast cancer T47D",
+        "name": "Human breast cancer T47D"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Unknown",
+      "name": "Unknown"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 16808,
+      "modificationType": {
+        "description": "N-methyl-L-tyrosine",
+        "molarMass": 0.0,
+        "name": "Me-Tyr",
+        "pubchemCid": "68309",
+        "smiles": "OC(C=C1)=CC=C1C[C@@H](C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QSRfGHfNuSBRA9ktbCfAOqBJ3ITKWIyJ&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_18498"
+}

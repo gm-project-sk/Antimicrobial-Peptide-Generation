@@ -1,0 +1,239 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Sahile HA",
+          "name": "Sahile HA"
+        },
+        {
+          "description": "Martinez-Martinez MS",
+          "name": "Martinez-Martinez MS"
+        },
+        {
+          "description": "Dillenberger M",
+          "name": "Dillenberger M"
+        },
+        {
+          "description": "Becker K",
+          "name": "Becker K"
+        },
+        {
+          "description": "Imming P",
+          "name": "Imming P"
+        }
+      ],
+      "id": 23199,
+      "journal": {
+        "description": "American Chemical Society Omega",
+        "name": "ACS Omega"
+      },
+      "pages": "14451-14460",
+      "pubmed": {
+        "pubmedId": "32596583",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32596583"
+      },
+      "title": "Synthesis and Evaluation of Antimycobacterial and Antiplasmodial Activities of Hirsutellide A and Its Analogues.",
+      "volume": "5",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_19562",
+  "hemoliticCytotoxicActivities": [],
+  "id": 19562,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 6453,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Hirsutellide 15",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XfVXfV",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7083748,
+      "lastUpdatedAt": "2026-09-05T05:06:43.504901",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)[C@@H]1NC(=O)[C@@H](Cc2ccccc2)NC(=O)CN(C)C(=O)[C@H](C(C)C)NC(=O)[C@@H](Cc2ccccc2)NC(=O)CN(C)C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_Npk-YGPSFhl_U8sgZqyTQNTDCvyn75U&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 52.224,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">80",
+      "id": 153664,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 19562,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Rv"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 5.02656,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "7.7",
+      "id": 153665,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 19562,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Plasmodium falciparum 3D7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 65.28,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">100",
+      "id": 153666,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 19562,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Parasite"
+    },
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 18320,
+      "modificationType": {
+        "description": "N-methylglycine, Sarcosine",
+        "molarMass": 0.0,
+        "name": "Sar",
+        "pubchemCid": "1088",
+        "smiles": "O=C(O)CNC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13hnqhPDl99LRs0KbgSVFYdJQpvEYtPhT&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 18322,
+      "modificationType": {
+        "description": "N-methylglycine, Sarcosine",
+        "molarMass": 0.0,
+        "name": "Sar",
+        "pubchemCid": "1088",
+        "smiles": "O=C(O)CNC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13hnqhPDl99LRs0KbgSVFYdJQpvEYtPhT&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_19562"
+}

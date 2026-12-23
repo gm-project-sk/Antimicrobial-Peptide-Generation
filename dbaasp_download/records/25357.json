@@ -1,0 +1,556 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "Minimum Biofilm Inhibitory Concentration",
+        "name": "MBIC"
+      },
+      "activityMeasureValue": "MBIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.2",
+      "id": 2500,
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MHB with 1% glucose and 1% NaCl",
+      "peptideId": 25357,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "MTCC 737",
+        "name": "Staphylococcus aureus MTCC 737"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "Minimum biofilm eradication concentration",
+        "name": "MBEC"
+      },
+      "activityMeasureValue": "MBEC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "15.5",
+      "id": 2501,
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MHB with 1% glucose and 1% NaCl",
+      "peptideId": 25357,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "MTCC 737",
+        "name": "Staphylococcus aureus MTCC 737"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Ghosh C",
+          "name": "Ghosh C"
+        },
+        {
+          "description": "Sarkar P",
+          "name": "Sarkar P"
+        },
+        {
+          "description": "Samaddar S",
+          "name": "Samaddar S"
+        },
+        {
+          "description": "Uppu DSSM",
+          "name": "Uppu DSSM"
+        },
+        {
+          "description": "Haldar J",
+          "name": "Haldar J"
+        }
+      ],
+      "id": 29807,
+      "journal": {
+        "description": "Chemical Communications (Camb)",
+        "name": "Chem Commun (Camb)"
+      },
+      "pages": "8427-8430",
+      "pubmed": {
+        "pubmedId": "28702588",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28702588"
+      },
+      "title": "l-Lysine based lipidated biphenyls as agents with anti-biofilm and anti-inflammatory properties that also inhibit intracellular bacteria",
+      "volume": "53",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "description": "",
+    "name": "Multimer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_25357",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 230.0,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "230",
+      "id": 24534,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 25357,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 25357,
+  "interchainBonds": [
+    {
+      "chain1": 1,
+      "chain2": 1,
+      "chain3": null,
+      "chain4": null,
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 3,
+        "name": "MMB"
+      },
+      "id": 679,
+      "note": "",
+      "participatingInCycle": "no",
+      "type": {
+        "description": "C-N Bond linked with 4,4'-DIMETHYLBIPHENYL",
+        "id": 28033,
+        "name": "Di-p-tolyl"
+      }
+    }
+  ],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [
+    {
+      "CTerminus": {
+        "description": "Hexylamine",
+        "molarMass": 0.0,
+        "name": "C6H13-NH2",
+        "pubchemCid": "8102",
+        "smiles": "NCCCCCC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1DIUM2Ay8qCsWlk5tFXddfPWaoTKg7LGV&sz=w1000"
+      },
+      "NTerminus": null,
+      "antibiofilmActivities": [],
+      "articles": [
+        {
+          "additional": "",
+          "authors": [
+            {
+              "description": "Niu Y",
+              "name": "Niu Y"
+            },
+            {
+              "description": "",
+              "name": "Wang M"
+            },
+            {
+              "description": "",
+              "name": "Cao Y"
+            },
+            {
+              "description": "Nimmagadda A",
+              "name": "Nimmagadda A"
+            },
+            {
+              "description": "",
+              "name": "Hu J"
+            },
+            {
+              "description": "",
+              "name": "Wu Y"
+            },
+            {
+              "description": "",
+              "name": "Cai J"
+            },
+            {
+              "description": "Ye XS",
+              "name": "Ye XS"
+            }
+          ],
+          "id": 27899,
+          "journal": {
+            "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+            "name": "J Med Chem"
+          },
+          "pages": "2865-2874",
+          "pubmed": {
+            "pubmedId": "29569910",
+            "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29569910"
+          },
+          "title": "Rational Design of Dimeric Lysine N-Alkylamides as Potent and Broad-Spectrum Antibacterial Agents",
+          "volume": "61",
+          "year": 2018
+        }
+      ],
+      "cTerminus": {
+        "description": "Hexylamine",
+        "molarMass": 0.0,
+        "name": "C6H13-NH2",
+        "pubchemCid": "8102",
+        "smiles": "NCCCCCC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1DIUM2Ay8qCsWlk5tFXddfPWaoTKg7LGV&sz=w1000"
+      },
+      "complexity": {
+        "name": "Monomer"
+      },
+      "coordinationBonds": [],
+      "dbaaspId": "DBAASPS_23594",
+      "hemoliticCytotoxicActivities": [],
+      "id": 23594,
+      "interchainBonds": [],
+      "intrachainBonds": [],
+      "majorName": null,
+      "monomers": [],
+      "nTerminus": null,
+      "name": "",
+      "noteReference": "<p>Lys is a part of Dimer<br></p>",
+      "opms": [],
+      "pdbs": [],
+      "physicoChemicalProperties": null,
+      "pubChem": null,
+      "sequence": "K",
+      "sequenceLength": 1,
+      "smiles": [
+        {
+          "description": null,
+          "id": 7090770,
+          "lastUpdatedAt": "2026-09-05T05:07:33.296772",
+          "manuallyEdited": false,
+          "pubChemCid": "91032319",
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/91032319",
+          "smiles": "CCCCCCNC(=O)[C@@H](N)CCCCN",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=18zIEyPCFZery2XE99VYCZCSCdndNwa5A&sz=w1000"
+        }
+      ],
+      "sourceGenes": [],
+      "structureModel": null,
+      "synergies": [],
+      "synthesisType": {
+        "name": "Synthetic"
+      },
+      "targetActivities": [],
+      "targetGroups": [],
+      "targetObjects": [],
+      "uniprots": [],
+      "unusualAminoAcids": [],
+      "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23594"
+    },
+    {
+      "CTerminus": {
+        "description": "Hexylamine",
+        "molarMass": 0.0,
+        "name": "C6H13-NH2",
+        "pubchemCid": "8102",
+        "smiles": "NCCCCCC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1DIUM2Ay8qCsWlk5tFXddfPWaoTKg7LGV&sz=w1000"
+      },
+      "NTerminus": null,
+      "antibiofilmActivities": [],
+      "articles": [
+        {
+          "additional": "",
+          "authors": [
+            {
+              "description": "Niu Y",
+              "name": "Niu Y"
+            },
+            {
+              "description": "",
+              "name": "Wang M"
+            },
+            {
+              "description": "",
+              "name": "Cao Y"
+            },
+            {
+              "description": "Nimmagadda A",
+              "name": "Nimmagadda A"
+            },
+            {
+              "description": "",
+              "name": "Hu J"
+            },
+            {
+              "description": "",
+              "name": "Wu Y"
+            },
+            {
+              "description": "",
+              "name": "Cai J"
+            },
+            {
+              "description": "Ye XS",
+              "name": "Ye XS"
+            }
+          ],
+          "id": 27899,
+          "journal": {
+            "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+            "name": "J Med Chem"
+          },
+          "pages": "2865-2874",
+          "pubmed": {
+            "pubmedId": "29569910",
+            "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29569910"
+          },
+          "title": "Rational Design of Dimeric Lysine N-Alkylamides as Potent and Broad-Spectrum Antibacterial Agents",
+          "volume": "61",
+          "year": 2018
+        }
+      ],
+      "cTerminus": {
+        "description": "Hexylamine",
+        "molarMass": 0.0,
+        "name": "C6H13-NH2",
+        "pubchemCid": "8102",
+        "smiles": "NCCCCCC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1DIUM2Ay8qCsWlk5tFXddfPWaoTKg7LGV&sz=w1000"
+      },
+      "complexity": {
+        "name": "Monomer"
+      },
+      "coordinationBonds": [],
+      "dbaaspId": "DBAASPS_23594",
+      "hemoliticCytotoxicActivities": [],
+      "id": 23594,
+      "interchainBonds": [],
+      "intrachainBonds": [],
+      "majorName": null,
+      "monomers": [],
+      "nTerminus": null,
+      "name": "",
+      "noteReference": "<p>Lys is a part of Dimer<br></p>",
+      "opms": [],
+      "pdbs": [],
+      "physicoChemicalProperties": null,
+      "pubChem": null,
+      "sequence": "K",
+      "sequenceLength": 1,
+      "smiles": [
+        {
+          "description": null,
+          "id": 7090770,
+          "lastUpdatedAt": "2026-09-05T05:07:33.296772",
+          "manuallyEdited": false,
+          "pubChemCid": "91032319",
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/91032319",
+          "smiles": "CCCCCCNC(=O)[C@@H](N)CCCCN",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=18zIEyPCFZery2XE99VYCZCSCdndNwa5A&sz=w1000"
+        }
+      ],
+      "sourceGenes": [],
+      "structureModel": null,
+      "synergies": [],
+      "synthesisType": {
+        "name": "Synthetic"
+      },
+      "targetActivities": [],
+      "targetGroups": [],
+      "targetObjects": [],
+      "uniprots": [],
+      "unusualAminoAcids": [],
+      "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23594"
+    }
+  ],
+  "nTerminus": null,
+  "name": "C6H13-Lys",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "",
+  "sequenceLength": 0,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093755,
+      "lastUpdatedAt": "2026-09-05T05:07:55.268052",
+      "manuallyEdited": false,
+      "pubChemCid": "155548772",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/155548772",
+      "smiles": "CCCCCCN(Cc1ccc(-c2ccc(CN(CCCCCC)C(=O)[C@@H](N)CCCCN)cc2)cc1)C(=O)[C@@H](N)CCCCN",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1XqPwjuEk3YWy7G927vibbWeWAk7qQ-od&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 3.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.1",
+      "id": 201137,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25357,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "MTCC 737",
+        "name": "Staphylococcus aureus MTCC 737"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.1",
+      "id": 201138,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 25357,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33591"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.2,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.2",
+      "id": 201139,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Clinical isolates SA703, SA722, SA729",
+      "peptideId": 25357,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 37.0,
+      "activityMeasureGroup": {
+        "name": "EC50"
+      },
+      "activityMeasureValue": "EC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "37",
+      "id": 201140,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 25357,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Murine macrophage cells RAW 264.7",
+        "name": "Murine macrophage cells RAW 264.7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_25357"
+}

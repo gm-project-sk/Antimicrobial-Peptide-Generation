@@ -1,0 +1,1155 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Verdon J"
+        },
+        {
+          "description": "",
+          "name": "Berjeaud JM"
+        },
+        {
+          "description": "",
+          "name": "Lacombe C"
+        },
+        {
+          "description": "",
+          "name": "Héchard Y"
+        }
+      ],
+      "id": 4534,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "978-984",
+      "pubmed": {
+        "pubmedId": "18339450",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/18339450"
+      },
+      "title": "Characterization of anti-Legionella activity of warnericin RK and delta-lysin I from Staphylococcus warneri.",
+      "volume": "29",
+      "year": 2008
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_4147",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 12.0,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "12",
+      "id": 2919,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 4147,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Delta-lysin I",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "MAADIISTIGDLVKLIINTV"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.84"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.58"
+    },
+    {
+      "name": "Net Charge",
+      "value": "2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.23"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "14"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "84"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.34"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.25"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "265.34"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "120.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.64"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.95"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "MAADIISTIGDLVKLIINTVKKFQK",
+  "sequenceLength": 25,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7054826,
+      "lastUpdatedAt": "2026-09-05T05:03:25.281823",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(=O)O)NC(=O)CNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@@H](N)CCSC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)O)[C@@H](C)CC)C(C)C)C(=O)N[C@H](C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)O)C(C)C)[C@@H](C)O)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1GzNh87u6CN7UWHE2LPtyyaK_NSF5pYLi&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "hld-I",
+      "id": 1738,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Staphylococcus warneri",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 12.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "12",
+      "id": 29539,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus megaterium F04"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29540,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29541,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterococcus faecalis V583"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29542,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Listeria monocytogenes EGDe"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29543,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Micrococcus luteus"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29544,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml; P. acidilactici 583",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pediococcus acidilactici"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29545,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml; S. aureus 971",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29546,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus chromogenes"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29547,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml; S. cohnii 898",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus cohnii"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29548,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml; S. epidermidis 567",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29549,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml; S. haemolyticus 694",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus haemolyticus"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29550,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml; S. hominis 373",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus hominis"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29551,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mammaliicoccus lentus 982"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29552,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml; S. lugdunensis 967",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus lugdunensis",
+        "name": "Staphylococcus lugdunensis"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29554,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus warneri RK"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29555,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterobacter cloacae D03"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29556,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli MG1655"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29557,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Hafnia alvei"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29558,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae 0502083"
+      },
+      "unit": null
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29559,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella bozemanae ATCC 33217"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29560,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella dumoffii ATCC 33279"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29561,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella feeleii ATCC 35072"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29562,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella longbeachae ATCC 33484"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29563,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella micdadei ATCC 33218"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29564,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella oakridgensis ATCC 33761"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29565,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "serogroup 1 strains",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella pneumophila Corby"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3",
+      "id": 29566,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "serogroup 1 strains",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella pneumophila Lens"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29567,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "serogroup 1 strains",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella pneumophila Paris"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29568,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "serogroup 3 strains",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella pneumophila ATCC 33155"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29569,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "serogroup 5 strains",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella pneumophila ATCC 33216"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<50",
+      "id": 29570,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "serogroup 6 strains",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Legionella pneumophila ATCC 33215"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29571,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Proteus mirabilis ATCC 35659"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29572,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pseudomonas aeruginosa DSMZ 1128"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 29573,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active at 50 µg/ml",
+      "peptideId": 4147,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pseudomonas aeruginosa 910704"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 3623,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "O86940",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/O86940"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_4147"
+}

@@ -1,0 +1,238 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Capric acid, Decanoic acid",
+    "molarMass": 0.0,
+    "name": "C10",
+    "pubchemCid": "2969",
+    "smiles": "CCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jyta_aVOht6Yx4cnyav2PyqMqrdnkGgg&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Lohani CR"
+        },
+        {
+          "description": "",
+          "name": "Taylor R"
+        },
+        {
+          "description": "Palmer M",
+          "name": "Palmer M"
+        },
+        {
+          "description": "Taylor SD",
+          "name": "Taylor SD"
+        }
+      ],
+      "id": 24903,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry Letters",
+        "name": "Bioorg Med Chem Lett"
+      },
+      "pages": "5490-5494",
+      "pubmed": {
+        "pubmedId": "26520664",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/26520664"
+      },
+      "title": "Solid-phase synthesis and in vitro biological activity of a Thr4→Ser4 analog of daptomycin.",
+      "volume": "25",
+      "year": 2015
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_21018",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21018,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 7031,
+      "note": "",
+      "position1": 4,
+      "position2": 13,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Capric acid, Decanoic acid",
+    "molarMass": 0.0,
+    "name": "C10",
+    "pubchemCid": "2969",
+    "smiles": "CCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jyta_aVOht6Yx4cnyav2PyqMqrdnkGgg&sz=w1000"
+  },
+  "name": "Daptomycin [4S,12E,13W]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "WnDSGXDaDGsEW",
+  "sequenceLength": 13,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086294,
+      "lastUpdatedAt": "2026-09-05T05:07:01.431322",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCC(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@H](CC(N)=O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@H]1COC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](CO)NC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](C)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCN)NC(=O)CNC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1AY3VWOHvqTqgAeXcA9VqRZL5iS-N_lcn&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">100",
+      "id": 165451,
+      "ionicStrength": "1.8",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 21018,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "description": "Bacillus subtilis 1046",
+        "name": "Bacillus subtilis 1046"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 65.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "65",
+      "id": 165452,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 21018,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "description": "Bacillus subtilis 1046",
+        "name": "Bacillus subtilis 1046"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "3",
+      "id": 165453,
+      "ionicStrength": "100",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 21018,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "description": "Bacillus subtilis 1046",
+        "name": "Bacillus subtilis 1046"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    },
+    {
+      "description": "Cell wall precursor Lipid II",
+      "name": "Lipid II"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19648,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_21018"
+}

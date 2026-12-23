@@ -1,0 +1,349 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Hou Y",
+          "name": "Hou Y"
+        },
+        {
+          "description": "Tianero MD",
+          "name": "Tianero MD"
+        },
+        {
+          "description": "Kwan JC",
+          "name": "Kwan JC"
+        },
+        {
+          "description": "Wyche TP",
+          "name": "Wyche TP"
+        },
+        {
+          "description": "Michel CR",
+          "name": "Michel CR"
+        },
+        {
+          "description": "Ellis GA",
+          "name": "Ellis GA"
+        },
+        {
+          "description": "Vazquez-Rivera E",
+          "name": "Vazquez-Rivera E"
+        },
+        {
+          "description": "Braun DR",
+          "name": "Braun DR"
+        },
+        {
+          "description": "Rose WE",
+          "name": "Rose WE"
+        },
+        {
+          "description": "Schmidt EW",
+          "name": "Schmidt EW"
+        },
+        {
+          "description": "Bugni TS",
+          "name": "Bugni TS"
+        }
+      ],
+      "id": 25038,
+      "journal": {
+        "description": "Organic Letters",
+        "name": "Org Lett"
+      },
+      "pages": "5050-5053",
+      "pubmed": {
+        "pubmedId": "22984777",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22984777"
+      },
+      "title": "Structure and biosynthesis of the antibiotic bottromycin D.",
+      "volume": "14",
+      "year": 2012
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_21131",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21131,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 34,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 7221,
+      "note": "",
+      "position1": 1,
+      "position2": 4,
+      "type": {
+        "description": "Imine Bond (C=N)",
+        "id": 26136,
+        "name": "IMN"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Thiazole",
+        "id": 2,
+        "intraChainBondTypeId": 0,
+        "name": "THZ"
+      },
+      "id": 7222,
+      "note": "",
+      "position1": 7,
+      "position2": 8,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Bottromycin D",
+  "noteReference": "<p><span class=\"note\">Bottromycin binds to the A site of the ribosome and \nblocks the binding of aminoacyl-tRNA, therefore inhibiting bacterial \nprotein synthesis</span></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GXAXXXDC",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086465,
+      "lastUpdatedAt": "2026-09-05T05:07:02.787159",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "C[C@@H]1NC(=O)C2[C@H](C)CCN2C(=O)CN=C(N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CC(=O)O)c2nc(C(=O)O)cs2)[C@@H](C)c2ccccc2)C(C)(C)C)[C@H](C(C)(C)C)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1tDKPHeZ5grEj16laRyKKV66xNjPck-yn&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": {
+        "name": "NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/protein/AFU90404.1"
+      },
+      "gene": "bstA",
+      "id": 5075,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces sp. WMMB 272",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2",
+      "id": 166572,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 21131,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus 209P"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2",
+      "id": 166573,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 21131,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus Smith"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2",
+      "id": 166574,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA clinical isolates HH-1, 92-1191",
+      "peptideId": 21131,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "DNA / RNA"
+    },
+    {
+      "description": "Ribosome",
+      "name": "Ribosome"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 16059,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "K4JY29",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/K4JY29"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "P",
+      "id": 19746,
+      "modificationType": {
+        "description": "3-methyl-proline, (3R)-3-methylpyrrolidine-2-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "3-Me-Pro",
+        "pubchemCid": "66828781",
+        "smiles": "O=C(O)C1NCC[C@H]1C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13prkciPfyXaAk-38laM9TfcfDQVSXJ3N&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "V",
+      "id": 19747,
+      "modificationType": {
+        "description": "3-Methyl-valine, L-tert-Leucine, (s)-tert-butylglycine",
+        "molarMass": 0.0,
+        "name": "3-Me-Val",
+        "pubchemCid": "164608",
+        "smiles": "N[C@@H](C(C)(C)C)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1dI462V2BdMciWj6QBu_HsDKAFdvi34GA&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "V",
+      "id": 19748,
+      "modificationType": {
+        "description": "3-Methyl-valine, L-tert-Leucine, (s)-tert-butylglycine",
+        "molarMass": 0.0,
+        "name": "3-Me-Val",
+        "pubchemCid": "164608",
+        "smiles": "N[C@@H](C(C)(C)C)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1dI462V2BdMciWj6QBu_HsDKAFdvi34GA&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "F",
+      "id": 19749,
+      "modificationType": {
+        "description": "3-methyl-phenylalanine, (2S,3R)-2-amino-3-phenylbutanoic acid",
+        "molarMass": 0.0,
+        "name": "3-Me-Phe",
+        "pubchemCid": "854352",
+        "smiles": "N[C@@H]([C@@H](C)C1=CC=CC=C1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1tQvzS07un0YBDFwPOctYTqXXOTDVBH4s&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_21131"
+}

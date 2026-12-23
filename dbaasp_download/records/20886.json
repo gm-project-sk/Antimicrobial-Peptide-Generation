@@ -1,0 +1,491 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wei S"
+        },
+        {
+          "description": "",
+          "name": "Zhang W"
+        },
+        {
+          "description": "",
+          "name": "Ji Z"
+        }
+      ],
+      "id": 24740,
+      "journal": {
+        "description": "MOLECULES",
+        "name": "Molecules"
+      },
+      "pages": "16278-16289",
+      "pubmed": {
+        "pubmedId": "26370952",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/26370952"
+      },
+      "title": "Structure and Antibacterial Activity of Ambobactin, a New Telomycin-Like Cyclic Depsipeptide Antibiotic Produced by Streptomyces ambofaciens F3",
+      "volume": "20",
+      "year": 2015
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_20886",
+  "hemoliticCytotoxicActivities": [],
+  "id": 20886,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 6951,
+      "note": "",
+      "position1": 3,
+      "position2": 11,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Ambobactin",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "DSTXAGXXxXX",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086073,
+      "lastUpdatedAt": "2026-09-05T05:06:59.865953",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C(O)C1NC(=O)[C@@H](C(C)c2c[nH]c3ccccc23)NC(=O)/C(=C\\c2c[nH]c3ccccc23)NC(=O)[C@@H]2[C@@H](O)CCN2C(=O)CNC(=O)[C@H](C)NC(=O)[C@H]([C@H](C)O)NC(=O)[C@@H](NC(=O)[C@H](CO)NC(=O)[C@@H](N)CC(=O)O)[C@@H](C)OC(=O)[C@@H]2[C@H](O)CCN2C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=15jgE0S9h8kEbUigQmSxt5dGrTT4GtuRC&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5000,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces ambofaciens F3",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 3.13,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "3.7E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.13",
+      "id": 164104,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "25",
+      "id": 164105,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus cereus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "3.7E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "25",
+      "id": 164106,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "3.7E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 164107,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 164108,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "3.7E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 164109,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pectobacterium carotovorum"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "3.7E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 164110,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pseudomonas syringae pv. actinidiae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "3.7E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 164111,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Ralstonia solanacearum"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "3.7E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.25",
+      "id": 164112,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 20886,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Xanthomonas oryzae pv. oryzae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Mitochondrial membrane",
+      "name": "Mitochondrial membrane"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19474,
+      "modificationType": {
+        "description": "Allo-Threonine",
+        "molarMass": 0.0,
+        "name": "Allo-Thr",
+        "pubchemCid": "99289",
+        "smiles": "C[C@@H]([C@@H](C(O)=O)N)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=172SloZQXjKuCd_2XdxtSsVRblk4IaKe4&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 19475,
+      "modificationType": {
+        "description": "trans-3-Hydroxyproline",
+        "molarMass": 0.0,
+        "name": "trans-3-Hyp",
+        "pubchemCid": "440575",
+        "smiles": "O=C([C@H]1NCC[C@@H]1O)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=19P0PgmqHAaVyrMxRBfKnOHvI7BIAd0Ai&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 19476,
+      "modificationType": {
+        "description": "2,3-Didehydrotryptophan, (E)-2-amino-3-(1H-indol-3-yl)prop-2-enoic acid",
+        "molarMass": 0.0,
+        "name": "DHTrp",
+        "pubchemCid": "9815605",
+        "smiles": "N/C(C(O)=O)=C/C1=CNC2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1LSb1yHBf1Z_PRgWyghUzv2WqG5cUVwKI&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 19477,
+      "modificationType": {
+        "description": "3-Methyl-D-Tryptophan, (2R)-2-amino-3-(1H-indol-3-yl)butanoic acid",
+        "molarMass": 0.0,
+        "name": "D-3-Me-Trp",
+        "pubchemCid": "140387073",
+        "smiles": "N[C@@H](C(O)=O)C(C)C1=CNC2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1qx5u0xljd3vUng-l2QAlx48Ggsso2MB8&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    },
+    {
+      "beforeModification": "",
+      "id": 19478,
+      "modificationType": {
+        "description": "3-Hydroxy-L-leucine",
+        "molarMass": 0.0,
+        "name": "3-OH-Leu",
+        "pubchemCid": "277776",
+        "smiles": "CC(C(O)C(C(O)=O)N)C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=10vGC3b0F46V8y_YGV_3wq8f-pzEKTUr-&sz=w1000"
+      },
+      "note": "erythro-OH-leu",
+      "position": 10
+    },
+    {
+      "beforeModification": "",
+      "id": 19479,
+      "modificationType": {
+        "description": "cis-3-Hydroxyproline",
+        "molarMass": 0.0,
+        "name": "cis-3-Hyp",
+        "pubchemCid": "7098652",
+        "smiles": "O=C(O)[C@@H]1[C@H](O)CCN1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=14y2Pufq1lAWEIZl8O3Lk1fmhSqa0hC3D&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_20886"
+}

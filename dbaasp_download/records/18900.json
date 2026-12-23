@@ -1,0 +1,213 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Pérez-Picaso L",
+          "name": "Pérez-Picaso L"
+        },
+        {
+          "description": "Olivo HF",
+          "name": "Olivo HF"
+        },
+        {
+          "description": "Argotte-Ramos R",
+          "name": "Argotte-Ramos R"
+        },
+        {
+          "description": "Rodríguez-Gutiérrez M",
+          "name": "Rodríguez-Gutiérrez M"
+        },
+        {
+          "description": "Rios MY",
+          "name": "Rios MY"
+        }
+      ],
+      "id": 22399,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry Letters",
+        "name": "Bioorg Med Chem Lett"
+      },
+      "pages": "7048-7051",
+      "pubmed": {
+        "pubmedId": "23084276",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23084276"
+      },
+      "title": "Linear and cyclic dipeptides with antimalarial activity.",
+      "volume": "22",
+      "year": 2012
+    },
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Cabrera GM",
+          "name": "Cabrera GM"
+        },
+        {
+          "description": "Butler MS",
+          "name": "Butler MS"
+        },
+        {
+          "description": "Rodriguez MA",
+          "name": "Rodriguez MA"
+        },
+        {
+          "description": "Godeas A",
+          "name": "Godeas A"
+        },
+        {
+          "description": "Haddad R",
+          "name": "Haddad R"
+        },
+        {
+          "description": "",
+          "name": "Eberlin MN"
+        }
+      ],
+      "id": 22400,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "1806-1808",
+      "pubmed": {
+        "pubmedId": "17190466",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/17190466"
+      },
+      "title": "A sorbicillinoid urea from an intertidal Paecilomyces marquandii.",
+      "volume": "69",
+      "year": 2006
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_18900",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18900,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6179,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(Phe-Val), Diketopiperazine (FV)",
+  "noteReference": "<p>Active against B. subtilis ATCC 6633 (9mm) and E. coli ATCC 25922 (8mm) - activity was determined by the agar diffusion method [2].<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "FV",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7082570,
+      "lastUpdatedAt": "2026-09-05T05:06:35.117577",
+      "manuallyEdited": false,
+      "pubChemCid": "13783105",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/13783105",
+      "smiles": "CC(C)[C@@H]1NC(=O)[C@H](Cc2ccccc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1fAt-GFik1HogNJn5fnoprSmHcTYBfxds&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4658,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Paecilomyces marquandii",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.0282437,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "3.89",
+      "id": 147334,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18900,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Plasmodium berghei"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Parasite"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_18900"
+}

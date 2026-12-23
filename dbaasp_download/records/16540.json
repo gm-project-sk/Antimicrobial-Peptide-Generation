@@ -1,0 +1,607 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Zhang H"
+        },
+        {
+          "description": "",
+          "name": "Zhao Q"
+        },
+        {
+          "description": "Bhattacharya S",
+          "name": "Bhattacharya S"
+        },
+        {
+          "description": "",
+          "name": "Waheed AA"
+        },
+        {
+          "description": "Tong X",
+          "name": "Tong X"
+        },
+        {
+          "description": "Hong A",
+          "name": "Hong A"
+        },
+        {
+          "description": "Heck S",
+          "name": "Heck S"
+        },
+        {
+          "description": "Curreli F",
+          "name": "Curreli F"
+        },
+        {
+          "description": "Goger M",
+          "name": "Goger M"
+        },
+        {
+          "description": "Cowburn D",
+          "name": "Cowburn D"
+        },
+        {
+          "description": "",
+          "name": "Freed EO"
+        },
+        {
+          "description": "Debnath AK",
+          "name": "Debnath AK"
+        }
+      ],
+      "id": 19527,
+      "journal": {
+        "description": "Journal of Molecular Biology",
+        "name": "J Mol Biol"
+      },
+      "pages": "565-580",
+      "pubmed": {
+        "pubmedId": "18374356",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/18374356"
+      },
+      "title": "A cell-penetrating helical peptide as a potential HIV-1 inhibitor.",
+      "volume": "378",
+      "year": 2008
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_16540",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 443.337,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "50% Cytotoxicity",
+      "concentration": ">300",
+      "id": 15338,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human PBMC"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 16540,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 29,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 5547,
+      "note": "",
+      "position1": 4,
+      "position2": 8,
+      "type": {
+        "description": "Dicarbon Bond (C=C)",
+        "id": 6755,
+        "name": "DCB"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "NYAD-1",
+  "noteReference": "<p>Cell penetrating peptide.</p><p>Targets capsid at a post-entry stage.<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "ITFXDLLXYYGP",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7078159,
+      "lastUpdatedAt": "2026-09-05T05:06:05.18423",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](N)C(=O)N[C@H](C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@]1(C)CCCC=CCCC[C@@](C)(C(=O)N[C@@H](Cc2ccc(O)cc2)C(=O)N[C@@H](Cc2ccc(O)cc2)C(=O)NCC(=O)N2CCC[C@H]2C(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(=O)O)NC1=O)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=14M698OVyyE13Mm1liLDxNhlJ6-GiZW-S&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 9.191854,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.22±0.75",
+      "id": 127955,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in MT-2 cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1 IIIB"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 35.215736,
+      "activityMeasureGroup": {
+        "description": "90% Inhibition of Infection",
+        "name": "IC90 I"
+      },
+      "activityMeasureValue": "IC90 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "23.83±1.74",
+      "id": 127956,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in MT-2 cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1 IIIB"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.339719,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4.29±0.42",
+      "id": 127957,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in MT-2 cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1 RF"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 14.571009,
+      "activityMeasureGroup": {
+        "description": "90% Inhibition of Infection",
+        "name": "IC90 I"
+      },
+      "activityMeasureValue": "IC90 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "9.86±2.08",
+      "id": 127958,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in MT-2 cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1 RF"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 9.561301,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.47±0.85",
+      "id": 127959,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in PBMC cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "HIV-1 BaL"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 22.846634,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC90 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "15.46±3.71",
+      "id": 127960,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in PBMC cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "HIV-1 BaL"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 15.590685,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10.55±1.56",
+      "id": 127961,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in PBMC cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1 A17"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 56.8358,
+      "activityMeasureGroup": {
+        "description": "90% Inhibition of Infection",
+        "name": "IC90 I"
+      },
+      "activityMeasureValue": "IC90 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "38.46±0.62",
+      "id": 127962,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in PBMC cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1 A17"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 20.467392,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "13.85±1.34",
+      "id": 127963,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in PBMC cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "HIV-1 92UG029"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 53.95411,
+      "activityMeasureGroup": {
+        "description": "90% Inhibition of Infection",
+        "name": "IC90 I"
+      },
+      "activityMeasureValue": "IC90 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "36.51±19.39",
+      "id": 127964,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in PBMC cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "HIV-1 92UG029"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 9.753414,
+      "activityMeasureGroup": {
+        "description": "90% Inhibition of Infection",
+        "name": "IC90 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.60±1.60",
+      "id": 127965,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in PBMC cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "HIV-1 93BR020"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 25.521435,
+      "activityMeasureGroup": {
+        "description": "90% Inhibition of Infection",
+        "name": "IC90 I"
+      },
+      "activityMeasureValue": "IC90 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "17.27±2.72",
+      "id": 127966,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in PBMC cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "HIV-1 93BR020"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 14.467564,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "9.79±2.49",
+      "id": 127967,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in PBMC cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "HIV-1 RU570"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 59.06727,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC90 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "39.97±9.65",
+      "id": 127968,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in PBMC cells",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "HIV-1 RU570"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 199.50165,
+      "activityMeasureGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureValue": "50% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">135",
+      "id": 162228,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 16540,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human T cell leukemia MT-2",
+        "name": "Human T cell leukemia MT-2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Capsid protein p24",
+      "name": "CA(p24)"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 14806,
+      "modificationType": {
+        "description": "S-2-(4'-pentenyl) alanine",
+        "molarMass": 0.0,
+        "name": "S-ALA-4-pen",
+        "pubchemCid": "16043571",
+        "smiles": "OC([C@](N)(C)CCCC=C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ei5qZx22TdZofCvHOXQAMdJgs7CmsSRH&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 14807,
+      "modificationType": {
+        "description": "S-2-(4'-pentenyl) alanine",
+        "molarMass": 0.0,
+        "name": "S-ALA-4-pen",
+        "pubchemCid": "16043571",
+        "smiles": "OC([C@](N)(C)CCCC=C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ei5qZx22TdZofCvHOXQAMdJgs7CmsSRH&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_16540"
+}

@@ -1,0 +1,213 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Mitova M",
+          "name": "Mitova M"
+        },
+        {
+          "description": "Popov S",
+          "name": "Popov S"
+        },
+        {
+          "description": "De Rosa S",
+          "name": "De Rosa S"
+        }
+      ],
+      "id": 11634,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "1178-1181",
+      "pubmed": {
+        "pubmedId": "15270577",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/15270577"
+      },
+      "title": "Cyclic peptides from a Ruegeria strain of bacteria associated with the sponge Suberites domuncula.",
+      "volume": "67",
+      "year": 2004
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_10056",
+  "hemoliticCytotoxicActivities": [],
+  "id": 10056,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 3684,
+      "note": "",
+      "position1": 1,
+      "position2": 3,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p>Ruegeria is associated with sponge Suberites domuncula</p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GPE",
+  "sequenceLength": 3,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7066369,
+      "lastUpdatedAt": "2026-09-05T05:04:42.274431",
+      "manuallyEdited": false,
+      "pubChemCid": "11277548",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/11277548",
+      "smiles": "O=C(O)CC[C@@H]1NC(=O)[C@@H]2CCCN2C(=O)CNC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1LrA55Pv5P5yrKzqLoqldr6VlMYf5_aQz&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 3275,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Ruegeria sp.",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "50",
+      "id": 74328,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10056,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Bacillus subtilis subsp. spizizenii DSM 347",
+        "name": "Bacillus subtilis subsp. spizizenii DSM 347"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 74329,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10056,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli DSM 498",
+        "name": "Escherichia coli DSM 498"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 74330,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10056,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Saccharomyces cerevisiae DSM 70449",
+        "name": "Saccharomyces cerevisiae DSM 70449"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_10056"
+}

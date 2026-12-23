@@ -1,0 +1,222 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Wollinsky B",
+          "name": "Wollinsky B"
+        },
+        {
+          "description": "Ludwig L",
+          "name": "Ludwig L"
+        },
+        {
+          "description": "Hamacher A",
+          "name": "Hamacher A"
+        },
+        {
+          "description": "",
+          "name": "Yu X"
+        },
+        {
+          "description": "Kassack MU",
+          "name": "Kassack MU"
+        },
+        {
+          "description": "Li SM",
+          "name": "Li SM"
+        }
+      ],
+      "id": 22340,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry Letters",
+        "name": "Bioorg Med Chem Lett"
+      },
+      "pages": "3866-3869",
+      "pubmed": {
+        "pubmedId": "22617493",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22617493"
+      },
+      "title": "Prenylation at the indole ring leads to a significant increase of cytotoxicity of tryptophan-containing cyclic dipeptides.",
+      "volume": "22",
+      "year": 2012
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18857",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18857,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6146,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(PreW-Pro), Diketopiperazine (PreWP)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XP",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7082508,
+      "lastUpdatedAt": "2026-09-05T05:06:34.625729",
+      "manuallyEdited": false,
+      "pubChemCid": "44286031",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/44286031",
+      "smiles": "CC(C)=CCc1[nH]c2ccccc2c1C[C@H]1NC(=O)[C@@H]2CCCN2C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1q7a8TJgrvfGkiaxIWKUR_PmnfuyHbahF&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 7.7958174,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "21.1",
+      "id": 147025,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human myelogenous leukemia K562",
+        "name": "Human myelogenous leukemia K562"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 30.592117,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "82.8",
+      "id": 147026,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human ovarian adenocarcinoma A2780",
+        "name": "Human ovarian adenocarcinoma A2780"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 31.737474,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "85.9",
+      "id": 147027,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18857,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human ovarian adenocarcinoma A2780CisR",
+        "name": "Human ovarian adenocarcinoma A2780CisR"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 17515,
+      "modificationType": {
+        "description": "2-Dimethylallyltryptophan",
+        "molarMass": 0.0,
+        "name": "2-DMA-Trp",
+        "smiles": "N[C@@H](C(O)=O)CC1=C(C/C=C(C)/C)NC2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1URq71V1qigID17H-dVjqMMsD4spSiHKU&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18857"
+}

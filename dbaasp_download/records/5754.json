@@ -1,0 +1,180 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Dhople VM"
+        },
+        {
+          "description": "",
+          "name": "Nagaraj R"
+        }
+      ],
+      "id": 6472,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "217-225",
+      "pubmed": {
+        "pubmedId": "15629533",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/15629533"
+      },
+      "title": "Conformation and activity of delta-lysin and its analogs.",
+      "volume": "26",
+      "year": 2005
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_5754",
+  "hemoliticCytotoxicActivities": [],
+  "id": 5754,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Delta-lysin (2-26)[D4K][D11K][V13P][D18K]",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "AQKIISTIGKLPKWIIKTVN"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.96"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.20"
+    },
+    {
+      "name": "Net Charge",
+      "value": "7.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "11.45"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "14"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "82"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.10"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.27"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "9.50"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "100.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.35"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.01"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "AQKIISTIGKLPKWIIKTVNKFTKK",
+  "sequenceLength": 25,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7057796,
+      "lastUpdatedAt": "2026-09-05T05:03:46.088382",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CCCCN)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](C)N)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)O)[C@@H](C)CC)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)O)[C@@H](C)O)C(C)C)[C@@H](C)O)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1hb5F4cQn2gmplImJMx9fRqS6BVPuoTw1&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 7.229175,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.5",
+      "id": 41454,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 5754,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_5754"
+}

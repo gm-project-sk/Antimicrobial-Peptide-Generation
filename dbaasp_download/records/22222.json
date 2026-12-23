@@ -1,0 +1,452 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Böhringer N",
+          "name": "Böhringer N"
+        },
+        {
+          "description": "Kramer JC",
+          "name": "Kramer JC"
+        },
+        {
+          "description": "de la Mora E",
+          "name": "de la Mora E"
+        },
+        {
+          "description": "Padva L",
+          "name": "Padva L"
+        },
+        {
+          "description": "Wuisan ZG",
+          "name": "Wuisan ZG"
+        },
+        {
+          "description": "",
+          "name": "Liu Y"
+        },
+        {
+          "description": "",
+          "name": "Kurz M"
+        },
+        {
+          "description": "Marner M",
+          "name": "Marner M"
+        },
+        {
+          "description": "Nguyen H",
+          "name": "Nguyen H"
+        },
+        {
+          "description": "Amara P",
+          "name": "Amara P"
+        },
+        {
+          "description": "Yokoyama K",
+          "name": "Yokoyama K"
+        },
+        {
+          "description": "Nicolet Y",
+          "name": "Nicolet Y"
+        },
+        {
+          "description": "Mettal U",
+          "name": "Mettal U"
+        },
+        {
+          "description": "",
+          "name": "Schäberle TF"
+        }
+      ],
+      "id": 26343,
+      "journal": {
+        "description": "Cell Chemical Biology",
+        "name": "Cell Chem Biol"
+      },
+      "pages": "943-952.e7",
+      "pubmed": {
+        "pubmedId": "37451267",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/37451267"
+      },
+      "title": "Genome- and metabolome-guided discovery of marine BamA inhibitors revealed a dedicated darobactin halogenase",
+      "volume": "30",
+      "year": 2023
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_22222",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22222,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 27,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 7952,
+      "note": "SSB between C7 indole of W1 and β-carbon of W3",
+      "position1": 1,
+      "position2": 3,
+      "type": {
+        "description": "Ether Bond",
+        "id": 26134,
+        "name": "ETH"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 26,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 7953,
+      "note": "SSB between C6 indole of W3 and β-carbon of DhK5",
+      "position1": 3,
+      "position2": 5,
+      "type": {
+        "description": "Carbon Bond (C-C)",
+        "id": 26135,
+        "name": "CAR"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Dehydrobromodarobactin A",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XNWSXSF",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7088364,
+      "lastUpdatedAt": "2026-09-05T05:07:16.157735",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NC/C=C/[C@H]1c2ccc3c(c[nH]c3c2)[C@H]2Oc3cc(Br)cc4c(c[nH]c34)C[C@H](N)C(=O)N[C@@H](CC(N)=O)C(=O)NC2C(=O)N[C@@H](CO)C(=O)NC1C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc1ccccc1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=14DE5Ed2vrQfRXEGmd0zjOw5TBAPudzCt&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5521,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Pseudoalteromonas luteoviolacea",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4-8",
+      "id": 175351,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MDR",
+      "peptideId": 22222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 35218"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1",
+      "id": 175352,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MDR",
+      "peptideId": 22222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli NRZ 14408",
+        "name": "Escherichia coli NRZ 14408"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4-16",
+      "id": 175353,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MDR Clinical isolates K0416, Survcare 052, MMGI1",
+      "peptideId": 22222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 175354,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 22222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2-4",
+      "id": 175355,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 22222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Klebsiella pneumoniae DSM 30104",
+        "name": "Klebsiella pneumoniae DSM 30104"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 175356,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 22222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4-8",
+      "id": 175357,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 22222,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Salmonella enterica subsp. enterica serovar Enteritidis ATCC 13076",
+        "name": "Salmonella enterica subsp. enterica serovar Enteritidis ATCC 13076"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Membrane Protein"
+    },
+    {
+      "name": "Cytoplasmic Protein"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 16428,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "A0A7X5H3A5",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/A0A7X5H3A5"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "W",
+      "id": 21072,
+      "modificationType": {
+        "description": "5-Bromo-L-tryptophan",
+        "molarMass": 0.0,
+        "name": "5-Br-Trp",
+        "pubchemCid": "644329",
+        "smiles": "N[C@H](C(O)=O)CC1=CNC2=C1C=C(Br)C=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1hJQyYhvDkWAkBe43X-rNKoxc_PQ0xAwq&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "K",
+      "id": 21073,
+      "modificationType": {
+        "description": "4,5-Dehydrolysine, (E)-2,6-diaminohex-4-enoic Acid",
+        "molarMass": 0.0,
+        "name": "DHLys",
+        "pubchemCid": "10219500",
+        "smiles": "NC/C=C/CC(C(O)=O)N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1IQwucaH6KzRhr7TujRVklaMK7Z3XvkK_&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_22222"
+}

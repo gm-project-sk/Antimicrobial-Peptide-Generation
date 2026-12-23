@@ -1,0 +1,210 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Portal-Núñez S",
+          "name": "Portal-Núñez S"
+        },
+        {
+          "description": "",
+          "name": "et al."
+        }
+      ],
+      "id": 17965,
+      "journal": {
+        "description": "Antiviral Chemistry and Chemotherapy",
+        "name": "Antivir Chem Chemother"
+      },
+      "pages": "225-233",
+      "pubmed": {
+        "pubmedId": "14694985",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/14694985"
+      },
+      "title": "Peptide inhibitors of hepatitis C virus NS3 protease.",
+      "volume": "14",
+      "year": 2003
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_15248",
+  "hemoliticCytotoxicActivities": [],
+  "id": 15248,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "ADLEVVAATFVLVA"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.30"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-1.91"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "2.92"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "8"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "169"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.97"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.41"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "871.96"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "180.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.09"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.93"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "ADLEVVAATFVLVA",
+  "sequenceLength": 14,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7075874,
+      "lastUpdatedAt": "2026-09-05T05:05:48.922358",
+      "manuallyEdited": false,
+      "pubChemCid": "16072936",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/16072936",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](C)N)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@H](C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@@H](C)C(=O)O)C(C)C)C(C)C)[C@@H](C)O)C(C)C)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1VT2bp0sQLV4icKGw3kFHBnSgIfybRqYa&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 14.1768,
+      "activityMeasureGroup": {
+        "name": "80-90% PR activity"
+      },
+      "activityMeasureValue": "83±5% PR activity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10",
+      "id": 119381,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 15248,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Hepatitis C virus (HCV)"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 8.10913,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 PR"
+      },
+      "activityMeasureValue": "IC50 PR",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "5.72",
+      "id": 119382,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 15248,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Hepatitis C virus (HCV)"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus Protease"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15248"
+}

@@ -1,0 +1,242 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Bagheri M"
+        },
+        {
+          "description": "Keller S",
+          "name": "Keller S"
+        },
+        {
+          "description": "",
+          "name": "Dathe M"
+        }
+      ],
+      "id": 18962,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "788-797",
+      "pubmed": {
+        "pubmedId": "21098244",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/21098244"
+      },
+      "title": "Interaction of W-substituted analogs of cyclo-RRRWFW with bacterial lipopolysaccharides: the role of the aromatic cluster in antimicrobial activity.",
+      "volume": "55",
+      "year": 2011
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_16116",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 206.85,
+      "activityMeasureForLysisGroup": {
+        "name": "20-30% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "27% Hemolysis",
+      "concentration": "200",
+      "id": 14735,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 16116,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 16116,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 5373,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "c-(1MeW)F(1MeW)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "RRRXFX",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7077367,
+      "lastUpdatedAt": "2026-09-05T05:05:59.690584",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "Cn1cc(C[C@@H]2NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc3cn(C)c4ccccc34)NC(=O)[C@H](Cc3ccccc3)NC2=O)c2ccccc21",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1toDBvBKczyPjRvpXW743H3ugK-3ZAiEC&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7077368,
+      "lastUpdatedAt": "2026-09-05T05:05:59.693628",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "Cn1cc(C[C@@H]2NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](Cc3cn(C)c4ccccc34)NC(=O)[C@H](Cc3ccccc3)NC2=O)c2ccccc21",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1VloPFjY3CiVkgqasV00lXIqF4WQ0gxK_&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 6.515775,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.6E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "6.3",
+      "id": 124184,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 16116,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.2061749,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "8E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.1",
+      "id": 124185,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 16116,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis DSM 347"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 14321,
+      "modificationType": {
+        "description": "1(N)-Methyl-L-tryptophan",
+        "molarMass": 0.0,
+        "name": "1(N)-Me-Trp",
+        "pubchemCid": "676159",
+        "smiles": "N[C@H](C(O)=O)CC1=CN(C)C2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xWDPP2HI5eqse4EQMduN4CXLVRbjaLng&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 14322,
+      "modificationType": {
+        "description": "1(N)-Methyl-L-tryptophan",
+        "molarMass": 0.0,
+        "name": "1(N)-Me-Trp",
+        "pubchemCid": "676159",
+        "smiles": "N[C@H](C(O)=O)CC1=CN(C)C2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xWDPP2HI5eqse4EQMduN4CXLVRbjaLng&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_16116"
+}

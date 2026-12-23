@@ -1,0 +1,346 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Yang Y"
+        },
+        {
+          "description": "",
+          "name": "Wang C"
+        },
+        {
+          "description": "Gao N",
+          "name": "Gao N"
+        },
+        {
+          "description": "",
+          "name": "Lyu Y"
+        },
+        {
+          "description": "",
+          "name": "Zhang L"
+        },
+        {
+          "description": "",
+          "name": "Zhang S"
+        },
+        {
+          "description": "",
+          "name": "Wang J"
+        },
+        {
+          "description": "",
+          "name": "Shan A"
+        }
+      ],
+      "id": 19903,
+      "journal": {
+        "description": "Frontiers in Microbiology",
+        "name": "Front Microbiol"
+      },
+      "pages": "548620",
+      "pubmed": {
+        "pubmedId": "33101226",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/33101226"
+      },
+      "title": "A Novel Dual-Targeted α-Helical Peptide With Potent Antifungal Activity Against Fluconazole-Resistant Candida albicans Clinical Isolates.",
+      "volume": "11",
+      "year": 2020
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_16855",
+  "hemoliticCytotoxicActivities": [],
+  "id": 16855,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "PMAP-36 (16-21), KV",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KIGKVL"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "2.40"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.72"
+    },
+    {
+      "name": "Net Charge",
+      "value": "3.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "14.00"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "13"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "115"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.13"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.36"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "150.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.22"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.83"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KIGKVL",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7078786,
+      "lastUpdatedAt": "2026-09-05T05:06:09.283169",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H](N)CCCCN)C(=O)NCC(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(N)=O)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1I1m1seenFUNcIFVGjv2z_5xd6hTXdcIJ&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 42.10496,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3-2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": ">64",
+      "id": 129817,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 16855,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida albicans CGMCC 2.2086",
+        "name": "Candida albicans CGMCC 2.2086"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 42.10496,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3-2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": ">64",
+      "id": 129818,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 16855,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida tropicalis CGMCC 2.1975",
+        "name": "Candida tropicalis CGMCC 2.1975"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 42.10496,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3-2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": ">64",
+      "id": 129819,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 16855,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida parapsilosis CGMCC 2.3989",
+        "name": "Candida parapsilosis CGMCC 2.3989"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 42.10496,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3-2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": ">64",
+      "id": 129820,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "Fluconazole-resistant clinical isolates: 56452, 56214, 17546, sp3876",
+      "peptideId": 16855,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 42.10496,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E3-2E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": ">64",
+      "id": 129821,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "Clinical isolates: 14936, 58288, sp3902, sp3903, sp3931",
+      "peptideId": 16855,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 14013,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "P49931",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P49931"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_16855"
+}

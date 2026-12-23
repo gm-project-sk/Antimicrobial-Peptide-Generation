@@ -1,0 +1,195 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Scala MC",
+          "name": "Scala MC"
+        },
+        {
+          "description": "Marchetti M",
+          "name": "Marchetti M"
+        },
+        {
+          "description": "Superti F",
+          "name": "Superti F"
+        },
+        {
+          "description": "Agamennone M",
+          "name": "Agamennone M"
+        },
+        {
+          "description": "",
+          "name": "Campiglia P"
+        },
+        {
+          "description": "Sala M",
+          "name": "Sala M"
+        }
+      ],
+      "id": 28159,
+      "journal": {
+        "description": "International Journal of Molecular Sciences",
+        "name": "Int J Mol Sci"
+      },
+      "pages": "14268",
+      "pubmed": {
+        "pubmedId": "37762571",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/37762571"
+      },
+      "title": "Rational Design of Novel Peptidomimetics against Influenza A Virus: Biological and Computational Studies.",
+      "volume": "24",
+      "year": 2023
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_23838",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 12.289,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "50% Cytotoxicity",
+      "concentration": ">25",
+      "id": 22909,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 23838,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Madin-Darby canine kidney cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 23838,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "SXDC",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7091114,
+      "lastUpdatedAt": "2026-09-05T05:07:36.104741",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(=O)N[C@@H](CO)C(=O)N(C)[C@@H](CC(C)C)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CS)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1D4mB2sOG6L6ar4TmIA9WlH3awgt5miZf&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.17826e-05,
+      "activityMeasureGroup": {
+        "name": "EC50"
+      },
+      "activityMeasureValue": "EC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.000085",
+      "id": 188218,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of cytopathic effect in MDCK cells",
+      "peptideId": 23838,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human Influenza A Virus H1N1",
+        "name": "Human Influenza A Virus H1N1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Human Influenza Virus Hemagglutinin",
+      "name": "gpHA"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 22686,
+      "modificationType": {
+        "description": "N-methyl-L-leucine",
+        "molarMass": 0.0,
+        "name": "Me-Leu",
+        "pubchemCid": "2777993",
+        "smiles": "[H][C@](CC(C)C)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1W6HzRJ8znUTN8qZ3YmwMusxGTEkm8RE6&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23838"
+}

@@ -1,0 +1,305 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Brunicardi JEH",
+          "name": "Brunicardi JEH"
+        },
+        {
+          "description": "Griffin JH",
+          "name": "Griffin JH"
+        },
+        {
+          "description": "Ferracane MJ",
+          "name": "Ferracane MJ"
+        },
+        {
+          "description": "Kreutzer AG",
+          "name": "Kreutzer AG"
+        },
+        {
+          "description": "Small J",
+          "name": "Small J"
+        },
+        {
+          "description": "Mendoza AT",
+          "name": "Mendoza AT"
+        },
+        {
+          "description": "Ziller JW",
+          "name": "Ziller JW"
+        },
+        {
+          "description": "Nowick JS",
+          "name": "Nowick JS"
+        }
+      ],
+      "id": 28877,
+      "journal": {
+        "description": "Journal of Organic Chemistry",
+        "name": "J Org Chem"
+      },
+      "pages": "12479-12484",
+      "pubmed": {
+        "pubmedId": "39178334",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/39178334"
+      },
+      "title": "Structure-Activity Relationship Studies of the Peptide Antibiotic Clovibactin",
+      "volume": "89",
+      "year": 2024
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24496",
+  "hemoliticCytotoxicActivities": [],
+  "id": 24496,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 8773,
+      "note": "",
+      "position1": 5,
+      "position2": 8,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Clovibactin [NMe-D-Leu2 , D-Thr5]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "FxkStALL",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7092270,
+      "lastUpdatedAt": "2026-09-05T05:07:44.424687",
+      "manuallyEdited": false,
+      "pubChemCid": "171936252",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/171936252",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](C)NC(=O)[C@H](NC(=O)[C@H](CO)NC(=O)[C@@H](CCCCN)NC(=O)[C@@H](CC(C)C)N(C)C(=O)[C@@H](N)Cc2ccccc2)[C@H](C)OC(=O)[C@H](CC(C)C)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1LGlEpAdZSLgBRbm79RTEsLH9LgPb02Uu&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 193729,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24496,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis ATCC 6051"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 193730,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24496,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis ATCC 14990"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 193731,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24496,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 193732,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 24496,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 700698",
+        "name": "Staphylococcus aureus ATCC 700698"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 193733,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24496,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli ATCC 10798"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Cell wall precursor Lipid II",
+      "name": "Lipid II"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 24264,
+      "modificationType": {
+        "description": "N-methyl-D-leucine",
+        "molarMass": 0.0,
+        "name": "D-Me-Leu",
+        "pubchemCid": "6951123",
+        "smiles": "CC(C)C[C@H](C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1VeXYHho_UcAuyb-rp_zUDbUYkmssgjUY&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24496"
+}

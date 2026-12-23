@@ -1,0 +1,714 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Hänchen A",
+          "name": "Hänchen A"
+        },
+        {
+          "description": "Rausch S",
+          "name": "Rausch S"
+        },
+        {
+          "description": "Landmann B",
+          "name": "Landmann B"
+        },
+        {
+          "description": "Toti L",
+          "name": "Toti L"
+        },
+        {
+          "description": "Nusser A",
+          "name": "Nusser A"
+        },
+        {
+          "description": "",
+          "name": "Süssmuth RD"
+        }
+      ],
+      "id": 30159,
+      "journal": {
+        "description": "A European Journal of Chemical Biology",
+        "name": "Chembiochem"
+      },
+      "pages": "625-632",
+      "pubmed": {
+        "pubmedId": "23447362",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23447362"
+      },
+      "title": "Alanine scan of the peptide antibiotic feglymycin: assessment of amino acid side chains contributing to antimicrobial activity",
+      "volume": "14",
+      "year": 2013
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_25693",
+  "hemoliticCytotoxicActivities": [],
+  "id": 25693,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Feglymycin 8-Ala",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xxVxXxXaVxXFD",
+  "sequenceLength": 13,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7094475,
+      "lastUpdatedAt": "2026-09-05T05:07:59.999825",
+      "manuallyEdited": false,
+      "pubChemCid": "71614780",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/71614780",
+      "smiles": "CC(C)[C@H](NC(=O)[C@@H](C)NC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@H](N)c1ccc(O)cc1)c1cc(O)cc(O)c1)C(C)C)c1cc(O)cc(O)c1)c1ccc(O)cc1)c1cc(O)cc(O)c1)c1ccc(O)cc1)C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(=O)O)C(=O)O)c1ccc(O)cc1)c1cc(O)cc(O)c1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ZnDz1H93JI9NxOObFvsXcPrZHrnNelw5&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.09926,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2",
+      "id": 204299,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.19852,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 204300,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33592"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.09926,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2",
+      "id": 204301,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus Smith ATCC 13709",
+        "name": "Staphylococcus aureus Smith ATCC 13709"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 17.58816,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 204302,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 17.58816,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 204303,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 17.58816,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 204304,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus pyogenes ATCC 12344"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 17.58816,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 204305,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida albicans FH2173",
+        "name": "Candida albicans FH2173"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 17.58816,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 204306,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Mycobacterium smegmatis ATCC 607"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.1597192,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "activityMeasureValue": "MIC80",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.11",
+      "id": 204307,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.3301046,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "activityMeasureValue": "MIC80",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.42",
+      "id": 204308,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33592"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.0278081,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "activityMeasureValue": "MIC80",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.87",
+      "id": 204309,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus Smith ATCC 13709",
+        "name": "Staphylococcus aureus Smith ATCC 13709"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 17.58816,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "activityMeasureValue": "MIC80",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 204310,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 17.58816,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "activityMeasureValue": "MIC80",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 204311,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 10.833206,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "activityMeasureValue": "MIC80",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "19.71",
+      "id": 204312,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus pyogenes ATCC 12344"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 17.58816,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "activityMeasureValue": "MIC80",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 204313,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida albicans FH2173",
+        "name": "Candida albicans FH2173"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 17.58816,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "activityMeasureValue": "MIC80",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 204314,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25693,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Mycobacterium smegmatis ATCC 607"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 25443,
+      "modificationType": {
+        "description": "D-4-hydroxy-phenylglycine",
+        "molarMass": 0.0,
+        "name": "D-4-OH-Phg",
+        "pubchemCid": "89853",
+        "smiles": "N[C@@](C1=CC=C(O)C=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1iMN_y_nIyNDyV6iVLOY5wPHb3ItTIYEb&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 25444,
+      "modificationType": {
+        "description": "D-3,5-dihydroxy-phenylglycine, (2R)-Amino(3,5-Dihydroxyphenyl)Acetic Acid",
+        "molarMass": 0.0,
+        "name": "D-3,5-OH-Phg",
+        "pubchemCid": "10197959",
+        "smiles": "N[C@@](C1=CC(O)=CC(O)=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18k3SqBu_XeV5eZG3EbnHrpyJpJH8TroJ&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 25445,
+      "modificationType": {
+        "description": "D-3,5-dihydroxy-phenylglycine, (2R)-Amino(3,5-Dihydroxyphenyl)Acetic Acid",
+        "molarMass": 0.0,
+        "name": "D-3,5-OH-Phg",
+        "pubchemCid": "10197959",
+        "smiles": "N[C@@](C1=CC(O)=CC(O)=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18k3SqBu_XeV5eZG3EbnHrpyJpJH8TroJ&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 25446,
+      "modificationType": {
+        "description": "4-hydroxy-L-phenylglycine, Oxfenicine",
+        "molarMass": 0.0,
+        "name": "4-OH-Phg",
+        "pubchemCid": "36143",
+        "smiles": "N[C@](C1=CC=C(O)C=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1RgRhd0g4pzorA0d9AzYDFBgqgRy0BKPb&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 25447,
+      "modificationType": {
+        "description": "D-3,5-dihydroxy-phenylglycine, (2R)-Amino(3,5-Dihydroxyphenyl)Acetic Acid",
+        "molarMass": 0.0,
+        "name": "D-3,5-OH-Phg",
+        "pubchemCid": "10197959",
+        "smiles": "N[C@@](C1=CC(O)=CC(O)=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18k3SqBu_XeV5eZG3EbnHrpyJpJH8TroJ&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 25448,
+      "modificationType": {
+        "description": "4-hydroxy-L-phenylglycine, Oxfenicine",
+        "molarMass": 0.0,
+        "name": "4-OH-Phg",
+        "pubchemCid": "36143",
+        "smiles": "N[C@](C1=CC=C(O)C=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1RgRhd0g4pzorA0d9AzYDFBgqgRy0BKPb&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 25449,
+      "modificationType": {
+        "description": "D-3,5-dihydroxy-phenylglycine, (2R)-Amino(3,5-Dihydroxyphenyl)Acetic Acid",
+        "molarMass": 0.0,
+        "name": "D-3,5-OH-Phg",
+        "pubchemCid": "10197959",
+        "smiles": "N[C@@](C1=CC(O)=CC(O)=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18k3SqBu_XeV5eZG3EbnHrpyJpJH8TroJ&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    },
+    {
+      "beforeModification": "",
+      "id": 25450,
+      "modificationType": {
+        "description": "4-hydroxy-L-phenylglycine, Oxfenicine",
+        "molarMass": 0.0,
+        "name": "4-OH-Phg",
+        "pubchemCid": "36143",
+        "smiles": "N[C@](C1=CC=C(O)C=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1RgRhd0g4pzorA0d9AzYDFBgqgRy0BKPb&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_25693"
+}

@@ -1,0 +1,749 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wong JH"
+        },
+        {
+          "description": "",
+          "name": "Ng TB"
+        }
+      ],
+      "id": 1518,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "1120-1126",
+      "pubmed": {
+        "pubmedId": "15949629",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/15949629"
+      },
+      "title": "Sesquin, a potent defensin-like antimicrobial peptide from ground beans with inhibitory activities toward tumor cells and HIV-1 reverse transcriptase.",
+      "volume": "26",
+      "year": 2005
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_500",
+  "hemoliticCytotoxicActivities": [],
+  "id": 500,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Sesquin",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KTCENLADTY"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.65"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.90"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.94"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "19"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "120"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.06"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.36"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "80.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.00"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.00"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KTCENLADTY",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7048282,
+      "lastUpdatedAt": "2026-09-05T05:02:39.667481",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CS)NC(=O)[C@@H](NC(=O)[C@@H](N)CCCCN)[C@@H](C)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@H](C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1X5mi5AZyHVziBMfriV9sG6IPLpXFH8pQ&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": null,
+      "id": 44,
+      "kingdom": {
+        "name": "Plantae"
+      },
+      "locus": null,
+      "note": null,
+      "plasmid": null,
+      "source": "Vigna unguiculata subsp. sesquipedalis",
+      "subkingdom": "Viridiplantae"
+    }
+  ],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.895775,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.5±0.01",
+      "id": 34173,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Botrytis cinerea"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 11.050278,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "9.54±0.11",
+      "id": 34174,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "name": "Botrytis cinerea"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 10.054131,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8.68±0.01",
+      "id": 34175,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "name": "Botrytis cinerea"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.621634,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.4±0.02",
+      "id": 34176,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Fusarium oxysporum"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 9.382311,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8.1±0.07",
+      "id": 34177,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "name": "Fusarium oxysporum"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 8.918987,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "7.7±0.06",
+      "id": 34178,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "name": "Fusarium oxysporum"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.1737465,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.15±0.002",
+      "id": 34179,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Didymella arachidicola"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.6254874,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.54±0.04",
+      "id": 34180,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "description": "",
+        "name": "Didymella arachidicola"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.9729804,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.84±0.02",
+      "id": 34181,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Potato dextrose agar",
+        "name": "PDA"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "description": "",
+        "name": "Didymella arachidicola"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 86.87325,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "75±6",
+      "id": 34182,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Proteus vulgaris"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 100.77297,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "87±5",
+      "id": 34183,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Mycobacterium phlei"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 121.62255,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "105±5",
+      "id": 34184,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus megaterium"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 113.51438,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "98±2",
+      "id": 34185,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 34188,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "name": "Proteus vulgaris"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 34189,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "name": "Proteus vulgaris"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 34190,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "name": "Mycobacterium phlei"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 34191,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "name": "Mycobacterium phlei"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 34192,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "name": "Bacillus megaterium"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 34193,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "name": "Bacillus megaterium"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 34194,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "name": "Bacillus subtilis"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 34195,
+      "ionicStrength": "5",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 500,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "name": "Bacillus subtilis"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 7480,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P84868",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P84868"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_500"
+}

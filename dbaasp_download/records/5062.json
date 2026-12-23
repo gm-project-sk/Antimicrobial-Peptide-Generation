@@ -1,0 +1,390 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Schmitt MA"
+        },
+        {
+          "description": "",
+          "name": "Weisblum B"
+        },
+        {
+          "description": "",
+          "name": "Gellman SH"
+        }
+      ],
+      "id": 5601,
+      "journal": {
+        "description": "JOURNAL OF THE AMERICAN CHEMICAL SOCIETY",
+        "name": "J Am Chem Soc"
+      },
+      "pages": "417-428",
+      "pubmed": {
+        "pubmedId": "17212422",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/17212422"
+      },
+      "title": "Interplay among folding, sequence, and lipophilicity in the antibacterial and hemolytic activities of alpha/beta-peptides.",
+      "volume": "129",
+      "year": 2007
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_5062",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 10.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "0% Hemolysis",
+      "concentration": "10",
+      "id": 3993,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 5062,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureForLysisGroup": {
+        "name": "20-30% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "20% Hemolysis",
+      "concentration": "100",
+      "id": 3994,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 5062,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 5062,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Alpha/Beta Peptide 3",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XLXKXLXKXLXLXLX",
+  "sequenceLength": 15,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7056503,
+      "lastUpdatedAt": "2026-09-05T05:03:37.107373",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)C1CNCC1NC(=O)[C@H](CCCCN)NC(=O)C1CNCC1NC(=O)[C@H](CC(C)C)NC(=O)[C@H]1CCC[C@@H]1N)C(=O)N[C@H]1CCC[C@@H]1C(=O)N[C@@H](CCCCN)C(=O)NC1CNCC1C(=O)N[C@@H](CC(C)C)C(=O)N[C@H]1CCC[C@@H]1C(=O)N[C@@H](CC(C)C)C(=O)N[C@H]1CCC[C@@H]1C(=O)N[C@@H](CC(C)C)C(=O)N[C@H]1CCC[C@@H]1C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1S_xCFkCVGk8Nlfpl0qeVFZJhmuCjffV7&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 6.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.3",
+      "id": 36307,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "MDR clinical isolate",
+      "peptideId": 5062,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli JM109"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.3,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.3",
+      "id": 36308,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "MDR clinical isolate",
+      "peptideId": 5062,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis BR151"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "12.5",
+      "id": 36309,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "MRSA clinical isolate",
+      "peptideId": 5062,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus 1206"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6.3-12.5",
+      "id": 36310,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "VR clinical isolate",
+      "peptideId": 5062,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterococcus faecium A634"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 3306,
+      "modificationType": {
+        "description": "(1S,2S)-2-aminocyclopentane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "(S,S)-ACPC",
+        "pubchemCid": "10997062",
+        "smiles": "O=C([C@@H]1[C@@H](N)CCC1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1whDrWQz9CJHUYBbPNge7JYQ1Z8ktQGmV&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 3307,
+      "modificationType": {
+        "description": "4-Aminopyrrolidine-3-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "APC",
+        "pubchemCid": "23446083",
+        "smiles": "NC1CNCC1C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1b0C-Q4kHcNQjoqSbutRw_d7wXPumFN6d&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 3308,
+      "modificationType": {
+        "description": "4-Aminopyrrolidine-3-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "APC",
+        "pubchemCid": "23446083",
+        "smiles": "NC1CNCC1C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1b0C-Q4kHcNQjoqSbutRw_d7wXPumFN6d&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 3309,
+      "modificationType": {
+        "description": "(1S,2S)-2-aminocyclopentane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "(S,S)-ACPC",
+        "pubchemCid": "10997062",
+        "smiles": "O=C([C@@H]1[C@@H](N)CCC1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1whDrWQz9CJHUYBbPNge7JYQ1Z8ktQGmV&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 3310,
+      "modificationType": {
+        "description": "4-Aminopyrrolidine-3-carboxylic acid",
+        "molarMass": 0.0,
+        "name": "APC",
+        "pubchemCid": "23446083",
+        "smiles": "NC1CNCC1C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1b0C-Q4kHcNQjoqSbutRw_d7wXPumFN6d&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    },
+    {
+      "beforeModification": "",
+      "id": 3311,
+      "modificationType": {
+        "description": "(1S,2S)-2-aminocyclopentane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "(S,S)-ACPC",
+        "pubchemCid": "10997062",
+        "smiles": "O=C([C@@H]1[C@@H](N)CCC1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1whDrWQz9CJHUYBbPNge7JYQ1Z8ktQGmV&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    },
+    {
+      "beforeModification": "",
+      "id": 3312,
+      "modificationType": {
+        "description": "(1S,2S)-2-aminocyclopentane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "(S,S)-ACPC",
+        "pubchemCid": "10997062",
+        "smiles": "O=C([C@@H]1[C@@H](N)CCC1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1whDrWQz9CJHUYBbPNge7JYQ1Z8ktQGmV&sz=w1000"
+      },
+      "note": "",
+      "position": 13
+    },
+    {
+      "beforeModification": "",
+      "id": 3313,
+      "modificationType": {
+        "description": "(1S,2S)-2-aminocyclopentane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "(S,S)-ACPC",
+        "pubchemCid": "10997062",
+        "smiles": "O=C([C@@H]1[C@@H](N)CCC1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1whDrWQz9CJHUYBbPNge7JYQ1Z8ktQGmV&sz=w1000"
+      },
+      "note": "",
+      "position": 15
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_5062"
+}

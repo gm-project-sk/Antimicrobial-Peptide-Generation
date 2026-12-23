@@ -1,0 +1,276 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "9.907",
+      "id": 452,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "TSB with glucose; MRSA",
+      "peptideId": 20489,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Haney EF"
+        },
+        {
+          "description": "Barbosa SC",
+          "name": "Barbosa SC"
+        },
+        {
+          "description": "Baquir B",
+          "name": "Baquir B"
+        },
+        {
+          "description": "Hancock REW",
+          "name": "Hancock REW"
+        }
+      ],
+      "id": 24240,
+      "journal": {
+        "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+        "name": "J Med Chem"
+      },
+      "pages": "10294-10304",
+      "pubmed": {
+        "pubmedId": "31664827",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31664827"
+      },
+      "title": "Influence of Non-natural Cationic Amino Acids on the Biological Activity Profile of Innate Defense Regulator Peptides.",
+      "volume": "62",
+      "year": 2019
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_20489",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 59.4408,
+      "activityMeasureForLysisGroup": {
+        "name": "30-40% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "35% Cytotoxicity",
+      "concentration": "40",
+      "id": 19511,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 20489,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human PBMC"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 20489,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "1018-Lys 5",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "VKLIVKVKIWKK"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.37"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.42"
+    },
+    {
+      "name": "Net Charge",
+      "value": "6.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "14.00"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "15"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "45"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.05"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.28"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "70.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "2.11"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.95"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "VKLIVKVKIWKK",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7085373,
+      "lastUpdatedAt": "2026-09-05T05:06:54.971318",
+      "manuallyEdited": false,
+      "pubChemCid": "155548863",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/155548863",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)C(C)C)[C@@H](C)CC)C(C)C)C(C)C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1qHN-ctx48djwuh4Bcvn7yA19p8-sJQJX&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 5.94408,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 160172,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 20489,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 95.10528,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">64",
+      "id": 160173,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "TSB with glucose; MRSA",
+      "peptideId": 20489,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_20489"
+}

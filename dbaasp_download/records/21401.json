@@ -1,0 +1,551 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "Minimum Biofilm Inhibitory Concentration",
+        "name": "MBIC"
+      },
+      "activityMeasureValue": "MBIC",
+      "cfu": "2E7",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "5",
+      "id": 1849,
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "THB with 10 mM sucrose",
+      "peptideId": 21401,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Streptococcus mutans UA159"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "90% Biofilm eradication concentration",
+        "name": "MBEC90"
+      },
+      "activityMeasureValue": "MBEC90",
+      "cfu": "2E7",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "10",
+      "id": 1850,
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "THB with 10 mM sucrose",
+      "peptideId": 21401,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Streptococcus mutans UA159"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "Minimum biofilm eradication concentration",
+        "name": "MBEC"
+      },
+      "activityMeasureValue": "MBEC",
+      "cfu": "2E7",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "50",
+      "id": 1851,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "THB with 10 mM sucrose",
+      "peptideId": 21401,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Streptococcus mutans UA159"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Min KR",
+          "name": "Min KR"
+        },
+        {
+          "description": "Galvis A",
+          "name": "Galvis A"
+        },
+        {
+          "description": "Williams B",
+          "name": "Williams B"
+        },
+        {
+          "description": "Rayala R",
+          "name": "Rayala R"
+        },
+        {
+          "description": "",
+          "name": "Cudic P"
+        },
+        {
+          "description": "Ajdic D",
+          "name": "Ajdic D"
+        }
+      ],
+      "id": 26512,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "e00776-17",
+      "pubmed": {
+        "pubmedId": "28533236",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28533236"
+      },
+      "title": "Antibacterial and Antibiofilm Activities of a Novel Synthetic Cyclic Lipopeptide against Cariogenic Streptococcus mutans UA159",
+      "volume": "61",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_21401",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 500.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "<5% Hemolysis",
+      "concentration": "500",
+      "id": 21332,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1000.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "9% Hemolysis",
+      "concentration": "1000",
+      "id": 21333,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 21334,
+      "ionicStrength": "",
+      "note": "Not active up to 51 µg/ml",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human oral fibroblasts"
+      },
+      "unit": null
+    },
+    {
+      "activity": 154.0,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureForLysisValue": "50% Cell death",
+      "concentration": "154",
+      "id": 21335,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human oral fibroblasts"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 21401,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 22,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 7997,
+      "note": "",
+      "position1": 2,
+      "position2": 7,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "CLP-4",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXlWknr",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7086924,
+      "lastUpdatedAt": "2026-09-05T05:07:05.994278",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H]1NC(=O)[C@@H](NC(=O)CCCCCCCCCCCNC(=N)N)CNC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CC(N)=O)NC(=O)[C@@H](CCCCN)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ckr4QJjt9SvSL7Myj-dRYWXjWuoLMlBv&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7086925,
+      "lastUpdatedAt": "2026-09-05T05:07:05.997074",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H]1NC(=O)[C@@H](NC(=O)CCCCCCCCCCCNC(=N)N)CNC(=O)[C@@H](CCCN=C(N)N)NC(=O)[C@@H](CC(N)=O)NC(=O)[C@@H](CCCCN)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QM1SvH2r_HbNLFhUxpxZc6CazVVO6wNb&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "6E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.8",
+      "id": 176423,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus mutans UA159"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "6E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "6",
+      "id": 176424,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt agar",
+        "name": "THA"
+      },
+      "note": "",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus mutans UA159"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E7",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "5",
+      "id": 176425,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus mutans UA159"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 20.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "2E7",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "20",
+      "id": 176426,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt agar",
+        "name": "THA"
+      },
+      "note": "",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus mutans UA159"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "6E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.0",
+      "id": 176427,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus mutans ATCC 25175"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "6E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.0",
+      "id": 176428,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "4 clinical isolates",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus mutans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "6E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "5-8",
+      "id": 176429,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Todd Hewitt agar",
+        "name": "THA"
+      },
+      "note": "4 clinical isolates",
+      "peptideId": 21401,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus mutans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21574,
+      "modificationType": {
+        "description": "12-guanidino dodecanoic acid",
+        "molarMass": 0.0,
+        "name": "12-Guan-C12",
+        "pubchemCid": "54212513",
+        "smiles": "O=C(CCCCCCCCCCCNC(N)=N)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1uOy9WunEe5PKu14iPTL_Fq-xzyWdEf_X&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21575,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_21401"
+}

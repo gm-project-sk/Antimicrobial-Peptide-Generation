@@ -1,0 +1,654 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Lauric acid, Dodecanoic acid",
+    "molarMass": 0.0,
+    "name": "C12",
+    "pubchemCid": "3893",
+    "smiles": "CCCCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QiYjAH23Q-Tg6U2mLXip-CQTMqkKKIbd&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Liu T"
+        },
+        {
+          "description": "Zhu N",
+          "name": "Zhu N"
+        },
+        {
+          "description": "Zhong C",
+          "name": "Zhong C"
+        },
+        {
+          "description": "",
+          "name": "Zhu Y"
+        },
+        {
+          "description": "Gou S",
+          "name": "Gou S"
+        },
+        {
+          "description": "Chang L",
+          "name": "Chang L"
+        },
+        {
+          "description": "Bao H",
+          "name": "Bao H"
+        },
+        {
+          "description": "",
+          "name": "Liu H"
+        },
+        {
+          "description": "",
+          "name": "Zhang Y"
+        },
+        {
+          "description": "Ni J",
+          "name": "Ni J"
+        }
+      ],
+      "id": 18937,
+      "journal": {
+        "description": "European Journal of Pharmaceutical Sciences",
+        "name": "Eur J Pharm Sci"
+      },
+      "pages": "105453",
+      "pubmed": {
+        "pubmedId": "32649983",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32649983"
+      },
+      "title": "Effect of N-methylated and fatty acid conjugation on analogs of antimicrobial peptide Anoplin",
+      "volume": "152",
+      "year": 2020
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_16085",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 87.35232,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "64",
+      "id": 14707,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 16085,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Mouse erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 21.83808,
+      "activityMeasureForLysisGroup": {
+        "name": "20-30% Killing"
+      },
+      "activityMeasureForLysisValue": "20% Killing",
+      "concentration": "16",
+      "id": 14713,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 16085,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human embryonic kidney HEK293T cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 16085,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Lauric acid, Dodecanoic acid",
+    "molarMass": 0.0,
+    "name": "C12",
+    "pubchemCid": "3893",
+    "smiles": "CCCCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QiYjAH23Q-Tg6U2mLXip-CQTMqkKKIbd&sz=w1000"
+  },
+  "name": "Anoplin [R5Meth-Arg, K7Meth-Lys]",
+  "noteReference": "<p>Retained its antimicrobial activity in the presence of 0.2 µg/ml Trypsin and Chymotrypsin<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GLLKXIXTLL",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7077308,
+      "lastUpdatedAt": "2026-09-05T05:05:59.274626",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCCC(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N(C)[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N(C)[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)[C@@H](C)O)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=12wkfp_zYVy71S9AVskyq2lGvRFbr-BUE&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "2",
+      "antibioticId": null,
+      "antibioticName": "Polymyxin B",
+      "antibioticPeptideActivity": "",
+      "fici": "1.0625",
+      "id": 856,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "",
+      "peptideId": 16085,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "8",
+      "antibioticId": null,
+      "antibioticName": "Rifampin",
+      "antibioticPeptideActivity": "",
+      "fici": "0.625",
+      "id": 861,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "",
+      "peptideId": 16085,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": ">128",
+      "antibioticId": null,
+      "antibioticName": "Vancomycin",
+      "antibioticPeptideActivity": "",
+      "fici": "0.75",
+      "id": 864,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "",
+      "peptideId": 16085,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "64",
+      "antibioticId": null,
+      "antibioticName": "Kanamycin",
+      "antibioticPeptideActivity": "",
+      "fici": "0.1875",
+      "id": 867,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "",
+      "peptideId": 16085,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "8",
+      "antibioticId": null,
+      "antibioticName": "Polymyxin B",
+      "antibioticPeptideActivity": "",
+      "fici": "0.1875",
+      "id": 870,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "",
+      "peptideId": 16085,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "<1",
+      "antibioticId": null,
+      "antibioticName": "Rifampin",
+      "antibioticPeptideActivity": "",
+      "fici": "0.125",
+      "id": 873,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "",
+      "peptideId": 16085,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "2",
+      "antibioticId": null,
+      "antibioticName": "Vancomycin",
+      "antibioticPeptideActivity": "",
+      "fici": "1.0625",
+      "id": 876,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "",
+      "peptideId": 16085,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Kanamycin",
+      "antibioticPeptideActivity": "",
+      "fici": "1.125",
+      "id": 879,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "",
+      "peptideId": 16085,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 10.91904,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 123844,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Also with 4.5 mM KCl and 1 mM MgCl2",
+      "peptideId": 16085,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 5.45952,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 123845,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16085,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis ATCC 23857"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 10.91904,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 123847,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Also with 4.5 mM KCl",
+      "peptideId": 16085,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 43.67616,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 123848,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16085,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 700603"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 10.91904,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 123849,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Also with 150 mM NaCl and 4.5 mM KCl",
+      "peptideId": 16085,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 21.83808,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 123925,
+      "ionicStrength": "150/1",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Also with 10% serum",
+      "peptideId": 16085,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl/MgCl2",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 21.83808,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 123926,
+      "ionicStrength": "150",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16085,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 43.67616,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 123927,
+      "ionicStrength": "1",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 16085,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 13350,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P0C005",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P0C005"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 14291,
+      "modificationType": {
+        "description": "N-Methyl-L-arginine",
+        "molarMass": 0.0,
+        "name": "Me-Arg",
+        "pubchemCid": "73046",
+        "smiles": "NC(NCCC[C@@H](C(O)=O)NC)=N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xrTo1-OMNDSpC8-viRMqj6lmAkA5-yGn&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 14292,
+      "modificationType": {
+        "description": "N-Methyl-L-lysine",
+        "molarMass": 0.0,
+        "name": "Me-Lys",
+        "pubchemCid": "7010497",
+        "smiles": "NCCCC[C@@H](C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1yaoHlr0cCCLuKmyQXUmS0ku7TeaMWVYl&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_16085"
+}

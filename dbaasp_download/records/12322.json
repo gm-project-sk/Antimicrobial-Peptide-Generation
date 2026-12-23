@@ -1,0 +1,304 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Kimura R",
+          "name": "Kimura R"
+        },
+        {
+          "description": "Shibata M",
+          "name": "Shibata M"
+        },
+        {
+          "description": "Koeda S",
+          "name": "Koeda S"
+        },
+        {
+          "description": "Miyagawa A",
+          "name": "Miyagawa A"
+        },
+        {
+          "description": "Yamamura H",
+          "name": "Yamamura H"
+        },
+        {
+          "description": "Mizuno T",
+          "name": "Mizuno T"
+        }
+      ],
+      "id": 14430,
+      "journal": {
+        "description": "BIOCONJUGATE CHEMISTRY",
+        "name": "Bioconjug Chem"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "30354128",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30354128"
+      },
+      "title": "Development of New Antimicrobial Agents from Cationic PG-Surfactants Containing Oligo-Lys Peptides.",
+      "volume": "",
+      "year": 2018
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_12322",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1110.0,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": ">1110",
+      "id": 10828,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 12322,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rabbit erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 12322,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "DKDKC12K5",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KKKKKXDKDKX",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7070573,
+      "lastUpdatedAt": "2026-09-05T05:05:11.484589",
+      "manuallyEdited": false,
+      "pubChemCid": "177620316",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/177620316",
+      "smiles": "CCCCCCCCCCCCNC(=O)CSC[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CSCC(=O)NCCCCCCCCCCCC)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(C)=O)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1NjNIS_x3BL9xrB5QfLmG1BADVgrauEf9&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "7E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 94338,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 12322,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli K-12 W3110"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "7E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 94339,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 12322,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. enterica serovar Typhimurium LT2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "7E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 94340,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 12322,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus FDA 209P"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "7E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 94341,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 12322,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis 168"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 10491,
+      "modificationType": {
+        "description": "S-(2-(dodecylamino)-2-oxoethyl)-L-cysteine",
+        "molarMass": 0.0,
+        "name": "NC12-Oet-Cys",
+        "smiles": "N[C@@H](CSCC(NCCCCCCCCCCCC)=O)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1fCASQufd3PxTGhjsJXJt0NZE6bi12EcX&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 10492,
+      "modificationType": {
+        "description": "S-(2-(dodecylamino)-2-oxoethyl)-L-cysteine",
+        "molarMass": 0.0,
+        "name": "NC12-Oet-Cys",
+        "smiles": "N[C@@H](CSCC(NCCCCCCCCCCCC)=O)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1fCASQufd3PxTGhjsJXJt0NZE6bi12EcX&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_12322"
+}

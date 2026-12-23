@@ -1,0 +1,327 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Tóth L",
+          "name": "Tóth L"
+        },
+        {
+          "description": "",
+          "name": "et al."
+        }
+      ],
+      "id": 13548,
+      "journal": {
+        "description": "Frontiers in Microbiology",
+        "name": "Front Microbiol"
+      },
+      "pages": "393",
+      "pubmed": {
+        "pubmedId": "29563903",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29563903"
+      },
+      "title": "Anti-Candidal Activity and Functional Mapping of Recombinant and Synthetic Neosartorya fischeri Antifungal Protein 2 (NFAP2).",
+      "volume": "9",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_11563",
+  "hemoliticCytotoxicActivities": [],
+  "id": 11563,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 4203,
+      "note": "",
+      "position1": 3,
+      "position2": 11,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "NFAP2 (13-23)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "NNCKHKKGSGC"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.62"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "1.68"
+    },
+    {
+      "name": "Net Charge",
+      "value": "3.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "9.53"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "30"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "138"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.55"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.42"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "30.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.13"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.97"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "NNCKHKKGSGC",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || You can find the tautomers' structures on the Help page.",
+      "id": 7069155,
+      "lastUpdatedAt": "2026-09-05T05:05:01.499754",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCCCC[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](N)CC(N)=O)CSSC[C@@H](C(=O)O)NC(=O)CNC(=O)[C@H](CO)NC(=O)CNC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1bICtU95iYBbfRgb9nXg1znPsMtkq0x7d&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || You can find the tautomers' structures on the Help page.",
+      "id": 7069156,
+      "lastUpdatedAt": "2026-09-05T05:05:01.502579",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCCCC[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc2c[nH]cn2)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](N)CC(N)=O)CSSC[C@@H](C(=O)O)NC(=O)CNC(=O)[C@H](CO)NC(=O)CNC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1eDeVnDtMlZNgsbJ1supbZcf1BJrjgo2W&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "50",
+      "id": 88952,
+      "ionicStrength": "",
+      "medium": {
+        "description": "yeast extract, peptone, glucose (low ionic strength medium, LCM)",
+        "name": "YPG"
+      },
+      "note": "",
+      "peptideId": 11563,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 10231"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "50",
+      "id": 88953,
+      "ionicStrength": "",
+      "medium": {
+        "description": "yeast extract, peptone, glucose (low ionic strength medium, LCM)",
+        "name": "YPG"
+      },
+      "note": "",
+      "peptideId": 11563,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida krusei CBS 573",
+        "name": "Candida krusei CBS 573"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "50",
+      "id": 88954,
+      "ionicStrength": "",
+      "medium": {
+        "description": "yeast extract, peptone, glucose (low ionic strength medium, LCM)",
+        "name": "YPG"
+      },
+      "note": "",
+      "peptideId": 11563,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida parapsilosis CBS 604",
+        "name": "Candida parapsilosis CBS 604"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "50",
+      "id": 88955,
+      "ionicStrength": "",
+      "medium": {
+        "description": "yeast extract, peptone, glucose (low ionic strength medium, LCM)",
+        "name": "YPG"
+      },
+      "note": "",
+      "peptideId": 11563,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Saccharomyces cerevisiae SZMC 0644",
+        "name": "Saccharomyces cerevisiae SZMC 0644"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 9722,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "A1DBL3",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/A1DBL3"
+    },
+    {
+      "description": "",
+      "id": 9723,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "A0A1D0CRT2",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/A0A1D0CRT2"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_11563"
+}

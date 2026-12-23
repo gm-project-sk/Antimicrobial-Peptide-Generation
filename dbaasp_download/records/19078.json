@@ -1,0 +1,479 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Li X-J",
+          "name": "Li X-J"
+        },
+        {
+          "description": "",
+          "name": "Zhang Q"
+        },
+        {
+          "description": "Zhang A-L",
+          "name": "Zhang A-L"
+        },
+        {
+          "description": "Gao J-M",
+          "name": "Gao J-M"
+        }
+      ],
+      "id": 22634,
+      "journal": {
+        "description": "Journal of Agricultural and Food Chemistry",
+        "name": "J Agric Food Chem"
+      },
+      "pages": "3424-3431",
+      "pubmed": {
+        "pubmedId": "22409377",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22409377"
+      },
+      "title": "Metabolites from Aspergillus fumigatus, an endophytic fungus associated with Melia azedarach, and their antifungal, antifeedant, and toxic activities.",
+      "volume": "60",
+      "year": 2012
+    },
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Mitova M",
+          "name": "Mitova M"
+        },
+        {
+          "description": "Popov S",
+          "name": "Popov S"
+        },
+        {
+          "description": "De Rosa S",
+          "name": "De Rosa S"
+        }
+      ],
+      "id": 25400,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "1178-1181",
+      "pubmed": {
+        "pubmedId": "15270577",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/15270577"
+      },
+      "title": "Cyclic peptides from a Ruegeria strain of bacteria associated with the sponge Suberites domuncula.",
+      "volume": "67",
+      "year": 2004
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_19078",
+  "hemoliticCytotoxicActivities": [],
+  "id": 19078,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6279,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo (Pro-trans-4-OH-Pro)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XP",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7082821,
+      "lastUpdatedAt": "2026-09-05T05:06:37.139718",
+      "manuallyEdited": false,
+      "pubChemCid": "15590503",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/15590503",
+      "smiles": "O=C1[C@@H]2C[C@@H](O)CN2C(=O)[C@@H]2CCCN12",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Z5HgQu79wsm9rlSxzviPQdjG_Z0d8_Gl&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4702,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Aspergillus fumigatus LN-4",
+      "subkingdom": ""
+    },
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5198,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "Ruegeria associated with sponge Suberites domuncula",
+      "plasmid": null,
+      "source": "Ruegeria sp.",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 149493,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 19078,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Botrytis cinerea"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 149494,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 19078,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Alternaria solani"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 149495,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Clinical isolate (Fries) Keissler",
+      "peptideId": 19078,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Alternaria alternata"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 149496,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 19078,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Colletotrichum gloeosporioides"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 149541,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 19078,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Fusarium solani"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 149542,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Clinical isolates: f. sp. niveum, f. sp. vasinfectum",
+      "peptideId": 19078,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Fusarium oxysporum"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 149544,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 19078,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Fusarium graminearum"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 168924,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 19078,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Bacillus subtilis subsp. spizizenii DSM 347",
+        "name": "Bacillus subtilis subsp. spizizenii DSM 347"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 168925,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 19078,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli DSM 498",
+        "name": "Escherichia coli DSM 498"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 168926,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 19078,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Saccharomyces cerevisiae DSM 70449",
+        "name": "Saccharomyces cerevisiae DSM 70449"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    },
+    {
+      "description": "",
+      "name": "Immunomodulation"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 18027,
+      "modificationType": {
+        "description": "trans-4-hydroxy-L-proline, (4R)-4-hydroxy-L-proline",
+        "molarMass": 0.0,
+        "name": "trans-4-Hyp",
+        "pubchemCid": "5810",
+        "smiles": "O=C(O)[C@H]1NC[C@H](O)C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1sEbdXEWkcc3Y1FaIVEl03oS5n_pcSyII&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_19078"
+}

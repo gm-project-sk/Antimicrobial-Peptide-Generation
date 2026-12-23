@@ -1,0 +1,414 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Wiebach V",
+          "name": "Wiebach V"
+        },
+        {
+          "description": "Mainz A",
+          "name": "Mainz A"
+        },
+        {
+          "description": "Siegert MJ",
+          "name": "Siegert MJ"
+        },
+        {
+          "description": "Jungmann NA",
+          "name": "Jungmann NA"
+        },
+        {
+          "description": "Lesquame G",
+          "name": "Lesquame G"
+        },
+        {
+          "description": "Tirat S",
+          "name": "Tirat S"
+        },
+        {
+          "description": "Dreux-Zigha A",
+          "name": "Dreux-Zigha A"
+        },
+        {
+          "description": "Aszodi J",
+          "name": "Aszodi J"
+        },
+        {
+          "description": "Le Beller D",
+          "name": "Le Beller D"
+        },
+        {
+          "description": "",
+          "name": "Süssmuth RD"
+        }
+      ],
+      "id": 26060,
+      "journal": {
+        "description": "Nature Chemical Biology",
+        "name": "Nat Chem Biol"
+      },
+      "pages": "652-654",
+      "pubmed": {
+        "pubmedId": "29915235",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29915235"
+      },
+      "title": "The anti-staphylococcal lipolanthines are ribosomally synthesized lipopeptides",
+      "volume": "14",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_21973",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21973,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 26,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 7793,
+      "note": "",
+      "position1": 3,
+      "position2": 6,
+      "type": {
+        "description": "Carbon Bond (C-C)",
+        "id": 26135,
+        "name": "CAR"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Aminovinyl Cysteine",
+        "id": 39,
+        "intraChainBondTypeId": 0,
+        "name": "AVC"
+      },
+      "id": 7794,
+      "note": "",
+      "position1": 6,
+      "position2": 9,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Microvionin",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XASLGSQSC",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7087951,
+      "lastUpdatedAt": "2026-09-05T05:07:13.123929",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "C/N=C(\\NC)NCCCCCCCCCCCCCCC(=O)N[C@@H](C)C(=O)N[C@H]1C[C@]2(CS/C=C/NC(=O)[C@H](CO)NC(=O)[C@H](CCC(N)=O)NC2=O)NC(=O)CNC(=O)[C@H](CC(C)C)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1l56wWh3l0xDAKtzMKpdFYwgN4rKFLnMN&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": {
+        "name": "NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/nuccore/MG673929"
+      },
+      "gene": "",
+      "id": 5419,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Microbacterium arborescens",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "0.1",
+      "id": 173367,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21973,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus Smith ATCC 13709",
+        "name": "Staphylococcus aureus Smith ATCC 13709"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.46,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "0.46",
+      "id": 173368,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 21973,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC BAA-1683",
+        "name": "Staphylococcus aureus ATCC BAA-1683"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.15,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "0.15",
+      "id": 173369,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21973,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus pneumoniae ATCC 33400"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">25",
+      "id": 173370,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21973,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">25",
+      "id": 173371,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21973,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli K-12"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">25",
+      "id": 173372,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21973,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Proteus vulgaris DSM 13387",
+        "name": "Proteus vulgaris DSM 13387"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">25",
+      "id": 173373,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 21973,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Serratia marcescens DSM 30121",
+        "name": "Serratia marcescens DSM 30121"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Cell wall precursor Lipid II",
+      "name": "Lipid II"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21578,
+      "modificationType": {
+        "description": "15-dimethyl-guanidino pentadecanoic acid",
+        "molarMass": 0.0,
+        "name": "15-N,N-Me-Guan-C15",
+        "smiles": "OC(CCCCCCCCCCCCCCN/C(NC)=N/C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xdM9huvZ00lTUbCV_JN7Y06tuqkEa9Kb&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_21973"
+}

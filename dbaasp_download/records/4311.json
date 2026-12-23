@@ -1,0 +1,283 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Iwakoshi-Ukena E"
+        },
+        {
+          "description": "",
+          "name": "Okada G"
+        },
+        {
+          "description": "",
+          "name": "Okimoto A"
+        },
+        {
+          "description": "",
+          "name": "Fujii T"
+        },
+        {
+          "description": "",
+          "name": "Sumida M"
+        },
+        {
+          "description": "",
+          "name": "Ukena K"
+        }
+      ],
+      "id": 4712,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "2052-2057",
+      "pubmed": {
+        "pubmedId": "21911019",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/21911019"
+      },
+      "title": "Identification and structure–activity relationship of an antimicrobial peptide of the palustrin-2 family isolated from the skin of the endangered frog Odorrana ishikawae.",
+      "volume": "32",
+      "year": 2011
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_4311",
+  "hemoliticCytotoxicActivities": [],
+  "id": 4311,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Palustrin-2ISb (30-36)",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KTSPDVE"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.30"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "1.40"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.94"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "30"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "100"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.05"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.53"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "50.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.71"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.17"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KTSPDVE",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7055106,
+      "lastUpdatedAt": "2026-09-05T05:03:27.367025",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@@H](N)CCCCN)[C@@H](C)O)C(=O)N[C@@H](CCC(=O)O)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1GQ7Ay4tY2yMT7QLC-ffNIpfhNK8IXMez&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 30876,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active at 100 µM",
+      "peptideId": 4311,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 8739"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 30877,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active at 100 µM",
+      "peptideId": 4311,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 30878,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA; Not active at 100 µM",
+      "peptideId": 4311,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 43300"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "NA",
+      "id": 30879,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "Not active at 100 µM",
+      "peptideId": 4311,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 90028"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 7483,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "G5ELM2",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/G5ELM2"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_4311"
+}

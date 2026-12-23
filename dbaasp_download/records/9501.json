@@ -1,0 +1,814 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Hicks RP"
+        }
+      ],
+      "id": 10942,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry",
+        "name": "Bioorg Med Chem"
+      },
+      "pages": "4056-4065",
+      "pubmed": {
+        "pubmedId": "27387357",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/27387357"
+      },
+      "title": "Antibacterial and anticancer activity of a series of novel peptides incorporating cyclic tetra-substituted C? amino acids.",
+      "volume": "24",
+      "year": 2016
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_9501",
+  "hemoliticCytotoxicActivities": [],
+  "id": 9501,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GFXGXXXGXFXGXGXXXXXX",
+  "sequenceLength": 20,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7065288,
+      "lastUpdatedAt": "2026-09-05T05:04:35.132723",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(=O)NCC(=O)N[C@@H](Cc1ccccc1)C(=O)NC1(C(=O)NCC(=O)NC2(C(=O)N[C@@H](CN)C(=O)NC3(C(=O)NCC(=O)NC4(C(=O)N[C@@H](Cc5ccccc5)C(=O)NC5(C(=O)NCC(=O)NC6(C(=O)NCC(=O)N[C@@H](CN)C(=O)NC7(C(=O)N[C@@H](CN)C(=O)N[C@@H](CN)C(=O)N[C@@H](CN)C(=O)N[C@@H](CN)C(N)=O)CCCCC7)CCCCC6)CCCCC5)CCCCC4)CCCCC3)CCCCC2)CCCCC1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_n1bmWI2gjjaTkwzldCyBRkA9rl6VIIz&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 3.128356,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "1.54",
+      "id": 68318,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "NCDC819-56 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Klebsiella aerogenes ATCC 13048",
+        "name": "Klebsiella aerogenes ATCC 13048"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 97.5072,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">48",
+      "id": 68319,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "B5W71 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Acinetobacter baumannii ATCC 15149"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 50.033382,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "24.63",
+      "id": 68320,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "LT2 Typhmurium strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC 15277"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.256712,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.08",
+      "id": 68321,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "strain Boston 41501",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.256712,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.08",
+      "id": 68322,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "K6 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 700603"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.256712,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.08",
+      "id": 68323,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Portland strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 12.513424,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.16",
+      "id": 68324,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA; NRS 384 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus USA 300"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.256712,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.08",
+      "id": 68325,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "VIP 10463 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Clostridioides difficile ATCC 43255"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 12.513424,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.16",
+      "id": 68326,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Seattle 1945 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 50.034397,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "24.6305",
+      "id": 68327,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "262 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus pneumoniae ATCC 49619"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 12.513424,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.16",
+      "id": 68328,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Fastidious Broth",
+        "name": "FB"
+      },
+      "note": "F-18 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Neisseria gonorrhoeae ATCC 49226"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 12.513424,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "6.16",
+      "id": 68329,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Ames strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus anthracis NR-3838"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 99.94488,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "49.2",
+      "id": 68330,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "SCHU S4 strain; CAMHB with 2% IsoVitaleX",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Francisella tularensis NR-643"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 99.5386,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">49",
+      "id": 68331,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "CO92 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Yersinia pestis NR641"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 99.5386,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">49",
+      "id": 68332,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "AHS 1 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Burkholderia pseudomallei NCTC 8016"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 50.033382,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "24.63",
+      "id": 68333,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H12 Broth",
+        "name": "M7H12B"
+      },
+      "note": "M. tuberculosis ATCC 25177",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Ra"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 100.066765,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "49.26",
+      "id": 68334,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H12 Broth",
+        "name": "M7H12B"
+      },
+      "note": "MDR CSU 45 strain",
+      "peptideId": 9501,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis SRI 1377"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 7276,
+      "modificationType": {
+        "description": "1-aminocyclohexane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Ac6c",
+        "pubchemCid": "1366",
+        "smiles": "NC1(C(O)=O)CCCCC1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13i6lVjrRhKGxYepwmKMU22CqiR4WDTD8&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 7277,
+      "modificationType": {
+        "description": "1-aminocyclohexane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Ac6c",
+        "pubchemCid": "1366",
+        "smiles": "NC1(C(O)=O)CCCCC1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13i6lVjrRhKGxYepwmKMU22CqiR4WDTD8&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 7278,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 7279,
+      "modificationType": {
+        "description": "1-aminocyclohexane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Ac6c",
+        "pubchemCid": "1366",
+        "smiles": "NC1(C(O)=O)CCCCC1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13i6lVjrRhKGxYepwmKMU22CqiR4WDTD8&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 7280,
+      "modificationType": {
+        "description": "1-aminocyclohexane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Ac6c",
+        "pubchemCid": "1366",
+        "smiles": "NC1(C(O)=O)CCCCC1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13i6lVjrRhKGxYepwmKMU22CqiR4WDTD8&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    },
+    {
+      "beforeModification": "",
+      "id": 7281,
+      "modificationType": {
+        "description": "1-aminocyclohexane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Ac6c",
+        "pubchemCid": "1366",
+        "smiles": "NC1(C(O)=O)CCCCC1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13i6lVjrRhKGxYepwmKMU22CqiR4WDTD8&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    },
+    {
+      "beforeModification": "",
+      "id": 7282,
+      "modificationType": {
+        "description": "1-aminocyclohexane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Ac6c",
+        "pubchemCid": "1366",
+        "smiles": "NC1(C(O)=O)CCCCC1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13i6lVjrRhKGxYepwmKMU22CqiR4WDTD8&sz=w1000"
+      },
+      "note": "",
+      "position": 13
+    },
+    {
+      "beforeModification": "",
+      "id": 7283,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 15
+    },
+    {
+      "beforeModification": "",
+      "id": 7284,
+      "modificationType": {
+        "description": "1-aminocyclohexane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "Ac6c",
+        "pubchemCid": "1366",
+        "smiles": "NC1(C(O)=O)CCCCC1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13i6lVjrRhKGxYepwmKMU22CqiR4WDTD8&sz=w1000"
+      },
+      "note": "",
+      "position": 16
+    },
+    {
+      "beforeModification": "",
+      "id": 7285,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 17
+    },
+    {
+      "beforeModification": "",
+      "id": 7286,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 18
+    },
+    {
+      "beforeModification": "",
+      "id": 7287,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 19
+    },
+    {
+      "beforeModification": "",
+      "id": 7288,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 20
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_9501"
+}

@@ -1,0 +1,238 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Alvarez-Ordónez A"
+        },
+        {
+          "description": "",
+          "name": "Begley M"
+        },
+        {
+          "description": "",
+          "name": "Clifford T"
+        },
+        {
+          "description": "",
+          "name": "Deasy T"
+        },
+        {
+          "description": "",
+          "name": "Considine K"
+        },
+        {
+          "description": "",
+          "name": "Hill C"
+        }
+      ],
+      "id": 8518,
+      "journal": {
+        "description": "APPLIED AND ENVIRONMENTAL MICROBIOLOGY",
+        "name": "Appl Environ Microbiol"
+      },
+      "pages": "5179-5185",
+      "pubmed": {
+        "pubmedId": "23793637",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23793637"
+      },
+      "title": "Structure-activity relationship of synthetic variants of the milk-derived antimicrobial peptide ?s2-casein f(183-207).",
+      "volume": "79",
+      "year": 2013
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_7526",
+  "hemoliticCytotoxicActivities": [],
+  "id": 7526,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "alphaS2-casein f(193-202)",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "WIQPKTKVIP"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.24"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.29"
+    },
+    {
+      "name": "Net Charge",
+      "value": "2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.70"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "26"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "21"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.05"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.46"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "60.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.55"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.23"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "WIQPKTKVIP",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7061473,
+      "lastUpdatedAt": "2026-09-05T05:04:10.161807",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H](N)Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCC(N)=O)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)O)[C@@H](C)CC)C(C)C)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1LxrnXGGXHMMNAvXBYMnuaizw1L5rl-_r&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 757.20624,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">625",
+      "id": 53572,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 7526,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cronobacter sakazakii DPC 6440"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 189.30156,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">156.25",
+      "id": 53573,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 7526,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Listeria monocytogenes LO28"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 6463,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P02663",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P02663"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_7526"
+}

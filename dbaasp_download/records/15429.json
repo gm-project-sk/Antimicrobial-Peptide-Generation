@@ -1,0 +1,510 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Lai W",
+          "name": "Lai W"
+        },
+        {
+          "description": "",
+          "name": "Wang C"
+        },
+        {
+          "description": "",
+          "name": "Yan J"
+        },
+        {
+          "description": "",
+          "name": "Liu H"
+        },
+        {
+          "description": "",
+          "name": "Zhang W"
+        },
+        {
+          "description": "Lin B",
+          "name": "Lin B"
+        },
+        {
+          "description": "Xi Z",
+          "name": "Xi Z"
+        }
+      ],
+      "id": 18162,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry",
+        "name": "Bioorg Med Chem"
+      },
+      "pages": "115214",
+      "pubmed": {
+        "pubmedId": "31932193",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31932193"
+      },
+      "title": "Suitable Fusion of N-terminal Heptad Repeats to Achieve Covalently Stabilized Potent N-peptide Inhibitors of HIV-1 Infection.",
+      "volume": "28",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "description": "",
+    "name": "Multimer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_15429",
+  "hemoliticCytotoxicActivities": [],
+  "id": 15429,
+  "interchainBonds": [
+    {
+      "chain1": 8,
+      "chain2": 13,
+      "chain3": null,
+      "chain4": null,
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "id": 274,
+      "note": "",
+      "participatingInCycle": "no",
+      "type": {
+        "description": "Amide Bond",
+        "id": 26396,
+        "name": "AMD"
+      }
+    },
+    {
+      "chain1": 13,
+      "chain2": null,
+      "chain3": 8,
+      "chain4": null,
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "id": 275,
+      "note": "",
+      "participatingInCycle": "no",
+      "type": {
+        "description": "Amide Bond",
+        "id": 26396,
+        "name": "AMD"
+      }
+    },
+    {
+      "chain1": null,
+      "chain2": 8,
+      "chain3": 13,
+      "chain4": null,
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "id": 276,
+      "note": "",
+      "participatingInCycle": "no",
+      "type": {
+        "description": "Amide Bond",
+        "id": 26396,
+        "name": "AMD"
+      }
+    }
+  ],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [
+    {
+      "CTerminus": null,
+      "NTerminus": {
+        "description": "Acetyl group",
+        "molarMass": 0.0,
+        "name": "ACT",
+        "smiles": "CC([*])=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+      },
+      "antibiofilmActivities": [],
+      "articles": [],
+      "cTerminus": null,
+      "complexity": {
+        "name": "Monomer"
+      },
+      "coordinationBonds": [],
+      "dbaaspId": "DBAASPS_15374",
+      "hemoliticCytotoxicActivities": [],
+      "id": 15374,
+      "interchainBonds": [],
+      "intrachainBonds": [],
+      "majorName": "",
+      "monomers": [],
+      "nTerminus": {
+        "description": "Acetyl group",
+        "molarMass": 0.0,
+        "name": "ACT",
+        "smiles": "CC([*])=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+      },
+      "name": "T21N17 [E13Glu-OAll]",
+      "noteReference": "<p>This peptide is a part of Trimer<br></p>",
+      "opms": [],
+      "pdbs": [],
+      "physicoChemicalProperties": null,
+      "pubChem": null,
+      "sequence": "RIQQIEQKIHHIXQRIQQIEQLLQLTVWGIKQLQARIL",
+      "sequenceLength": 38,
+      "smiles": [
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+          "id": 7076066,
+          "lastUpdatedAt": "2026-09-05T05:05:50.388929",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kr4ImTWr-sMOth2_i1lybvcpQ84QJaGJ&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+          "id": 7076067,
+          "lastUpdatedAt": "2026-09-05T05:05:50.392042",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCN=C(N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1AJOoYYjIm_v6yw_ULE0VeO8I5eFOAvVa&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+          "id": 7076068,
+          "lastUpdatedAt": "2026-09-05T05:05:50.395356",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1m08_owfSaqES2Sv0JC0Dua1GKpJ1LmHA&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+          "id": 7076069,
+          "lastUpdatedAt": "2026-09-05T05:05:50.398278",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCN=C(N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1qgXZV7CANHgxMh1KKZsIFO6alsaugHKw&sz=w1000"
+        }
+      ],
+      "sourceGenes": [],
+      "structureModel": null,
+      "synergies": [],
+      "synthesisType": {
+        "name": "Synthetic"
+      },
+      "targetActivities": [],
+      "targetGroups": [],
+      "targetObjects": [],
+      "uniprots": [],
+      "unusualAminoAcids": [
+        {
+          "beforeModification": "",
+          "id": 13845,
+          "modificationType": {
+            "description": "L-glutamic acid O-allyl ester, (S)-5-(allyloxy)-2-amino-5-oxopentanoic acid",
+            "molarMass": 0.0,
+            "name": "Glu-OAll",
+            "pubchemCid": "14779834",
+            "smiles": "O=C(O)[C@@H](N)CCC(OCC=C)=O",
+            "smilesImageUrl": "https://drive.google.com/thumbnail?id=1je3c2G-VkobY-8iztoFCxXEmFcXyL_WL&sz=w1000"
+          },
+          "note": "",
+          "position": 13
+        }
+      ],
+      "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15374"
+    },
+    {
+      "CTerminus": null,
+      "NTerminus": {
+        "description": "Acetyl group",
+        "molarMass": 0.0,
+        "name": "ACT",
+        "smiles": "CC([*])=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+      },
+      "antibiofilmActivities": [],
+      "articles": [],
+      "cTerminus": null,
+      "complexity": {
+        "name": "Monomer"
+      },
+      "coordinationBonds": [],
+      "dbaaspId": "DBAASPS_15374",
+      "hemoliticCytotoxicActivities": [],
+      "id": 15374,
+      "interchainBonds": [],
+      "intrachainBonds": [],
+      "majorName": "",
+      "monomers": [],
+      "nTerminus": {
+        "description": "Acetyl group",
+        "molarMass": 0.0,
+        "name": "ACT",
+        "smiles": "CC([*])=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+      },
+      "name": "T21N17 [E13Glu-OAll]",
+      "noteReference": "<p>This peptide is a part of Trimer<br></p>",
+      "opms": [],
+      "pdbs": [],
+      "physicoChemicalProperties": null,
+      "pubChem": null,
+      "sequence": "RIQQIEQKIHHIXQRIQQIEQLLQLTVWGIKQLQARIL",
+      "sequenceLength": 38,
+      "smiles": [
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+          "id": 7076066,
+          "lastUpdatedAt": "2026-09-05T05:05:50.388929",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kr4ImTWr-sMOth2_i1lybvcpQ84QJaGJ&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+          "id": 7076067,
+          "lastUpdatedAt": "2026-09-05T05:05:50.392042",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCN=C(N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1AJOoYYjIm_v6yw_ULE0VeO8I5eFOAvVa&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+          "id": 7076068,
+          "lastUpdatedAt": "2026-09-05T05:05:50.395356",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1m08_owfSaqES2Sv0JC0Dua1GKpJ1LmHA&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+          "id": 7076069,
+          "lastUpdatedAt": "2026-09-05T05:05:50.398278",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCN=C(N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1qgXZV7CANHgxMh1KKZsIFO6alsaugHKw&sz=w1000"
+        }
+      ],
+      "sourceGenes": [],
+      "structureModel": null,
+      "synergies": [],
+      "synthesisType": {
+        "name": "Synthetic"
+      },
+      "targetActivities": [],
+      "targetGroups": [],
+      "targetObjects": [],
+      "uniprots": [],
+      "unusualAminoAcids": [
+        {
+          "beforeModification": "",
+          "id": 13845,
+          "modificationType": {
+            "description": "L-glutamic acid O-allyl ester, (S)-5-(allyloxy)-2-amino-5-oxopentanoic acid",
+            "molarMass": 0.0,
+            "name": "Glu-OAll",
+            "pubchemCid": "14779834",
+            "smiles": "O=C(O)[C@@H](N)CCC(OCC=C)=O",
+            "smilesImageUrl": "https://drive.google.com/thumbnail?id=1je3c2G-VkobY-8iztoFCxXEmFcXyL_WL&sz=w1000"
+          },
+          "note": "",
+          "position": 13
+        }
+      ],
+      "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15374"
+    },
+    {
+      "CTerminus": null,
+      "NTerminus": {
+        "description": "Acetyl group",
+        "molarMass": 0.0,
+        "name": "ACT",
+        "smiles": "CC([*])=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+      },
+      "antibiofilmActivities": [],
+      "articles": [],
+      "cTerminus": null,
+      "complexity": {
+        "name": "Monomer"
+      },
+      "coordinationBonds": [],
+      "dbaaspId": "DBAASPS_15374",
+      "hemoliticCytotoxicActivities": [],
+      "id": 15374,
+      "interchainBonds": [],
+      "intrachainBonds": [],
+      "majorName": "",
+      "monomers": [],
+      "nTerminus": {
+        "description": "Acetyl group",
+        "molarMass": 0.0,
+        "name": "ACT",
+        "smiles": "CC([*])=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+      },
+      "name": "T21N17 [E13Glu-OAll]",
+      "noteReference": "<p>This peptide is a part of Trimer<br></p>",
+      "opms": [],
+      "pdbs": [],
+      "physicoChemicalProperties": null,
+      "pubChem": null,
+      "sequence": "RIQQIEQKIHHIXQRIQQIEQLLQLTVWGIKQLQARIL",
+      "sequenceLength": 38,
+      "smiles": [
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+          "id": 7076066,
+          "lastUpdatedAt": "2026-09-05T05:05:50.388929",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kr4ImTWr-sMOth2_i1lybvcpQ84QJaGJ&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+          "id": 7076067,
+          "lastUpdatedAt": "2026-09-05T05:05:50.392042",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCN=C(N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1AJOoYYjIm_v6yw_ULE0VeO8I5eFOAvVa&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+          "id": 7076068,
+          "lastUpdatedAt": "2026-09-05T05:05:50.395356",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1m08_owfSaqES2Sv0JC0Dua1GKpJ1LmHA&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+          "id": 7076069,
+          "lastUpdatedAt": "2026-09-05T05:05:50.398278",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C=CCOC(=O)CC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCCN=C(N)N)NC(C)=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)CC)[C@@H](C)CC)C(C)C)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1qgXZV7CANHgxMh1KKZsIFO6alsaugHKw&sz=w1000"
+        }
+      ],
+      "sourceGenes": [],
+      "structureModel": null,
+      "synergies": [],
+      "synthesisType": {
+        "name": "Synthetic"
+      },
+      "targetActivities": [],
+      "targetGroups": [],
+      "targetObjects": [],
+      "uniprots": [],
+      "unusualAminoAcids": [
+        {
+          "beforeModification": "",
+          "id": 13845,
+          "modificationType": {
+            "description": "L-glutamic acid O-allyl ester, (S)-5-(allyloxy)-2-amino-5-oxopentanoic acid",
+            "molarMass": 0.0,
+            "name": "Glu-OAll",
+            "pubchemCid": "14779834",
+            "smiles": "O=C(O)[C@@H](N)CCC(OCC=C)=O",
+            "smilesImageUrl": "https://drive.google.com/thumbnail?id=1je3c2G-VkobY-8iztoFCxXEmFcXyL_WL&sz=w1000"
+          },
+          "note": "",
+          "position": 13
+        }
+      ],
+      "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15374"
+    }
+  ],
+  "nTerminus": null,
+  "name": "(T21N17)3",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "",
+  "sequenceLength": 0,
+  "smiles": [],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.000371212,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of cell–cell fusion",
+        "name": "IC50 F"
+      },
+      "activityMeasureValue": "IC50 F",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.0206",
+      "id": 119717,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "Inhibition of cell-cell fusion in TZM-bl cells",
+      "peptideId": 15429,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus entry"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15429"
+}

@@ -1,0 +1,283 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Bösch NM",
+          "name": "Bösch NM"
+        },
+        {
+          "description": "Borsa M",
+          "name": "Borsa M"
+        },
+        {
+          "description": "Greczmiel U",
+          "name": "Greczmiel U"
+        },
+        {
+          "description": "Morinaka BI",
+          "name": "Morinaka BI"
+        },
+        {
+          "description": "Gugger M",
+          "name": "Gugger M"
+        },
+        {
+          "description": "Oxenius A",
+          "name": "Oxenius A"
+        },
+        {
+          "description": "Vagstad AL",
+          "name": "Vagstad AL"
+        },
+        {
+          "description": "Piel J",
+          "name": "Piel J"
+        }
+      ],
+      "id": 25870,
+      "journal": {
+        "description": "ANGEWANDTE CHEMIE INTERNATIONAL EDITION",
+        "name": "Angew Chem Int Ed Engl"
+      },
+      "pages": "11763-11768",
+      "pubmed": {
+        "pubmedId": "32163654",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32163654"
+      },
+      "title": "Landornamides: Antiviral Ornithine-Containing Ribosomal Peptides Discovered through Genome Mining",
+      "volume": "59",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_21787",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21787,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Lanthionine",
+        "id": 3,
+        "intraChainBondTypeId": 0,
+        "name": "LAN"
+      },
+      "id": 7636,
+      "note": "",
+      "position1": 2,
+      "position2": 7,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Methyl lanthionine",
+        "id": 5,
+        "intraChainBondTypeId": 0,
+        "name": "MeLAN"
+      },
+      "id": 7637,
+      "note": "",
+      "position1": 10,
+      "position2": 14,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Landornamide A",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GCWxAGSXGCGFvTXT",
+  "sequenceLength": 16,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7087532,
+      "lastUpdatedAt": "2026-09-05T05:07:10.526708",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H]1NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@@H](NC(=O)CN)CSC[C@@H](C(=O)N[C@@H](CCCN)C(=O)NCC(=O)N[C@H]2CSC(C)[C@@H](C(=O)N[C@@H](CCCN)C(=O)N[C@H](C(=O)O)[C@@H](C)O)NC(=O)[C@@H](C(C)C)NC(=O)[C@H](Cc3ccccc3)NC(=O)CNC2=O)NC(=O)CNC(=O)[C@H](C)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1BddLr0WgEiCAzLW0tmuHGR_5O4TjzRgo&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": {
+        "name": "NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/protein/CBN58200.1"
+      },
+      "gene": "",
+      "id": 5401,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Kamptonema sp. PCC 6506",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 3.395902,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.14",
+      "id": 172492,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in MC57G cells",
+      "peptideId": 21787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Lymphocytic choriomeningitis virus (LCMV)",
+        "name": "Lymphocytic choriomeningitis virus (LCMV)"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 172493,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Not active at 5.7 µM",
+      "peptideId": 21787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Mouse fibrosarcoma MC57G",
+        "name": "Mouse fibrosarcoma MC57G"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus replication"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 16324,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "D8G6G0",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/D8G6G0"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "I",
+      "id": 20554,
+      "modificationType": {
+        "description": "D allo-Isoleucine, (2R,3S)-2-amino-3-methylpentanoic acid",
+        "molarMass": 0.0,
+        "name": "D-Allo-Ile",
+        "pubchemCid": "94206",
+        "smiles": "CC[C@@H]([C@H](C(O)=O)N)C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_iWr6xr0qWuhwQ3B9MxsJQaQtRdWfEA9&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "R",
+      "id": 20556,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "R",
+      "id": 20558,
+      "modificationType": {
+        "description": "L-Ornithine, (S)-2,5-Diaminopentanoic acid",
+        "molarMass": 0.0,
+        "name": "Orn",
+        "pubchemCid": "6262",
+        "smiles": "NCCC[C@@](N)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xH0KtynV-otrssz9xmShFve7u3ov7v8p&sz=w1000"
+      },
+      "note": "",
+      "position": 15
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_21787"
+}

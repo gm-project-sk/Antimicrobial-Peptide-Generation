@@ -1,0 +1,284 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Lin Z",
+          "name": "Lin Z"
+        },
+        {
+          "description": "Falkinham JO 3rd",
+          "name": "Falkinham JO 3rd"
+        },
+        {
+          "description": "Tawfik KA",
+          "name": "Tawfik KA"
+        },
+        {
+          "description": "Jeffs P",
+          "name": "Jeffs P"
+        },
+        {
+          "description": "Bray B",
+          "name": "Bray B"
+        },
+        {
+          "description": "Dubay G",
+          "name": "Dubay G"
+        },
+        {
+          "description": "Cox JE",
+          "name": "Cox JE"
+        },
+        {
+          "description": "Schmidt EW",
+          "name": "Schmidt EW"
+        }
+      ],
+      "id": 22802,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "1518-1523",
+      "pubmed": {
+        "pubmedId": "22988812",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22988812"
+      },
+      "title": "Burkholdines from Burkholderia ambifaria: antifungal agents and possible virulence factors.",
+      "volume": "75",
+      "year": 2012
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_19211",
+  "hemoliticCytotoxicActivities": [],
+  "id": 19211,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 6365,
+      "note": "",
+      "position1": 1,
+      "position2": 8,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Burkholdine-1119",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XsxxGNSN",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7083049,
+      "lastUpdatedAt": "2026-09-05T05:06:38.784567",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCC[C@H](OC1OC[C@@H](O)[C@H](O)[C@H]1O)[C@@H](O)C[C@H](O)C[C@@H]1CC(=O)N[C@H](CO)C(=O)N[C@H]([C@H](O)c2ccc(O)cc2)C(=O)N[C@H](CCN)C(=O)NCC(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(N)=O)C(=O)N1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1XXKaLXZUTBHfESJMJOU0agS8ylSrHnr1&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4778,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Burkholderia ambifaria 2.2N",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "0.1",
+      "id": 151057,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 19211,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Saccharomyces cerevisiae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.4,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "0.4",
+      "id": 151058,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 19211,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "0.1",
+      "id": 151059,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 19211,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Aspergillus niger"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21148,
+      "modificationType": {
+        "description": "3-amino-5,6-dihydroxy-7-xylose-octadecanoic acid",
+        "molarMass": 0.0,
+        "name": "3-NH2-5,6-OH-7-Xyl-C18",
+        "smiles": "OC(C[C@](C[C@@H](O)C[C@H](O)[C@@H](OC1OC[C@@H](O)[C@H](O)[C@H]1O)CCCCCCCCCCC)([H])N)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1z9Ixk0psHVQzkMyaeRN-UgDM_R4rmDXJ&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21149,
+      "modificationType": {
+        "description": "3,4-dihydroxy-D-phenylalanine, (3R)-3-hydroxy-D-tyrosine",
+        "molarMass": 0.0,
+        "name": "D-DOPA",
+        "pubchemCid": "93520581",
+        "smiles": "N[C@H]([C@H](O)C1=CC=C(O)C=C1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Cz-BFN-846sJjTxi-ba4XpzUehhouqjg&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 21150,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_19211"
+}

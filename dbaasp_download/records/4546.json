@@ -1,0 +1,260 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Foss MH"
+        },
+        {
+          "description": "",
+          "name": "Powers KM"
+        },
+        {
+          "description": "",
+          "name": "Purdy GE"
+        }
+      ],
+      "id": 10382,
+      "journal": {
+        "description": "",
+        "name": "Biochemistry"
+      },
+      "pages": "9922-9929",
+      "pubmed": {
+        "pubmedId": "23173767",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23173767"
+      },
+      "title": "Structural and functional characterization of mycobactericidal ubiquitin-derived peptides in model and bacterial membranes.",
+      "volume": "51",
+      "year": 2012
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_4546",
+  "hemoliticCytotoxicActivities": [],
+  "id": 4546,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Ubiquitin (6-16)",
+  "noteReference": "<br>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KTLTGKTITLE"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.50"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.22"
+    },
+    {
+      "name": "Net Charge",
+      "value": "1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "9.73"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "17"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "85"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.08"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.36"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "60.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.78"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.89"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KTLTGKTITLE",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7055522,
+      "lastUpdatedAt": "2026-09-05T05:03:30.321518",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)[C@@H](N)CCCCN)[C@@H](C)O)[C@@H](C)O)[C@@H](C)O)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(=O)O)C(=O)O)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1T0sOMLIwFlnXBDyk3iT7iWi7vA8uh0J7&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 120.647,
+      "activityMeasureGroup": {
+        "name": "MBC90"
+      },
+      "activityMeasureValue": "MBC90",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 32472,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 4546,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus megaterium 899"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 12.0647,
+      "activityMeasureGroup": {
+        "name": "MBC90"
+      },
+      "activityMeasureValue": "MBC90",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "10",
+      "id": 32473,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 4546,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 60.3235,
+      "activityMeasureGroup": {
+        "name": "MBC90"
+      },
+      "activityMeasureValue": "MBC90",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "50",
+      "id": 32474,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H11 agar",
+        "name": "M7H11A"
+      },
+      "note": "",
+      "peptideId": 4546,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium smegmatis mc2-155"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 4078,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "P0CG61",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P0CG61"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_4546"
+}

@@ -1,0 +1,219 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Palmitic acid, Hexadecanoic acid",
+    "molarMass": 0.0,
+    "name": "C16",
+    "pubchemCid": "985",
+    "smiles": "CCCCCCCCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13sqmliMK7vKkOvBWS9poCB_0VpAk0LqH&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Peng J"
+        },
+        {
+          "description": "",
+          "name": "Lu Q"
+        },
+        {
+          "description": "Yuan L",
+          "name": "Yuan L"
+        },
+        {
+          "description": "",
+          "name": "Zhang H"
+        }
+      ],
+      "id": 29811,
+      "journal": {
+        "description": "Biomedicines",
+        "name": "Biomedicines"
+      },
+      "pages": "1188",
+      "pubmed": {
+        "pubmedId": "37189805",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/37189805"
+      },
+      "title": "Synthetic Cationic Lipopeptide Can Effectively Treat Mouse Mastitis Caused by Staphylococcus aureus",
+      "volume": "11",
+      "year": 2023
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_25356",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 12.5,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "12.5",
+      "id": 24538,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 25356,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Mouse erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 10.0,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "50% Cytotoxicity",
+      "concentration": "10",
+      "id": 24539,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 25356,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "Mouse mammary epithelial cells EPH4-Ev",
+        "name": "Mouse mammary epithelial cells EPH4-Ev"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 25356,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Palmitic acid, Hexadecanoic acid",
+    "molarMass": 0.0,
+    "name": "C16",
+    "pubchemCid": "985",
+    "smiles": "CCCCCCCCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13sqmliMK7vKkOvBWS9poCB_0VpAk0LqH&sz=w1000"
+  },
+  "name": "C16dKdK",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "kk",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093754,
+      "lastUpdatedAt": "2026-09-05T05:07:55.257504",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCCCCCCC(=O)N[C@H](CCCCN)C(=O)N[C@H](CCCCN)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1EBgF5gjZYaze8CIjp_pFGuSs4FqqJNt_&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.39,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "0.39",
+      "id": 201150,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 25356,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.56,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.56",
+      "id": 201151,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 25356,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus GS1311",
+        "name": "Staphylococcus aureus GS1311"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_25356"
+}

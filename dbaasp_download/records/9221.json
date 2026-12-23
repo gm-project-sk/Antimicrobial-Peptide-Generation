@@ -1,0 +1,255 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Sagaram US"
+        },
+        {
+          "description": "",
+          "name": "Pandurangi R"
+        },
+        {
+          "description": "",
+          "name": "Kaur J"
+        },
+        {
+          "description": "",
+          "name": "Smith TJ"
+        },
+        {
+          "description": "",
+          "name": "Shah DM"
+        }
+      ],
+      "id": 10584,
+      "journal": {
+        "description": "",
+        "name": "PLoS One"
+      },
+      "pages": "e18550",
+      "pubmed": {
+        "pubmedId": "21533249",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/21533249"
+      },
+      "title": "Structure-activity determinants in antifungal plant defensins MsDef1 and MtDef4 with different modes of action against Fusarium graminearum.",
+      "volume": "6",
+      "year": 2011
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_9221",
+  "hemoliticCytotoxicActivities": [],
+  "id": 9221,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 3512,
+      "note": "",
+      "position1": 3,
+      "position2": 7,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "MsDef1 (12-18)",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "GPCFSGC"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.17"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.66"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.50"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "17"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "118"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.44"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.41"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "160.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.00"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.13"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "GPCFSGC",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7064843,
+      "lastUpdatedAt": "2026-09-05T05:04:31.873464",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCC(=O)N1CCC[C@H]1C(=O)N[C@H]1CSSC[C@@H](C(=O)O)NC(=O)CNC(=O)[C@H](CO)NC(=O)[C@H](Cc2ccccc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_HWeKLm_NzKPc9BWp0QZs6tfItlWaqHc&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 32.1504,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">48",
+      "id": 65583,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Serum-free growth medium (tryptose-polypeptone-Mycoplasma Broth Base)",
+        "name": "SFM"
+      },
+      "note": "",
+      "peptideId": 9221,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Fusarium graminearum PH-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 32.1504,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">48",
+      "id": 65584,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Serum-free growth medium (tryptose-polypeptone-Mycoplasma Broth Base)",
+        "name": "SFM"
+      },
+      "note": "",
+      "peptideId": 9221,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Fusarium graminearum PH-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 8010,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "Q4G3V1",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/Q4G3V1"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_9221"
+}

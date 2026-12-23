@@ -1,0 +1,216 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Haug BE",
+          "name": "Haug BE"
+        },
+        {
+          "description": "",
+          "name": "et al."
+        }
+      ],
+      "id": 13899,
+      "journal": {
+        "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+        "name": "J Med Chem"
+      },
+      "pages": "2918-2927",
+      "pubmed": {
+        "pubmedId": "26982623",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/26982623"
+      },
+      "title": "Discovery of a 9-mer Cationic Peptide (LTX-315) as a Potential First in Class Oncolytic Peptide.",
+      "volume": "59",
+      "year": 2016
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_11895",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 118.5528,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureForLysisValue": "IC50",
+      "concentration": "80.0±7.0",
+      "id": 10390,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 11895,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human fibroblasts MRC-5"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 11895,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KKWXKKWXK",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7069769,
+      "lastUpdatedAt": "2026-09-05T05:05:05.841855",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCCCC[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CCCCN)C(c1ccccc1)c1ccccc1)C(c1ccccc1)c1ccccc1)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1fKLf6rUbxjEHMkAR6HhrtfD62i6YIzwA&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 17.78292,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "12.0±0",
+      "id": 91039,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 11895,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Mouse lymphoma A20",
+        "name": "Mouse lymphoma A20"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 22.22865,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "15.0±1.0",
+      "id": 91040,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 11895,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Murine squamous cell oral carcinoma AT84",
+        "name": "Murine squamous cell oral carcinoma AT84"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 10058,
+      "modificationType": {
+        "description": "L-3,3 Diphenylalanine",
+        "molarMass": 0.0,
+        "name": "DIP",
+        "pubchemCid": "162977",
+        "smiles": "N[C@@H](C(C1=CC=CC=C1)C2=CC=CC=C2)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kEjwRmVzFTGKRJTxKYHMhmpZL052zMe0&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 10059,
+      "modificationType": {
+        "description": "L-3,3 Diphenylalanine",
+        "molarMass": 0.0,
+        "name": "DIP",
+        "pubchemCid": "162977",
+        "smiles": "N[C@@H](C(C1=CC=CC=C1)C2=CC=CC=C2)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kEjwRmVzFTGKRJTxKYHMhmpZL052zMe0&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_11895"
+}

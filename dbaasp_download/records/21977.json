@@ -1,0 +1,553 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Lactic acid, (S)-2-hydroxypropanoic acid",
+    "molarMass": 0.0,
+    "name": "2-OH-C3",
+    "pubchemCid": "612",
+    "smiles": "CC(O)C(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Wut7dCHYunLsK9_QgfLoAEdfUSAt0Q92&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Frattaruolo L",
+          "name": "Frattaruolo L"
+        },
+        {
+          "description": "Lacret R",
+          "name": "Lacret R"
+        },
+        {
+          "description": "Cappello AR",
+          "name": "Cappello AR"
+        },
+        {
+          "description": "Truman AW",
+          "name": "Truman AW"
+        }
+      ],
+      "id": 26067,
+      "journal": {
+        "description": "ACS CHEMICAL BIOLOGY",
+        "name": "ACS Chem Biol"
+      },
+      "pages": "2815-2822",
+      "pubmed": {
+        "pubmedId": "28968491",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28968491"
+      },
+      "title": "A Genomics-Based Approach Identifies a Thioviridamide-Like Compound with Selective Anticancer Activity",
+      "volume": "12",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_21977",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 0.39522436,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureForLysisValue": "IC50",
+      "concentration": "0.302",
+      "id": 20953,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Normal breast cells MCF-10a"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 21977,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Aminovinyl Methyl Cysteine",
+        "id": 40,
+        "intraChainBondTypeId": 0,
+        "name": "MeAVC"
+      },
+      "id": 7799,
+      "note": "",
+      "position1": 7,
+      "position2": 12,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Lactic acid, (S)-2-hydroxypropanoic acid",
+    "molarMass": 0.0,
+    "name": "2-OH-C3",
+    "pubchemCid": "612",
+    "smiles": "CC(O)C(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Wut7dCHYunLsK9_QgfLoAEdfUSAt0Q92&sz=w1000"
+  },
+  "name": "Thioalbamide",
+  "noteReference": "<p>1st Ser is transformed to Lactic acid<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XIGXXVTIAVXC",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7087955,
+      "lastUpdatedAt": "2026-09-05T05:07:13.165249",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@@H](NC(=O)[C@@H](NC(=S)C(C)NC(=S)C(Cc2ccccc2O)NC(=O)CNC(=O)[C@@H](NC(=S)C(NC(=O)C(C)O)C(C)C)[C@@H](C)CC)C(C)C)C(C)S/C=C/NC(=O)C(Cc2c[n+](C)cn2C)NC(=O)[C@H](C(C)C)NC(=O)[C@H](C)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kCpdN2C3tQ-OPAMrH78KUjyDbUS6IcNw&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": {
+        "name": "NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/nuccore/NZ_KB913032.1"
+      },
+      "gene": "",
+      "id": 5427,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Amycolatopsis alba DSM 44262",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 31.40856,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "24",
+      "id": 173413,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 62.81712,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">48",
+      "id": 173414,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 62.81712,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">48",
+      "id": 173415,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 62.81712,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">48",
+      "id": 173416,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 13883"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 62.81712,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">48",
+      "id": 173417,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 62.81712,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">48",
+      "id": 173418,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 10231"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.06281712,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.048",
+      "id": 173419,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma A549"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.07721271,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.059",
+      "id": 173420,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.094225675,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.072",
+      "id": 173421,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MDA-MB-231"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.0654345,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.050",
+      "id": 173422,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.08506485,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.065",
+      "id": 173423,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21977,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human Pancreatic adenocarcinoma PA-TU-8988T",
+        "name": "Human Pancreatic adenocarcinoma PA-TU-8988T"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "V",
+      "id": 20695,
+      "modificationType": {
+        "description": "2-amino-3-methylbutanethioic S-acid",
+        "molarMass": 0.0,
+        "name": "Val(O)S",
+        "pubchemCid": "23311016",
+        "smiles": "NC(C(O)=S)C(C)C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Q7tx0w143H3X3b8yS8CDcZFh-gkAfrbF&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "F",
+      "id": 20696,
+      "modificationType": {
+        "description": "5-hydroxy Phenylalanine thioic, 2-amino-3-(2-hydroxyphenyl)propanethioic O-acid",
+        "molarMass": 0.0,
+        "name": "5-OH-Phe(O)S",
+        "smiles": "NC(CC1=CC=CC=C1O)C(O)=S",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1F9cqU4yqb4n9pPkUoyL5N8T03eDYoZZa&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "A",
+      "id": 20697,
+      "modificationType": {
+        "description": "2-aminopropanethioic S-acid",
+        "molarMass": 0.0,
+        "name": " Ala(O)S",
+        "pubchemCid": "522598",
+        "smiles": "NC(C)C(O)=S",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1vuEihOlA2vRJGGh7yg0uUwW7SAABcUQS&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "H",
+      "id": 20699,
+      "modificationType": {
+        "description": "N1,N3-dimethyl-L-histidine",
+        "molarMass": 0.0,
+        "name": "N1,N3-Me-His",
+        "smiles": "NC(C(O)=O)CC1=C[N+](C)=CN1C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1qyDK76OMHHcAShnxJpAXssjy5qeypkG1&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_21977"
+}

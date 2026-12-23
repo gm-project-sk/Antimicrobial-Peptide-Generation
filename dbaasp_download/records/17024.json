@@ -1,0 +1,335 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Joyner JC",
+          "name": "Joyner JC"
+        },
+        {
+          "description": "Hodnick WF",
+          "name": "Hodnick WF"
+        },
+        {
+          "description": "Cowan AS",
+          "name": "Cowan AS"
+        },
+        {
+          "description": "Tamuly D",
+          "name": "Tamuly D"
+        },
+        {
+          "description": "Boyd R",
+          "name": "Boyd R"
+        },
+        {
+          "description": "Cowan JA",
+          "name": "Cowan JA"
+        }
+      ],
+      "id": 20100,
+      "journal": {
+        "description": "Chemical Communications (Camb)",
+        "name": "Chem Commun (Camb)"
+      },
+      "pages": "2118-2120",
+      "pubmed": {
+        "pubmedId": "23380915",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23380915"
+      },
+      "title": "Antimicrobial metallopeptides with broad nuclease and ribonuclease activity.",
+      "volume": "49",
+      "year": 2013
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_17024",
+  "hemoliticCytotoxicActivities": [],
+  "id": 17024,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GGH",
+  "sequenceLength": 3,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || You can find the tautomers' structures on the Help page.",
+      "id": 7079099,
+      "lastUpdatedAt": "2026-09-05T05:06:11.417097",
+      "manuallyEdited": false,
+      "pubChemCid": "6992501",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/6992501",
+      "smiles": "NCC(=O)NCC(=O)N[C@@H](Cc1cnc[nH]1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_j9vmRXHNJ0h7Ok9NycVzsXNSFtujKal&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || You can find the tautomers' structures on the Help page.",
+      "id": 7079100,
+      "lastUpdatedAt": "2026-09-05T05:06:11.419933",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCC(=O)NCC(=O)N[C@@H](Cc1c[nH]cn1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1fKS343ywQ7yF3-hMRgj_UGUJ4y3nEhCv&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 128.16776,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">476",
+      "id": 131235,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 17024,
+      "ph": "",
+      "reference": "1",
+      "saltType": "Cu2+",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 128.16776,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">476",
+      "id": 131236,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 17024,
+      "ph": "",
+      "reference": "1",
+      "saltType": "Cu2+",
+      "targetSpecies": {
+        "description": "Salmonella enterica ATCC 6539",
+        "name": "Salmonella enterica ATCC 6539"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 128.16776,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">476",
+      "id": 131237,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 17024,
+      "ph": "",
+      "reference": "1",
+      "saltType": "Cu2+",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 43300"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 128.16776,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">476",
+      "id": 131238,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 17024,
+      "ph": "",
+      "reference": "1",
+      "saltType": "Cu2+",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 128.16776,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">476",
+      "id": 131239,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 17024,
+      "ph": "",
+      "reference": "1",
+      "saltType": "Cu2+",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 700603"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 128.16776,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">476",
+      "id": 131240,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 17024,
+      "ph": "",
+      "reference": "1",
+      "saltType": "Cu2+",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterococcus faecium ATCC 700221"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 128.16776,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">476",
+      "id": 131241,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 17024,
+      "ph": "",
+      "reference": "1",
+      "saltType": "Cu2+",
+      "targetSpecies": {
+        "description": "",
+        "name": "Acinetobacter baumannii ATCC BAA-747"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_17024"
+}

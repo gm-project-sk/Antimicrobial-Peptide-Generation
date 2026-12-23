@@ -1,0 +1,213 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Shaala LA",
+          "name": "Shaala LA"
+        },
+        {
+          "description": "Youssef DTA",
+          "name": "Youssef DTA"
+        },
+        {
+          "description": "Badr JM",
+          "name": "Badr JM"
+        },
+        {
+          "description": "Harakeh SM",
+          "name": "Harakeh SM"
+        },
+        {
+          "description": "Genta-Jouve G",
+          "name": "Genta-Jouve G"
+        }
+      ],
+      "id": 29724,
+      "journal": {
+        "description": "Marine Drugs",
+        "name": "Mar Drugs"
+      },
+      "pages": "584",
+      "pubmed": {
+        "pubmedId": "31623138",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31623138"
+      },
+      "title": "Bioactive Diketopiperazines and Nucleoside Derivatives from a Sponge-Derived Streptomyces Species",
+      "volume": "17",
+      "year": 2019
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_25283",
+  "hemoliticCytotoxicActivities": [],
+  "id": 25283,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 8999,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(2-OH-D-Pro-L-Leu)",
+  "noteReference": "<p>Using disc diffusion assay at 100&nbsp;µg/disc peptide was active against S. aureus and C. albicans with inhibition zones of 23 and 19 mm, respectively</p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xL",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093649,
+      "lastUpdatedAt": "2026-09-05T05:07:54.389118",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@]2(O)CCCN2C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1-bDiy8pOho84O9SinoEnM-bFDZpoO1rW&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5753,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "sponge-derived actinomycete",
+      "plasmid": null,
+      "source": "Streptomyces sp.",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 36.6435,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "150",
+      "id": 200528,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 25283,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human colon adenocarcinoma HCT 116"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 28.58193,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "117",
+      "id": 200529,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 25283,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 25267,
+      "modificationType": {
+        "description": "(S)2-hydroxy-D-proline",
+        "molarMass": 0.0,
+        "name": "D-2-HYP",
+        "pubchemCid": "14213610",
+        "smiles": "O[C@]1(C(O)=O)NCCC1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Q9zBOzFl3S_-RmhmRygcxzhsAT_kVU8z&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_25283"
+}

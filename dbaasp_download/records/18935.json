@@ -1,0 +1,451 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "McCleland K",
+          "name": "McCleland K"
+        },
+        {
+          "description": "Milne PJ",
+          "name": "Milne PJ"
+        },
+        {
+          "description": "Lucieto FR",
+          "name": "Lucieto FR"
+        },
+        {
+          "description": "Frost C",
+          "name": "Frost C"
+        },
+        {
+          "description": "Brauns SC",
+          "name": "Brauns SC"
+        },
+        {
+          "description": "Van de Venter M",
+          "name": "Van de Venter M"
+        },
+        {
+          "description": "Du Plessis J",
+          "name": "Du Plessis J"
+        },
+        {
+          "description": "Dyason K",
+          "name": "Dyason K"
+        }
+      ],
+      "id": 22442,
+      "journal": {
+        "description": "Journal of Pharmacy and Pharmacology",
+        "name": "J Pharm Pharmacol"
+      },
+      "pages": "1143-1153",
+      "pubmed": {
+        "pubmedId": "15324483",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/15324483"
+      },
+      "title": "An investigation into the biological activity of the selected histidine-containing diketopiperazines cyclo(His-Phe) and cyclo(His-Tyr).",
+      "volume": "56",
+      "year": 2004
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18935",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18935,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6185,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(His-Phe)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "HF",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || You can find the tautomers' structures on the Help page.",
+      "id": 7082630,
+      "lastUpdatedAt": "2026-09-05T05:06:35.549618",
+      "manuallyEdited": false,
+      "pubChemCid": "7408279",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/7408279",
+      "smiles": "O=C1N[C@@H](Cc2cnc[nH]2)C(=O)N[C@H]1Cc1ccccc1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Yuq6a_UTlrghujwT2nxjIxfUPefXUVJn&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || You can find the tautomers' structures on the Help page.",
+      "id": 7082631,
+      "lastUpdatedAt": "2026-09-05T05:06:35.552507",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "O=C1N[C@@H](Cc2c[nH]cn2)C(=O)N[C@H]1Cc1ccccc1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=18tcYM8Y_NifbpEsqnTdnlek6-uCNNZ1z&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "name": "10-20% Inhibition"
+      },
+      "activityMeasureValue": "16.74±2.48% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 147714,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic Medium 3 Agar",
+        "name": "AM3A"
+      },
+      "note": "",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "name": "60-70% Inhibition"
+      },
+      "activityMeasureValue": "66.67±26.94% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 147715,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic Medium 3 Agar",
+        "name": "AM3A"
+      },
+      "note": "",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus pyogenes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "name": "0-10% Inhibition"
+      },
+      "activityMeasureValue": "1.89±3.33% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 147716,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic Medium 3 Agar",
+        "name": "AM3A"
+      },
+      "note": "",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "name": "50-60% Inhibition"
+      },
+      "activityMeasureValue": "57.28±6.60% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 147717,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic Medium 3 Agar",
+        "name": "AM3A"
+      },
+      "note": "",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "name": "30-40% Inhibition"
+      },
+      "activityMeasureValue": "32.30±9.36% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 147718,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic Medium 3 Agar",
+        "name": "AM3A"
+      },
+      "note": "",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 147719,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic Medium 3 Agar",
+        "name": "AM3A"
+      },
+      "note": "Not active up to 500 µg/ml",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae"
+      },
+      "unit": null
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "name": "10-20% Inhibition"
+      },
+      "activityMeasureValue": "16.76±4.45% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 147720,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic Medium 3 Agar",
+        "name": "AM3A"
+      },
+      "note": "",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Salmonella typhimurium"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "name": "70-80% Inhibition"
+      },
+      "activityMeasureValue": "72.46±8.24% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "250-500",
+      "id": 147721,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Agar",
+        "name": "SDA"
+      },
+      "note": "",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 302.34,
+      "activityMeasureGroup": {
+        "name": "50-60% Killing"
+      },
+      "activityMeasureValue": "56.8±6.2%% Killing",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1000",
+      "id": 147722,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 302.34,
+      "activityMeasureGroup": {
+        "name": "30-40% Killing"
+      },
+      "activityMeasureValue": "38% Killing",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1000",
+      "id": 147723,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human esophageal squamous cell carcinoma WHCO3",
+        "name": "Human esophageal squamous cell carcinoma WHCO3"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 302.34,
+      "activityMeasureGroup": {
+        "name": "30-40% Killing"
+      },
+      "activityMeasureValue": "35% Killing",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1000",
+      "id": 147724,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18935,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18935"
+}

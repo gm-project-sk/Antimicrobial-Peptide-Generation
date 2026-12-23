@@ -1,0 +1,543 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Kohn EM",
+          "name": "Kohn EM"
+        },
+        {
+          "description": "Shirley DJ",
+          "name": "Shirley DJ"
+        },
+        {
+          "description": "Arotsky L",
+          "name": "Arotsky L"
+        },
+        {
+          "description": "Picciano AM",
+          "name": "Picciano AM"
+        },
+        {
+          "description": "",
+          "name": "Ridgway Z"
+        },
+        {
+          "description": "Urban MW",
+          "name": "Urban MW"
+        },
+        {
+          "description": "Carone BR",
+          "name": "Carone BR"
+        },
+        {
+          "description": "",
+          "name": "Caputo GA"
+        }
+      ],
+      "id": 12886,
+      "journal": {
+        "description": "MOLECULES",
+        "name": "Molecules"
+      },
+      "pages": "E329",
+      "pubmed": {
+        "pubmedId": "29401708",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29401708"
+      },
+      "title": "Role of Cationic Side Chains in the Antimicrobial Activity of C18G.",
+      "volume": "2",
+      "year": 2018
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_11042",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 26.56695,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "<5% Hemolysis",
+      "concentration": "15",
+      "id": 9577,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 11042,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "C18G-Dap",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "ALWXXLLXXLLXSAXXLG",
+  "sequenceLength": 18,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7068173,
+      "lastUpdatedAt": "2026-09-05T05:04:54.826623",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](C)N)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CN)C(=O)N[C@@H](CN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CN)C(=O)N[C@@H](CN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CN)C(=O)N[C@@H](CO)C(=O)N[C@@H](C)C(=O)N[C@@H](CN)C(=O)N[C@@H](CN)C(=O)N[C@@H](CC(C)C)C(=O)NCC(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=13RVlvek_qGg-7_ZTZWhiictwTIUwPaEq&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 6.6417375,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.75",
+      "id": 84032,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli D31"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 13.283475,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "7.5",
+      "id": 84033,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli D31"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 13.283475,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "7.5",
+      "id": 84034,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 13.283475,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "7.5",
+      "id": 84035,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.6417375,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.75",
+      "id": 84036,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.6417375,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "3.75",
+      "id": 84037,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 13.283475,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "7.5",
+      "id": 84038,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 27660",
+        "name": "Staphylococcus aureus ATCC 27660"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 13.283475,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "7.5",
+      "id": 84039,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 27660",
+        "name": "Staphylococcus aureus ATCC 27660"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.3208687,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "1.875",
+      "id": 84040,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis ATCC 6051"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.3208687,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.875",
+      "id": 84041,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "",
+      "peptideId": 11042,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis ATCC 6051"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 9406,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 9407,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 9408,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 9409,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    },
+    {
+      "beforeModification": "",
+      "id": 9410,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 12
+    },
+    {
+      "beforeModification": "",
+      "id": 9411,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 15
+    },
+    {
+      "beforeModification": "",
+      "id": 9412,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 16
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_11042"
+}

@@ -1,0 +1,227 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Kuczer M",
+          "name": "Kuczer M"
+        },
+        {
+          "description": "Majewska A",
+          "name": "Majewska A"
+        },
+        {
+          "description": "Zahorska R",
+          "name": "Zahorska R"
+        }
+      ],
+      "id": 18275,
+      "journal": {
+        "description": "Chemical Biology & Drug Design",
+        "name": "Chem Biol Drug Des"
+      },
+      "pages": "302–309",
+      "pubmed": {
+        "pubmedId": "22883213",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22883213"
+      },
+      "title": "New alloferon analogues: synthesis and antiviral properties.",
+      "volume": "81",
+      "year": 2013
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_15539",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 14095,
+      "ionicStrength": "",
+      "note": "Not active up to 350 µM",
+      "peptideId": 15539,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Vero cells"
+      },
+      "unit": null
+    }
+  ],
+  "id": 15539,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Alloferon (1-10)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "HGVSGHGQHG"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.00"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "1.13"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "7.77"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "30"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "70"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.11"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.53"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "30.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.56"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.81"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "HGVSGHGQHG",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || You can find the tautomers' structures on the Help page.",
+      "id": 7076392,
+      "lastUpdatedAt": "2026-09-05T05:05:52.573436",
+      "manuallyEdited": false,
+      "pubChemCid": "71520033",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/71520033",
+      "smiles": "CC(C)[C@H](NC(=O)CNC(=O)[C@@H](N)Cc1cnc[nH]1)C(=O)N[C@@H](CO)C(=O)NCC(=O)N[C@@H](Cc1cnc[nH]1)C(=O)NCC(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)NCC(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1RTJ9N4kmu_F6B7FN3lhlxXpi8V4vuvQf&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || You can find the tautomers' structures on the Help page.",
+      "id": 7076393,
+      "lastUpdatedAt": "2026-09-05T05:05:52.576276",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)[C@H](NC(=O)CNC(=O)[C@@H](N)Cc1c[nH]cn1)C(=O)N[C@@H](CO)C(=O)NCC(=O)N[C@@H](Cc1c[nH]cn1)C(=O)NCC(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)NCC(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=18jylk8htdPUODJ1fqeXGQliQSwTtc1u6&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 505.4296,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 REP"
+      },
+      "activityMeasureValue": "IC50 REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "520",
+      "id": 120035,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "In VERO cells",
+      "peptideId": 15539,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Herpes simplex virus 1 McIntyre strain",
+        "name": "HSV-1 McIntyre strain"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus replication"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 12773,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P83412",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P83412"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15539"
+}

@@ -1,0 +1,402 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Myristic acid, Tetradecanoic acid",
+    "molarMass": 0.0,
+    "name": "C14",
+    "pubchemCid": "11005",
+    "smiles": "CCCCCCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=15DEyzk-85RuSvN52u7wOAIjWuzUzESS4&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Andersen IKL",
+          "name": "Andersen IKL"
+        },
+        {
+          "description": "Thomsen TT",
+          "name": "Thomsen TT"
+        },
+        {
+          "description": "Rashid J",
+          "name": "Rashid J"
+        },
+        {
+          "description": "Bobak TR",
+          "name": "Bobak TR"
+        },
+        {
+          "description": "",
+          "name": "Oddo A"
+        },
+        {
+          "description": "",
+          "name": "Franzyk H"
+        },
+        {
+          "description": "Løbner-Olesen A",
+          "name": "Løbner-Olesen A"
+        },
+        {
+          "description": "",
+          "name": "Hansen PR"
+        }
+      ],
+      "id": 23317,
+      "journal": {
+        "description": "Antibiotics (Basel)",
+        "name": "Antibiotics (Basel)"
+      },
+      "pages": "1080",
+      "pubmed": {
+        "pubmedId": "36009951",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/36009951"
+      },
+      "title": "C-Locked Analogs of the Antimicrobial Peptide BP214.",
+      "volume": "11",
+      "year": 2022
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_19664",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 217.78949,
+      "activityMeasureForLysisGroup": {
+        "name": "80-90% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "83% Hemolysis",
+      "concentration": "150",
+      "id": 18524,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 19664,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 19664,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "",
+        "id": 43,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 6470,
+      "note": "C-lock",
+      "position1": 8,
+      "position2": 11,
+      "type": {
+        "description": "C-lock",
+        "id": 4,
+        "name": "CLK"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Myristic acid, Tetradecanoic acid",
+    "molarMass": 0.0,
+    "name": "C14",
+    "pubchemCid": "11005",
+    "smiles": "CCCCCCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=15DEyzk-85RuSvN52u7wOAIjWuzUzESS4&sz=w1000"
+  },
+  "name": "[(C14)C4] BP214",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "kklfkkiGlryk"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.19"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.90"
+    },
+    {
+      "name": "Net Charge",
+      "value": "7.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "11.82"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "16"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "94"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.54"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.34"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "70.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "2.15"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.89"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "kklfkkilryk",
+  "sequenceLength": 11,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7083918,
+      "lastUpdatedAt": "2026-09-05T05:06:44.75189",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCCCCC(=O)N[C@H](CCCCN)C(=O)N[C@H](CCCCN)C(=O)N[C@H](CC(C)C)C(=O)N[C@H](Cc1ccccc1)C(=O)N[C@H](CCCCN)C(=O)N[C@H](CCCCN)C(=O)N[C@@H](C(=O)N1CCCC[C@H](C(N)=O)NC(=O)[C@@H](Cc2ccc(O)cc2)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CC(C)C)NC(=O)C1)[C@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jwizDpAr5WqKo_yz5M-2BFtshphrVY2o&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7083919,
+      "lastUpdatedAt": "2026-09-05T05:06:44.755099",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCCCCC(=O)N[C@H](CCCCN)C(=O)N[C@H](CCCCN)C(=O)N[C@H](CC(C)C)C(=O)N[C@H](Cc1ccccc1)C(=O)N[C@H](CCCCN)C(=O)N[C@H](CCCCN)C(=O)N[C@@H](C(=O)N1CCCC[C@H](C(N)=O)NC(=O)[C@@H](Cc2ccc(O)cc2)NC(=O)[C@@H](CCCN=C(N)N)NC(=O)[C@@H](CC(C)C)NC(=O)C1)[C@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1T3GuEQiLLp4aRTTOSigFxoI61Tv92TEy&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 154651,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 19664,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 154652,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 19664,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 154653,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 19664,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 13883"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 154654,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 19664,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 154655,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 19664,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_19664"
+}

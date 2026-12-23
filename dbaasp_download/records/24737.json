@@ -1,0 +1,362 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Lohan S"
+        },
+        {
+          "description": "",
+          "name": "Konshina AG"
+        },
+        {
+          "description": "Tiwari RK",
+          "name": "Tiwari RK"
+        },
+        {
+          "description": "",
+          "name": "Efremov RG"
+        },
+        {
+          "description": "",
+          "name": "Maslennikov I"
+        },
+        {
+          "description": "",
+          "name": "Parang K"
+        }
+      ],
+      "id": 29128,
+      "journal": {
+        "description": "European Journal of Pharmaceutical Sciences",
+        "name": "Eur J Pharm Sci"
+      },
+      "pages": "106776",
+      "pubmed": {
+        "pubmedId": "38663759",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/38663759"
+      },
+      "title": "Broad-spectrum activity of membranolytic cationic macrocyclic peptides against multi-drug resistant bacteria and fungi",
+      "volume": "197",
+      "year": 2024
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24737",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 190.0,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "190",
+      "id": 23868,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24737,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 24737,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 8852,
+      "note": "",
+      "position1": 1,
+      "position2": 7,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "7b-cyclic",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXXXXWX",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7092647,
+      "lastUpdatedAt": "2026-09-05T05:07:47.316255",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "N=C(N)NCC[C@@H]1NC(=O)[C@H](CCNC(=N)N)NC(=O)[C@H](CCNC(=N)N)NC(=O)[C@H](C(c2ccccc2)c2ccccc2)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](C(c2ccccc2)c2ccccc2)NC(=O)[C@H](CCNC(=N)N)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kHqwOQ-QC8CfUbbpGCUAEJ7ul-f6S3yP&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 3.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.1",
+      "id": 195796,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 24737,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC BAA-1556",
+        "name": "Staphylococcus aureus ATCC BAA-1556"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.1",
+      "id": 195797,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 24737,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "25",
+      "id": 195798,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 24737,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Pseudomonas aeruginosa ATCC 27883",
+        "name": "Pseudomonas aeruginosa ATCC 27883"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "25",
+      "id": 195799,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 24737,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 24477,
+      "modificationType": {
+        "description": "(S)-2-amino-4-guanidinobutyric acid, Norarginine",
+        "molarMass": 0.0,
+        "name": "Agb",
+        "pubchemCid": "11389551",
+        "smiles": "O=C(O)[C@@H](N)CCNC(N)=N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1dDIoc5ZzkTCSzZl03BUmFvez0NQxerus&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 24478,
+      "modificationType": {
+        "description": "(S)-2-amino-4-guanidinobutyric acid, Norarginine",
+        "molarMass": 0.0,
+        "name": "Agb",
+        "pubchemCid": "11389551",
+        "smiles": "O=C(O)[C@@H](N)CCNC(N)=N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1dDIoc5ZzkTCSzZl03BUmFvez0NQxerus&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 24479,
+      "modificationType": {
+        "description": "(S)-2-amino-4-guanidinobutyric acid, Norarginine",
+        "molarMass": 0.0,
+        "name": "Agb",
+        "pubchemCid": "11389551",
+        "smiles": "O=C(O)[C@@H](N)CCNC(N)=N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1dDIoc5ZzkTCSzZl03BUmFvez0NQxerus&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 24480,
+      "modificationType": {
+        "description": "(S)-2-amino-4-guanidinobutyric acid, Norarginine",
+        "molarMass": 0.0,
+        "name": "Agb",
+        "pubchemCid": "11389551",
+        "smiles": "O=C(O)[C@@H](N)CCNC(N)=N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1dDIoc5ZzkTCSzZl03BUmFvez0NQxerus&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 24481,
+      "modificationType": {
+        "description": "L-3,3 Diphenylalanine",
+        "molarMass": 0.0,
+        "name": "DIP",
+        "pubchemCid": "162977",
+        "smiles": "N[C@@H](C(C1=CC=CC=C1)C2=CC=CC=C2)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kEjwRmVzFTGKRJTxKYHMhmpZL052zMe0&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 24482,
+      "modificationType": {
+        "description": "L-3,3 Diphenylalanine",
+        "molarMass": 0.0,
+        "name": "DIP",
+        "pubchemCid": "162977",
+        "smiles": "N[C@@H](C(C1=CC=CC=C1)C2=CC=CC=C2)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kEjwRmVzFTGKRJTxKYHMhmpZL052zMe0&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24737"
+}

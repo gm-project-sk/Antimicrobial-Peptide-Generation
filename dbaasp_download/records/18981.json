@@ -1,0 +1,375 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Lucietto FR",
+          "name": "Lucietto FR"
+        },
+        {
+          "description": "Milne PJ",
+          "name": "Milne PJ"
+        },
+        {
+          "description": "Kilian G",
+          "name": "Kilian G"
+        },
+        {
+          "description": "Frost CL",
+          "name": "Frost CL"
+        },
+        {
+          "description": "Van de Venter M",
+          "name": "Van de Venter M"
+        }
+      ],
+      "id": 22509,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "2706-2714",
+      "pubmed": {
+        "pubmedId": "16797105",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/16797105"
+      },
+      "title": "The biological activity of the histidine-containing diketopiperazines cyclo(His-Ala) and cyclo(His-Gly).",
+      "volume": "27",
+      "year": 2006
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18981",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18981,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6211,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(His-Gly)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "HG",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || You can find the tautomers' structures on the Help page.",
+      "id": 7082698,
+      "lastUpdatedAt": "2026-09-05T05:06:36.082088",
+      "manuallyEdited": false,
+      "pubChemCid": "7408484",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/7408484",
+      "smiles": "O=C1CNC(=O)[C@H](Cc2cnc[nH]2)N1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1y9Syee-tF2UPIv3FXZAOCdv-1N4HaGsH&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || You can find the tautomers' structures on the Help page.",
+      "id": 7082699,
+      "lastUpdatedAt": "2026-09-05T05:06:36.08557",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "O=C1CNC(=O)[C@H](Cc2c[nH]cn2)N1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1VFq-G-FVnDMsaQnGO2HlaTeTM9n4uzBr&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 106.104996,
+      "activityMeasureGroup": {
+        "name": "20-30% Inhibition"
+      },
+      "activityMeasureValue": "<30% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 148302,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 18981,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 148303,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "Not active up to 500 µM",
+      "peptideId": 18981,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa"
+      },
+      "unit": null
+    },
+    {
+      "activity": 106.104996,
+      "activityMeasureGroup": {
+        "name": "40-50% Inhibition"
+      },
+      "activityMeasureValue": "47.0% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 148304,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Broth",
+        "name": "SDB"
+      },
+      "note": "",
+      "peptideId": 18981,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.1220999,
+      "activityMeasureGroup": {
+        "name": "30-40% Inhibition"
+      },
+      "activityMeasureValue": "38% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10",
+      "id": 148305,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18981,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human colon adenocarcinoma HT29"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 21.221,
+      "activityMeasureGroup": {
+        "name": "70-80% Inhibition"
+      },
+      "activityMeasureValue": "70% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 148306,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18981,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human colon adenocarcinoma HT29"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.1220999,
+      "activityMeasureGroup": {
+        "name": "40-50% Inhibition"
+      },
+      "activityMeasureValue": "48% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10",
+      "id": 148307,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18981,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 21.221,
+      "activityMeasureGroup": {
+        "name": "60-70% Inhibition"
+      },
+      "activityMeasureValue": "68% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 148308,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18981,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.1220999,
+      "activityMeasureGroup": {
+        "name": "50-60% Inhibition"
+      },
+      "activityMeasureValue": "52% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10",
+      "id": 148309,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18981,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 21.221,
+      "activityMeasureGroup": {
+        "name": "80-90% Inhibition"
+      },
+      "activityMeasureValue": "82% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 148310,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18981,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18981"
+}

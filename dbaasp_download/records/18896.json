@@ -1,0 +1,227 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Lin WX",
+          "name": "Lin WX"
+        },
+        {
+          "description": "Xie CL",
+          "name": "Xie CL"
+        },
+        {
+          "description": "",
+          "name": "Zhou M"
+        },
+        {
+          "description": "Xia ML",
+          "name": "Xia ML"
+        },
+        {
+          "description": "Zhou TT",
+          "name": "Zhou TT"
+        },
+        {
+          "description": "Chen HF",
+          "name": "Chen HF"
+        },
+        {
+          "description": "Yang XW",
+          "name": "Yang XW"
+        },
+        {
+          "description": "",
+          "name": "Yang Q"
+        }
+      ],
+      "id": 22392,
+      "journal": {
+        "description": "Natural Product Research",
+        "name": "Nat Prod Res"
+      },
+      "pages": "1461-1464",
+      "pubmed": {
+        "pubmedId": "30270742",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30270742"
+      },
+      "title": "Chemical constituents from the deep sea-derived Streptomyces xiamenensis MCCC 1A01570 and their effects on RXRα transcriptional regulation.",
+      "volume": "34",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_18896",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18896,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6175,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(Pro-Pro)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "PP",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7082566,
+      "lastUpdatedAt": "2026-09-05T05:06:35.077396",
+      "manuallyEdited": false,
+      "pubChemCid": "736756",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/736756",
+      "smiles": "O=C1[C@@H]2CCCN2C(=O)[C@@H]2CCCN12",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1zzEKY17Eclaqahma6cQpDQd9Wtvxjv4a&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4651,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces xiamenensis MCCC 1A01570",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.2452,
+      "activityMeasureGroup": {
+        "name": "30-40% Inhibition"
+      },
+      "activityMeasureValue": "30% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "20",
+      "id": 147313,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18896,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human esophageal carcinoma Eca 109",
+        "name": "Human esophageal carcinoma Eca 109"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.2452,
+      "activityMeasureGroup": {
+        "name": "40-50% Inhibition"
+      },
+      "activityMeasureValue": "40% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "20",
+      "id": 147314,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18896,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human cervical carcinoma HeLa S3"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.2452,
+      "activityMeasureGroup": {
+        "name": "30-40% Inhibition"
+      },
+      "activityMeasureValue": "34% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "20",
+      "id": 147315,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18896,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human pancreatic carcinoma Panc-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_18896"
+}

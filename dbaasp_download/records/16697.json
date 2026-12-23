@@ -1,0 +1,414 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Jensen SK",
+          "name": "Jensen SK"
+        },
+        {
+          "description": "Thomsen TT",
+          "name": "Thomsen TT"
+        },
+        {
+          "description": "",
+          "name": "Oddo A"
+        },
+        {
+          "description": "",
+          "name": "Franzyk H"
+        },
+        {
+          "description": "Løbner-Olesen A",
+          "name": "Løbner-Olesen A"
+        },
+        {
+          "description": "",
+          "name": "Hansen PR"
+        }
+      ],
+      "id": 19732,
+      "journal": {
+        "description": "International Journal of Molecular Sciences",
+        "name": "Int J Mol Sci"
+      },
+      "pages": "5829",
+      "pubmed": {
+        "pubmedId": "32823798",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/32823798"
+      },
+      "title": "Novel Cyclic Lipopeptide Antibiotics: Effects of Acyl Chain Length and Position.",
+      "volume": "21",
+      "year": 2020
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_16697",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 147.627,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "13% Hemolysis",
+      "concentration": "150",
+      "id": 15489,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 16697,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 16697,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 5558,
+      "note": "",
+      "position1": 1,
+      "position2": 9,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXXNXXRXX",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7078541,
+      "lastUpdatedAt": "2026-09-05T05:06:07.452173",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCC(=O)NCC[C@@H]1NC(=O)[C@H](CCN)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc2cccc3ccccc23)NC(=O)[C@H](CCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCN)NC(=O)[C@H](Cc2cccc3ccccc23)NC(=O)COCCOCCNC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1-1nn_miaD4mekco3WQdoWOpgssm1x99x&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7078542,
+      "lastUpdatedAt": "2026-09-05T05:06:07.455438",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCC(=O)NCC[C@@H]1NC(=O)[C@H](CCN)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](Cc2cccc3ccccc23)NC(=O)[C@H](CCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCN)NC(=O)[C@H](Cc2cccc3ccccc23)NC(=O)COCCOCCNC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1V0BBE7erSQyMoL7nzmGzBr0FPbUu1euH&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 128820,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 16697,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 128821,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 16697,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "64",
+      "id": 128822,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 16697,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 128879,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 16697,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">64",
+      "id": 128880,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 16697,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 13883"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21444,
+      "modificationType": {
+        "description": "2-(2-(2-Aminoethoxy)ethoxy)acetic acid, 8-amino-3,6-dioxaoctanoic acid, Amino-PEG2-acetic acid",
+        "molarMass": 0.0,
+        "name": "AEEA",
+        "pubchemCid": "362706",
+        "smiles": "O=C(O)COCCOCCN",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=19K7loYVW07k6oZIGkHOdXxonCFeCBe8R&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21445,
+      "modificationType": {
+        "description": "1-Naphthyl-L-alanine, (S)-2-amino-3-(naphthalen-1-yl)propanoic acid",
+        "molarMass": 0.0,
+        "name": "1-NAL",
+        "pubchemCid": "2724883",
+        "smiles": "N[C@](CC1=CC=CC2=CC=CC=C21)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1MRlCkVP25TUdHtbCQEMfHG9xludUCI5f&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 21446,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 21447,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 21448,
+      "modificationType": {
+        "description": "1-Naphthyl-L-alanine, (S)-2-amino-3-(naphthalen-1-yl)propanoic acid",
+        "molarMass": 0.0,
+        "name": "1-NAL",
+        "pubchemCid": "2724883",
+        "smiles": "N[C@](CC1=CC=CC2=CC=CC=C21)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1MRlCkVP25TUdHtbCQEMfHG9xludUCI5f&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 21449,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 21450,
+      "modificationType": {
+        "description": "(S)-2-amino-4-hexanamidobutanoic acid",
+        "molarMass": 0.0,
+        "name": "DAB-C6",
+        "pubchemCid": "118195559",
+        "smiles": "N[C@@H](CCNC(CCCCC)=O)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xTSOQfltNnAxpW3Xr3ITfn0tajOy7Lja&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_16697"
+}

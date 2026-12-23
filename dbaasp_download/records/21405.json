@@ -1,0 +1,373 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "3,4-hydroxy-tetradecanoic acid",
+    "molarMass": 0.0,
+    "name": "3,4-OH-C14",
+    "pubchemCid": "22667431",
+    "smiles": "CCCCCCCCCCC(O)C(O)CC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1r6HsbpsfOUXvUwl8wYpVHlLLs-QuDQT2&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Harrison L",
+          "name": "Harrison L"
+        },
+        {
+          "description": "Teplow DB",
+          "name": "Teplow DB"
+        },
+        {
+          "description": "Rinaldi M",
+          "name": "Rinaldi M"
+        },
+        {
+          "description": "Strobel G",
+          "name": "Strobel G"
+        }
+      ],
+      "id": 25414,
+      "journal": {
+        "description": "Journal of General Microbiology",
+        "name": "J Gen Microbiol"
+      },
+      "pages": "2857-2865",
+      "pubmed": {
+        "pubmedId": "1791440",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/1791440"
+      },
+      "title": "Pseudomycins, a family of novel peptides from Pseudomonas syringae possessing broad-spectrum antifungal activity",
+      "volume": "137",
+      "year": 1991
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_21405",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21405,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 7423,
+      "note": "",
+      "position1": 1,
+      "position2": 9,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "3,4-hydroxy-tetradecanoic acid",
+    "molarMass": 0.0,
+    "name": "3,4-OH-C14",
+    "pubchemCid": "22667431",
+    "smiles": "CCCCCCCCCCC(O)C(O)CC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1r6HsbpsfOUXvUwl8wYpVHlLLs-QuDQT2&sz=w1000"
+  },
+  "name": "Pseudomycin A",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "SxDKXXXXX",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086929,
+      "lastUpdatedAt": "2026-09-05T05:07:06.037642",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "C/C=C1\\NC(=O)[C@H]([C@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](CCN)NC(=O)[C@@H](NC(=O)CC(O)C(O)CCCCCCCCCC)COC(=O)[C@H]([C@H](O)CCl)NC(=O)[C@H](C(O)C(=O)O)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UgtoSM7sQFdQG1fuAeiwKWaMXHWs2Esk&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5204,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Pseudomonas syringae",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "12.5-25",
+      "id": 169031,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.25,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.25",
+      "id": 169032,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida tropicalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.1,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "3.1",
+      "id": 169033,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Cryptococcus neoformans"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "12.5",
+      "id": 169034,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Curvularia spicifera",
+        "name": "Curvularia spicifera"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "12.5",
+      "id": 169035,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 21405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Aspergillus fumigatus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 20115,
+      "modificationType": {
+        "description": "D-2,4-Diaminobutyric acid, (R)-2,4-Diaminobutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-DAB",
+        "pubchemCid": "638153",
+        "smiles": "N[C@@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UpP-yewlmc7sHNIloqxxZOZYyT8odde7&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 20116,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 20117,
+      "modificationType": {
+        "description": "Allo-Threonine",
+        "molarMass": 0.0,
+        "name": "Allo-Thr",
+        "pubchemCid": "99289",
+        "smiles": "C[C@@H]([C@@H](C(O)=O)N)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=172SloZQXjKuCd_2XdxtSsVRblk4IaKe4&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 20118,
+      "modificationType": {
+        "description": "2,3-didehydrobutyric acid, (2Z)-2-Amino-2-butenoic acid",
+        "molarMass": 0.0,
+        "name": "DHB",
+        "pubchemCid": "6449989",
+        "smiles": "N/C(C(O)=O)=C\\C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_mvwqiS3d1baAQIYUG9T52V3Gu2dXhKM&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 20119,
+      "modificationType": {
+        "description": "3-Hydroxy-L-aspartic acid",
+        "molarMass": 0.0,
+        "name": "3-OH-Asp",
+        "pubchemCid": "440175",
+        "smiles": "N[C@H](C(O)=O)C(O)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1AhOpCpjY3vQqAvwouDDbRzrmpQv5S1ah&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 20120,
+      "modificationType": {
+        "description": "4-Chloro-L-threonine",
+        "molarMass": 0.0,
+        "name": "Thr-Cl",
+        "pubchemCid": "5460796",
+        "smiles": "O[C@@H]([C@@H](C(O)=O)N)CCl",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FmG-oofPrr0qoP-1Ex-PoJRuQyghoMoA&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_21405"
+}

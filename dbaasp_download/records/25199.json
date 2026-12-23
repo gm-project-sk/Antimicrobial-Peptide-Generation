@@ -1,0 +1,394 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Yang CL",
+          "name": "Yang CL"
+        },
+        {
+          "description": "Wang PP",
+          "name": "Wang PP"
+        },
+        {
+          "description": "Zhou ZY",
+          "name": "Zhou ZY"
+        },
+        {
+          "description": "Wu XW",
+          "name": "Wu XW"
+        },
+        {
+          "description": "Hua Y",
+          "name": "Hua Y"
+        },
+        {
+          "description": "Chen JW",
+          "name": "Chen JW"
+        },
+        {
+          "description": "",
+          "name": "Wang H"
+        },
+        {
+          "description": "",
+          "name": "Wei BY"
+        }
+      ],
+      "id": 29637,
+      "journal": {
+        "description": "Bioorganic Chemistry",
+        "name": "Bioorg Chem"
+      },
+      "pages": "108444",
+      "pubmed": {
+        "pubmedId": "40209356",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/40209356"
+      },
+      "title": "Discovery of naturally inspired antimicrobial peptides using deep learning",
+      "volume": "160",
+      "year": 2025
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_25199",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 116.615685,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "2% Hemolysis",
+      "concentration": "256",
+      "id": 24399,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 25199,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 25199,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "P4",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "CGSSC",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093522,
+      "lastUpdatedAt": "2026-09-05T05:07:53.384479",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "N[C@@H](CS)C(=O)NCC(=O)N[C@@H](CO)C(=O)N[C@@H](CO)C(=O)N[C@@H](CS)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1qyXg7Yky8VfMGx-Du7PdfUpJ1ugEyJNM&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "antibioticActivity": "0.5",
+      "antibioticId": null,
+      "antibioticName": "Ciprofloxacin",
+      "antibioticPeptideActivity": "0.13",
+      "fici": "0.28",
+      "id": 5614,
+      "peptideActivity": "200",
+      "peptideAntibioticActivity": "3.12",
+      "peptideId": 25199,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Vibrio parahaemolyticus VP8",
+        "name": "Vibrio parahaemolyticus VP8"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "antibioticActivity": "32",
+      "antibioticId": null,
+      "antibioticName": "Ampicillin",
+      "antibioticPeptideActivity": "4",
+      "fici": "0.13",
+      "id": 5615,
+      "peptideActivity": "200",
+      "peptideAntibioticActivity": "0.78",
+      "peptideId": 25199,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Vibrio parahaemolyticus VP8",
+        "name": "Vibrio parahaemolyticus VP8"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Ofloxacin",
+      "antibioticPeptideActivity": "0.25",
+      "fici": "0.25",
+      "id": 5616,
+      "peptideActivity": "200",
+      "peptideAntibioticActivity": "0.39",
+      "peptideId": 25199,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Vibrio parahaemolyticus VP8",
+        "name": "Vibrio parahaemolyticus VP8"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "antibioticActivity": "16",
+      "antibioticId": null,
+      "antibioticName": "Erythromycin",
+      "antibioticPeptideActivity": "8",
+      "fici": "0.63",
+      "id": 5617,
+      "peptideActivity": "200",
+      "peptideAntibioticActivity": "25",
+      "peptideId": 25199,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Vibrio parahaemolyticus VP8",
+        "name": "Vibrio parahaemolyticus VP8"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Linezolid",
+      "antibioticPeptideActivity": "2",
+      "fici": "2.00",
+      "id": 5618,
+      "peptideActivity": "200",
+      "peptideAntibioticActivity": "0.78",
+      "peptideId": 25199,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Vibrio parahaemolyticus VP8",
+        "name": "Vibrio parahaemolyticus VP8"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Ciprofloxacin",
+      "antibioticPeptideActivity": "1",
+      "fici": "1.01",
+      "id": 5619,
+      "peptideActivity": "200",
+      "peptideAntibioticActivity": "1.56",
+      "peptideId": 25199,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Vibrio alginolyticus TY40",
+        "name": "Vibrio alginolyticus TY40"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "antibioticActivity": "2",
+      "antibioticId": null,
+      "antibioticName": "Ofloxacin",
+      "antibioticPeptideActivity": "1",
+      "fici": "0.56",
+      "id": 5620,
+      "peptideActivity": "200",
+      "peptideAntibioticActivity": "12.5",
+      "peptideId": 25199,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Vibrio alginolyticus TY40",
+        "name": "Vibrio alginolyticus TY40"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "antibioticActivity": "4",
+      "antibioticId": null,
+      "antibioticName": "Linezolid",
+      "antibioticPeptideActivity": "4",
+      "fici": "1.00",
+      "id": 5621,
+      "peptideActivity": "200",
+      "peptideAntibioticActivity": "0.78",
+      "peptideId": 25199,
+      "reference": "",
+      "targetSpecie": {
+        "description": "Vibrio alginolyticus TY40",
+        "name": "Vibrio alginolyticus TY40"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 91.106,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "activityMeasureValue": "MIC80",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "200",
+      "id": 199953,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 25199,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Vibrio parahaemolyticus VP8",
+        "name": "Vibrio parahaemolyticus VP8"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 91.106,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "MIC80"
+      },
+      "activityMeasureValue": "MIC80",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "200",
+      "id": 199954,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 25199,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Vibrio alginolyticus TY40",
+        "name": "Vibrio alginolyticus TY40"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_25199"
+}

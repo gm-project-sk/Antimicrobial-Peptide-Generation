@@ -1,0 +1,186 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Panya A",
+          "name": "Panya A"
+        },
+        {
+          "description": "Bangphoomi K",
+          "name": "Bangphoomi K"
+        },
+        {
+          "description": "Choowongkomon K",
+          "name": "Choowongkomon K"
+        },
+        {
+          "description": "Yenchitsomanus PT",
+          "name": "Yenchitsomanus PT"
+        }
+      ],
+      "id": 18202,
+      "journal": {
+        "description": "Chemical Biology & Drug Design",
+        "name": "Chem Biol Drug Des"
+      },
+      "pages": "148-157",
+      "pubmed": {
+        "pubmedId": "24612829",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/24612829"
+      },
+      "title": "Peptide inhibitors against dengue virus infection.",
+      "volume": "84",
+      "year": 2014
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_15502",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 147.16,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "0% Cytotoxicity",
+      "concentration": "500",
+      "id": 14048,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 15502,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Vero cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 15502,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "EF",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7076310,
+      "lastUpdatedAt": "2026-09-05T05:05:52.059495",
+      "manuallyEdited": false,
+      "pubChemCid": "18653118",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/18653118",
+      "smiles": "N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jjc1_M3g9qM2vrZgNh32rzRRg_-sTquA&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 28.25472,
+      "activityMeasureGroup": {
+        "description": "Inhibition of cell entry",
+        "name": "IC50 E"
+      },
+      "activityMeasureValue": "IC50 E",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "96",
+      "id": 119879,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of virus entry in VERO cells",
+      "peptideId": 15502,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Dengue virus-2",
+        "name": "DENV-2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 58.864,
+      "activityMeasureGroup": {
+        "name": "80-90% REP"
+      },
+      "activityMeasureValue": "83.47% REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "200",
+      "id": 119880,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "In Vero cells",
+      "peptideId": 15502,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Dengue virus-2",
+        "name": "DENV-2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus replication"
+    },
+    {
+      "description": "",
+      "name": "Virus entry"
+    },
+    {
+      "description": "Envelope glycoprotein of Dengue Virus",
+      "name": "EgpDV"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15502"
+}

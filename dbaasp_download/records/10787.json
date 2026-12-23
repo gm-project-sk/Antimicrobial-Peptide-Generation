@@ -1,0 +1,952 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "name": "90-100% Inhibition"
+      },
+      "activityMeasureValue": "90% Inhibition",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 953,
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MHB with 0.2% glucose",
+      "peptideId": 10787,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa CCARM 2095"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Kim EY",
+          "name": "Kim EY"
+        },
+        {
+          "description": "",
+          "name": "Rajasekaran G"
+        },
+        {
+          "description": "",
+          "name": "Shin SY"
+        }
+      ],
+      "id": 12562,
+      "journal": {
+        "description": "European Journal of Medicinal Chemistry",
+        "name": "Eur J Med Chem"
+      },
+      "pages": "428-441",
+      "pubmed": {
+        "pubmedId": "28525841",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28525841"
+      },
+      "title": "LL-37-derived short antimicrobial peptide KR-12-a5 and its d-amino acid substituted analogs with cell selectivity, anti-biofilm activity, synergistic effect with conventional antibiotics, and anti-inflammatory activity.",
+      "volume": "136",
+      "year": 2017
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_10787",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 174.0591,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "111",
+      "id": 9336,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 9337,
+      "ionicStrength": "",
+      "note": "Not active up to 128 µM",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Mouse fibroblasts NIH 3T3"
+      },
+      "unit": null
+    }
+  ],
+  "id": 10787,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "LL-37 KR-12-a5 [I7l]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KRIVKLlLKWLR"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "2.22"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.19"
+    },
+    {
+      "name": "Net Charge",
+      "value": "6.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "14.00"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "14"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "93"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-0.12"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.36"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "160.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.90"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.92"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KRIVKLlLKWLR",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7067657,
+      "lastUpdatedAt": "2026-09-05T05:04:51.37232",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCNC(=N)N)C(N)=O)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1hO-k1ybrJkJDKATRPX2GItyY5MTnV_wK&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7067658,
+      "lastUpdatedAt": "2026-09-05T05:04:51.375479",
+      "manuallyEdited": false,
+      "pubChemCid": "145953833",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/145953833",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCN=C(N)N)C(N)=O)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1MW6rK3u6EFbPPOsvQ4zr-g9joYTsCgim&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "512",
+      "antibioticId": null,
+      "antibioticName": "Chloramphenicol",
+      "antibioticPeptideActivity": "128",
+      "fici": "0.50",
+      "id": 353,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "2",
+      "peptideId": 10787,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Pseudomonas aeruginosa CCARM 2095"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "512",
+      "antibioticId": null,
+      "antibioticName": "Ciprofloxacin",
+      "antibioticPeptideActivity": "128",
+      "fici": "0.3125",
+      "id": 354,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "0.5",
+      "peptideId": 10787,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Pseudomonas aeruginosa CCARM 2095"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1024",
+      "antibioticId": null,
+      "antibioticName": "Oxacillin",
+      "antibioticPeptideActivity": "256",
+      "fici": "0.3125",
+      "id": 355,
+      "peptideActivity": "8",
+      "peptideAntibioticActivity": "0.5",
+      "peptideId": 10787,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Pseudomonas aeruginosa CCARM 2095"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 6.2724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 81931,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli KCTC 1682"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.2724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 81932,
+      "ionicStrength": "150/4.5/0.006",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl/KCl/NH4Cl",
+      "targetSpecies": {
+        "name": "Escherichia coli KCTC 1682"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 12.5448,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "8",
+      "id": 81933,
+      "ionicStrength": "1",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "name": "Escherichia coli KCTC 1682"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 25.0896,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "16",
+      "id": 81934,
+      "ionicStrength": "2.5",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "name": "Escherichia coli KCTC 1682"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.2724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 81935,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "20% human serum",
+      "targetSpecies": {
+        "name": "Escherichia coli KCTC 1682"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 12.5448,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "8",
+      "id": 81936,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa KCTC 1637"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.1362,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "2",
+      "id": 81937,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Salmonella typhimurium KCTC 1926"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.1362,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "2",
+      "id": 81938,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis KCTC 3068"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.2724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 81939,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis KCTC 1917"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.1362,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "2",
+      "id": 81940,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus KCTC 1621"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.2724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 81941,
+      "ionicStrength": "150/2.5",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl/CaCl2",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus KCTC 1621"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.1362,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "2",
+      "id": 81942,
+      "ionicStrength": "4.5/0.006",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "KCl/NH4Cl",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus KCTC 1621"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 12.5448,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "8",
+      "id": 81943,
+      "ionicStrength": "1",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "MgCl2",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus KCTC 1621"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 25.0896,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "16",
+      "id": 81944,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "20% human serum",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus KCTC 1621"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.2724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 81945,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "MRSA",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus CCARM 3089"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.2724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 81946,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "MRSA",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus CCARM 3090"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.2724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 81947,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "MRSA",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus CCARM 3095"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 12.5448,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "8",
+      "id": 81948,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "MDR",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa CCARM 2095"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.2724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 81949,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "MDR",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa CCARM 2109"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.2724,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4",
+      "id": 81950,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "VRE",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecium ATCC 51559"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 95531,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "Not active up to 128 µM",
+      "peptideId": 10787,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Murine macrophage cells RAW 264.7",
+        "name": "Murine macrophage cells RAW 264.7"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 8999,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P49913",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P49913"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_10787"
+}

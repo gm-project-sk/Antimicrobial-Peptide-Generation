@@ -1,0 +1,205 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Benzyl",
+    "molarMass": 0.0,
+    "name": "Bn",
+    "smiles": "[*]CC1=CC=CC=C1",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1cca0Syn8JPIDTjMk7oRVft_TRYAeaVqK&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Akopian T"
+        },
+        {
+          "description": "",
+          "name": "et al."
+        }
+      ],
+      "id": 12585,
+      "journal": {
+        "description": "JOURNAL OF BIOLOGICAL CHEMISTRY",
+        "name": "J Biol Chem"
+      },
+      "pages": "11008-11020",
+      "pubmed": {
+        "pubmedId": "25759383",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/25759383"
+      },
+      "title": "Cleavage Specificity of Mycobacterium tuberculosis ClpP1P2 Protease and Identification of Novel Peptide Substrates and Boronate Inhibitors with Anti-bacterial Activity.",
+      "volume": "290",
+      "year": 2015
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_10802",
+  "hemoliticCytotoxicActivities": [],
+  "id": 10802,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Benzyl",
+    "molarMass": 0.0,
+    "name": "Bn",
+    "smiles": "[*]CC1=CC=CC=C1",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1cca0Syn8JPIDTjMk7oRVft_TRYAeaVqK&sz=w1000"
+  },
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KX",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7067687,
+      "lastUpdatedAt": "2026-09-05T05:04:51.574014",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCCCC[C@H](NCc1ccccc1)C(=O)N[C@@H](CCSCB(O)O)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1L5cGCntFc4i_BbswsTdNMH2P13XY2SRZ&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.48004,
+      "activityMeasureGroup": {
+        "name": "MIC50"
+      },
+      "activityMeasureValue": "MIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6",
+      "id": 82026,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 10802,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Rv"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 82.668,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">200",
+      "id": 82027,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10802,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 82.668,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">200",
+      "id": 82028,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10802,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    },
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 8979,
+      "modificationType": {
+        "description": "Methionine Boronic Acid, (2S)-2-amino-4-(boronomethylsulfanyl)butanoic acid",
+        "molarMass": 0.0,
+        "name": "MET-Boro",
+        "pubchemCid": "11333002",
+        "smiles": "N[C@@H](CCSCB(O)O)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1vU2W9wvtu_PUmHHlfuJim79Hw9q6Gx6y&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_10802"
+}

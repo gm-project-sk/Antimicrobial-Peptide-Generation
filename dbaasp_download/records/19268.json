@@ -1,0 +1,421 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Curreli F",
+          "name": "Curreli F"
+        },
+        {
+          "description": "Victor SMB",
+          "name": "Victor SMB"
+        },
+        {
+          "description": "Ahmed S",
+          "name": "Ahmed S"
+        },
+        {
+          "description": "Drelich A",
+          "name": "Drelich A"
+        },
+        {
+          "description": "Tong X",
+          "name": "Tong X"
+        },
+        {
+          "description": "Tseng CK",
+          "name": "Tseng CK"
+        },
+        {
+          "description": "Hillyer CD",
+          "name": "Hillyer CD"
+        },
+        {
+          "description": "Debnath AK",
+          "name": "Debnath AK"
+        }
+      ],
+      "id": 22876,
+      "journal": {
+        "description": "",
+        "name": "MBio"
+      },
+      "pages": "e02451-20",
+      "pubmed": {
+        "pubmedId": "33310780",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/33310780"
+      },
+      "title": "Stapled Peptides Based on Human Angiotensin-Converting Enzyme 2 (ACE2) Potently Inhibit SARS-CoV-2 Infection In Vitro.",
+      "volume": "11",
+      "year": 2020
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_19268",
+  "hemoliticCytotoxicActivities": [],
+  "id": 19268,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 29,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 6385,
+      "note": "",
+      "position1": 6,
+      "position2": 13,
+      "type": {
+        "description": "Dicarbon Bond (C=C)",
+        "id": 6755,
+        "name": "DCB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 29,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 6386,
+      "note": "",
+      "position1": 21,
+      "position2": 28,
+      "type": {
+        "description": "Dicarbon Bond (C=C)",
+        "id": 6755,
+        "name": "DCB"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "ACE2 (20-49)[6,21-R-ALA-7-oct; 13,28-ALA-4-pen]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "TIEEQXKTFLDKXNHEAEDLXYQSSLAXWN",
+  "sequenceLength": 30,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HID || You can find the tautomers' structures on the Help page.",
+      "id": 7083148,
+      "lastUpdatedAt": "2026-09-05T05:06:39.487135",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H](NC(C)=O)[C@@H](C)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@]1(C)CCCCCCC=CCCC[C@@](C)(C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](Cc2cnc[nH]2)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@]2(C)CCCCCCC=CCCC[C@@](C)(C(=O)N[C@@H](Cc3c[nH]c4ccccc34)C(=O)N[C@@H](CC(N)=O)C(N)=O)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](Cc3ccc(O)cc3)NC2=O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CCCCN)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1A97HNG-Dd68mQj9LI2ecROuDtWJg3mgS&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers: || Histidine: HIE || You can find the tautomers' structures on the Help page.",
+      "id": 7083149,
+      "lastUpdatedAt": "2026-09-05T05:06:39.490183",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H](NC(C)=O)[C@@H](C)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@]1(C)CCCCCCC=CCCC[C@@](C)(C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](Cc2c[nH]cn2)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@]2(C)CCCCCCC=CCCC[C@@](C)(C(=O)N[C@@H](Cc3c[nH]c4ccccc34)C(=O)N[C@@H](CC(N)=O)C(N)=O)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](Cc3ccc(O)cc3)NC2=O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CCCCN)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Q5IBg_y8tlZL7cs3G70gu-ACDcRb5Tvv&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 10.992102,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.9±0.27",
+      "id": 151624,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in HT1080/ACE2 cells",
+      "peptideId": 19268,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "SARS-CoV-2 PsV",
+        "name": "SARS-CoV-2 PsV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 10.158218,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.68±0.14",
+      "id": 151625,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in A549/ACE2 cells",
+      "peptideId": 19268,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "SARS-CoV-2 PsV",
+        "name": "SARS-CoV-2 PsV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 101.582184,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">26.8",
+      "id": 151626,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in HT1080/ACE2 and A549/ACE2 cells",
+      "peptideId": 19268,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Vesicular Stomatitis Virus (VSV) PsV",
+        "name": "Vesicular Stomatitis Virus (VSV) PsV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 101.582184,
+      "activityMeasureGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureValue": "50% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">26.8",
+      "id": 151627,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "A549 cells overexpressing ACE2 (A549/ACE2)",
+      "peptideId": 19268,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma A549"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 101.582184,
+      "activityMeasureGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureValue": "50% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">26.8",
+      "id": 151628,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "HT1080 cells overexpressing ACE2 (HT1080/ACE2)",
+      "peptideId": 19268,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human fibrosarcoma HT1080"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 126.97773,
+      "activityMeasureGroup": {
+        "name": "90-100% Inhibition"
+      },
+      "activityMeasureValue": "100% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "33.5",
+      "id": 151629,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of cytopathic effect in Vero E6 cells",
+      "peptideId": 19268,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "SARS-CoV-2",
+        "name": "SARS-CoV-2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus entry"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 15307,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "Q9BYF1",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/Q9BYF1"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 18162,
+      "modificationType": {
+        "description": "R-2-(7'-octenyl) alanine",
+        "molarMass": 0.0,
+        "name": "R-ALA-7-oct",
+        "pubchemCid": "58571232",
+        "smiles": "N[C@](C)(CCCCCCC=C)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=14WG2vbJ8wA4wdn6vjr-_tlj1V8e-8Txo&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 18163,
+      "modificationType": {
+        "description": "S-2-(4'-pentenyl) alanine",
+        "molarMass": 0.0,
+        "name": "S-ALA-4-pen",
+        "pubchemCid": "16043571",
+        "smiles": "OC([C@](N)(C)CCCC=C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ei5qZx22TdZofCvHOXQAMdJgs7CmsSRH&sz=w1000"
+      },
+      "note": "",
+      "position": 13
+    },
+    {
+      "beforeModification": "",
+      "id": 18164,
+      "modificationType": {
+        "description": "R-2-(7'-octenyl) alanine",
+        "molarMass": 0.0,
+        "name": "R-ALA-7-oct",
+        "pubchemCid": "58571232",
+        "smiles": "N[C@](C)(CCCCCCC=C)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=14WG2vbJ8wA4wdn6vjr-_tlj1V8e-8Txo&sz=w1000"
+      },
+      "note": "",
+      "position": 21
+    },
+    {
+      "beforeModification": "",
+      "id": 18165,
+      "modificationType": {
+        "description": "S-2-(4'-pentenyl) alanine",
+        "molarMass": 0.0,
+        "name": "S-ALA-4-pen",
+        "pubchemCid": "16043571",
+        "smiles": "OC([C@](N)(C)CCCC=C)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ei5qZx22TdZofCvHOXQAMdJgs7CmsSRH&sz=w1000"
+      },
+      "note": "",
+      "position": 28
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_19268"
+}

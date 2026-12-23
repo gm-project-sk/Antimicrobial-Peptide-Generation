@@ -1,0 +1,460 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Yang YC",
+          "name": "Yang YC"
+        },
+        {
+          "description": "Li K",
+          "name": "Li K"
+        },
+        {
+          "description": "Liu CX",
+          "name": "Liu CX"
+        },
+        {
+          "description": "Cheng F",
+          "name": "Cheng F"
+        },
+        {
+          "description": "",
+          "name": "Liu C"
+        },
+        {
+          "description": "Quan WJ",
+          "name": "Quan WJ"
+        },
+        {
+          "description": "Xue YH",
+          "name": "Xue YH"
+        },
+        {
+          "description": "Zou K",
+          "name": "Zou K"
+        },
+        {
+          "description": "Liu SP",
+          "name": "Liu SP"
+        }
+      ],
+      "id": 29494,
+      "journal": {
+        "description": "Food Chemistry",
+        "name": "Food Chem"
+      },
+      "pages": "130541",
+      "pubmed": {
+        "pubmedId": "34273855",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/34273855"
+      },
+      "title": "Sanxiapeptin, a linear pentapeptide from Penicillium oxalicum, inhibited the growth of citrus green mold",
+      "volume": "366",
+      "year": 2022
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_25059",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 24287,
+      "ionicStrength": "",
+      "note": "Not active up to 250 µg/ml",
+      "peptideId": 25059,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rat erythrocytes"
+      },
+      "unit": null
+    }
+  ],
+  "id": 25059,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Sanxiapeptin",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXtXS",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093243,
+      "lastUpdatedAt": "2026-09-05T05:07:51.510593",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "COC(C(=O)N(C)[C@H](C(=O)N[C@@H](C(=O)N(C)[C@H](C(=O)N[C@@H](CO)C(=O)O)C(C)C)[C@H](C)O)[C@@H](C)O)C(C)N",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=18XvlMiXXKWbe_pN5gVKIbjQSVGaXo3QL&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5746,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Penicillium oxalicum SG-4",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 15.6,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "15.6",
+      "id": 199193,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 25059,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Penicillium digitatum CGMCC 3.15410",
+        "name": "Penicillium digitatum CGMCC 3.15410"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 250.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "250",
+      "id": 199194,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 25059,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Aspergillus niger CICC 40432",
+        "name": "Aspergillus niger CICC 40432"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 250.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">250",
+      "id": 199195,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 25059,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Fusarium graminearum CICC 2697",
+        "name": "Fusarium graminearum CICC 2697"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 250.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">250",
+      "id": 199196,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 25059,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Pyricularia grisea P131",
+        "name": "Pyricularia grisea P131"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 250.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">250",
+      "id": 199197,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25059,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 250.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">250",
+      "id": 199198,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 25059,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Saccharomyces cerevisiae BY4741"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 250.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">250",
+      "id": 199199,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25059,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 199200,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Not active up to 100 µM",
+      "peptideId": 25059,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human cervical carcinoma CaSki"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 199201,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Not active up to 100 µM",
+      "peptideId": 25059,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human epithelial carcinoma OVCAR-3",
+        "name": "Human epithelial carcinoma OVCAR-3"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 25182,
+      "modificationType": {
+        "description": "3-amino-2-methoxybutyric acid",
+        "molarMass": 0.0,
+        "name": "3-NH2-2-Ome-C4",
+        "pubchemCid": "53378201",
+        "smiles": "NC(C)C(OC)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1UznhdCUXkPjfBMhqvgmT_u9ExnlK4iIe&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 25183,
+      "modificationType": {
+        "description": "N-Methyl-L-threonine",
+        "molarMass": 0.0,
+        "name": "Me-Thr",
+        "pubchemCid": "7010355",
+        "smiles": "C[C@H]([C@@H](C(O)=O)NC)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=111bdf6ADSglKLEbyC52YxBDYHet3KDqS&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 25184,
+      "modificationType": {
+        "description": "N-methyl-L-valine",
+        "molarMass": 0.0,
+        "name": "Me-Val",
+        "pubchemCid": "444080",
+        "smiles": "[H][C@](C(C)C)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1tkR9gEMxQ8NIpRq9n8D64UlxJyjMBQ3q&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_25059"
+}

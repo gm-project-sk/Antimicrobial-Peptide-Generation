@@ -1,0 +1,334 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Labrière C",
+          "name": "Labrière C"
+        },
+        {
+          "description": "",
+          "name": "Kondori N"
+        },
+        {
+          "description": "Caous JS",
+          "name": "Caous JS"
+        },
+        {
+          "description": "Boomgaren M",
+          "name": "Boomgaren M"
+        },
+        {
+          "description": "Sandholm K",
+          "name": "Sandholm K"
+        },
+        {
+          "description": "Ekdahl KN",
+          "name": "Ekdahl KN"
+        },
+        {
+          "description": "Hansen JH",
+          "name": "Hansen JH"
+        },
+        {
+          "description": "",
+          "name": "Svenson J"
+        }
+      ],
+      "id": 27867,
+      "journal": {
+        "description": "JOURNAL OF PEPTIDE SCIENCE",
+        "name": "J Pept Sci"
+      },
+      "pages": "e3090",
+      "pubmed": {
+        "pubmedId": "29845683",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29845683"
+      },
+      "title": "Development and evaluation of cationic amphiphilic antimicrobial 2,5-diketopiperazines",
+      "volume": "24",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_23562",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 250.0,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "250",
+      "id": 22638,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 23562,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 23562,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 8548,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(4-NH2-Phe-Arg)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XR",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7090702,
+      "lastUpdatedAt": "2026-09-05T05:07:32.860138",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "N=C(N)NCCC[C@@H]1NC(=O)[C@H](Cc2ccc(N)cc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Pvl68SnAPHEdM_mkB5-YnTEsJ1NticoB&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7090703,
+      "lastUpdatedAt": "2026-09-05T05:07:32.862899",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NC(N)=NCCC[C@@H]1NC(=O)[C@H](Cc2ccc(N)cc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=10E2BQ9-A0c-xUqBSiXli1cS9R60ImtlX&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "NA",
+      "id": 185993,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 128 µg/mL",
+      "peptideId": 23562,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "NA",
+      "id": 185994,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 128 µg/mL",
+      "peptideId": 23562,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33591"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "NA",
+      "id": 185995,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 128 µg/mL",
+      "peptideId": 23562,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "NA",
+      "id": 185996,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 128 µg/mL",
+      "peptideId": 23562,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "NA",
+      "id": 185997,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 128 µg/mL",
+      "peptideId": 23562,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "2E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "NA",
+      "id": 185998,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 128 µg/mL",
+      "peptideId": 23562,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis ATCC 12228"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 22346,
+      "modificationType": {
+        "description": "4-Amino-L-phenylalanine",
+        "molarMass": 0.0,
+        "name": "4-NH2-Phe",
+        "pubchemCid": "151001",
+        "smiles": "N[C@@H](CC1=CC=C(N)C=C1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1sJEFiNkEY3O4JjUPY9S6N0cdmRJMC6Uv&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23562"
+}

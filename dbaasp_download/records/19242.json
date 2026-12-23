@@ -1,0 +1,184 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Rajput S",
+          "name": "Rajput S"
+        },
+        {
+          "description": "McLean KJ",
+          "name": "McLean KJ"
+        },
+        {
+          "description": "Poddar H",
+          "name": "Poddar H"
+        },
+        {
+          "description": "Selvam IR",
+          "name": "Selvam IR"
+        },
+        {
+          "description": "Nagalingam G",
+          "name": "Nagalingam G"
+        },
+        {
+          "description": "Triccas JA",
+          "name": "Triccas JA"
+        },
+        {
+          "description": "Levy CW",
+          "name": "Levy CW"
+        },
+        {
+          "description": "Munro AW",
+          "name": "Munro AW"
+        },
+        {
+          "description": "Hutton CA",
+          "name": "Hutton CA"
+        }
+      ],
+      "id": 22847,
+      "journal": {
+        "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+        "name": "J Med Chem"
+      },
+      "pages": "9792-9805",
+      "pubmed": {
+        "pubmedId": "31618032",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31618032"
+      },
+      "title": "Structure-Activity Relationships of cyclo(l-Tyrosyl-l-tyrosine) Derivatives Binding to Mycobacterium tuberculosis CYP121: Iodinated Analogues Promote Shift to High-Spin Adduct.",
+      "volume": "62",
+      "year": 2019
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_19242",
+  "hemoliticCytotoxicActivities": [],
+  "id": 19242,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6381,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(Tyr-3-F-Tyr)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [
+    {
+      "name": "6RQ6_I",
+      "pdbFileUrl": "http://files.rcsb.org/view/6RQ6_I.pdb",
+      "pdbUrl": "https://www.rcsb.org/structure/6RQ6"
+    }
+  ],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "YX",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7083104,
+      "lastUpdatedAt": "2026-09-05T05:06:39.168973",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "O=C1N[C@@H](Cc2ccc(O)cc2)C(=O)NC1Cc1ccc(O)c(F)c1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=12DTl9FyguCqOR6Rv93cFD5-oF-rvn0s9&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 151331,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "Not active up to 100 µM",
+      "peptideId": 19242,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Rv"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 18151,
+      "modificationType": {
+        "description": "3-fluoro-tyrosine",
+        "molarMass": 0.0,
+        "name": "3-F-Tyr",
+        "pubchemCid": "92100",
+        "smiles": "NC(C(O)=O)CC1=CC(F)=C(C=C1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1HzzYzadzLBdDgbem-yqI7NN5qbXwA2XP&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_19242"
+}

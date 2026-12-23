@@ -1,0 +1,237 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Gauri SS"
+        },
+        {
+          "description": "",
+          "name": "Mandal SM"
+        },
+        {
+          "description": "",
+          "name": "Pati BR"
+        },
+        {
+          "description": "",
+          "name": "Dey S"
+        }
+      ],
+      "id": 4124,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "691-696",
+      "pubmed": {
+        "pubmedId": "21262297",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/21262297"
+      },
+      "title": "Purification and structural characterization of a novel antibacterial peptide from Bellamya bengalensis: activity against ampicillin and chloramphenicol resistant Staphylococcus epidermidis.",
+      "volume": "32",
+      "year": 2011
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_3762",
+  "hemoliticCytotoxicActivities": [],
+  "id": 3762,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 1497,
+      "note": "Positions of AAs are not defined",
+      "position1": 0,
+      "position2": 0,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Bb-AMP4",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "PSCVCSGFETSGIHFC"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.43"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.60"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "5.07"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "18"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "153"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.49"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.28"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "60.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.17"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.10"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "PSCVCSGFETSGIHFC",
+  "sequenceLength": 16,
+  "smiles": [],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 1527,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Bellamya bengalensis",
+      "subkingdom": "Mollusca"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "8",
+      "id": 27391,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Ampicillin and chloramphenicol resistant S. epidermidis",
+      "peptideId": 3762,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus epidermidis NCIM 2493"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "16",
+      "id": 27392,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Agar",
+        "name": "MHA"
+      },
+      "note": "Ampicillin and chloramphenicol resistant S. epidermidis",
+      "peptideId": 3762,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus epidermidis NCIM 2493"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_3762"
+}

@@ -1,0 +1,674 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Ma J"
+        },
+        {
+          "description": "Huang H",
+          "name": "Huang H"
+        },
+        {
+          "description": "",
+          "name": "Xie Y"
+        },
+        {
+          "description": "",
+          "name": "Liu Z"
+        },
+        {
+          "description": "",
+          "name": "Zhao J"
+        },
+        {
+          "description": "",
+          "name": "Zhang C"
+        },
+        {
+          "description": "Jia Y",
+          "name": "Jia Y"
+        },
+        {
+          "description": "",
+          "name": "Zhang Y"
+        },
+        {
+          "description": "",
+          "name": "Zhang H"
+        },
+        {
+          "description": "Zhang T",
+          "name": "Zhang T"
+        },
+        {
+          "description": "Ju J",
+          "name": "Ju J"
+        }
+      ],
+      "id": 17495,
+      "journal": {
+        "description": "Nature Communications",
+        "name": "Nat Commun"
+      },
+      "pages": "391",
+      "pubmed": {
+        "pubmedId": "28855504",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28855504"
+      },
+      "title": "Biosynthesis of Ilamycins Featuring Unusual Building Blocks and Engineered Production of Enhanced Anti-Tuberculosis Agents",
+      "volume": "8",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_14861",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 51.513,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureForLysisValue": "IC50",
+      "concentration": ">50",
+      "id": 13655,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "Human hepatocyte cells HL-7702 (L02)",
+        "name": "Human hepatocyte cells HL-7702 (L02)"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 51.513,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureForLysisValue": "IC50",
+      "concentration": ">50",
+      "id": 13656,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human umbilical vein endothelial cells HUVEC"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 14861,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 5196,
+      "note": "",
+      "position1": 1,
+      "position2": 7,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Ilamycin B1, Rufomycin B1, Rufomycin I",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [
+    {
+      "name": "6CN8_2",
+      "pdbFileUrl": "http://files.rcsb.org/view/6CN8_2.pdb",
+      "pdbUrl": "https://www.rcsb.org/structure/6CN8"
+    }
+  ],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "AXLXXXX",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7075221,
+      "lastUpdatedAt": "2026-09-05T05:05:44.080486",
+      "manuallyEdited": false,
+      "pubChemCid": "101285944",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/101285944",
+      "smiles": "C=CC(C)(C)n1cc(C[C@@H]2NC(=O)[C@H](C/C=C/C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)N(C)C(=O)[C@H](C)NC(=O)[C@H](Cc3ccc(O)c([N+](=O)[O-])c3)NC(=O)[C@H](CC(C)C)N(C)C2=O)c2ccccc21",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1uM_yrbWpXjcCro2mZ9QRrPPJolUSbX2l&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": {
+        "name": "NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/nuccore/KY173348"
+      },
+      "gene": "",
+      "id": 4014,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces atratus SCSIO ZH16",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 130.3279,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">126.5",
+      "id": 116624,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 130.3279,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">126.5",
+      "id": 116625,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 130.3279,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">126.5",
+      "id": 116626,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 130.3279,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">126.5",
+      "id": 116627,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 130.3279,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">126.5",
+      "id": 116628,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA shha-01",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus MR"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 130.3279,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">126.5",
+      "id": 116629,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Micrococcus luteus SC-1",
+        "name": "Micrococcus luteus SC-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 130.3279,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">126.5",
+      "id": 116630,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium smegmatis mc2-155"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 101.892715,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "98.9",
+      "id": 116631,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Rv"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 51.513,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">50",
+      "id": 116632,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 51.513,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">50",
+      "id": 116633,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 51.513,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">50",
+      "id": 116634,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma A549"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 51.513,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">50",
+      "id": 116635,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human nasopharyngeal carcinoma CNE2",
+        "name": "Human nasopharyngeal carcinoma CNE2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 51.513,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">50",
+      "id": 116636,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 14861,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 13492,
+      "modificationType": {
+        "description": "N-methyl-L-leucine",
+        "molarMass": 0.0,
+        "name": "Me-Leu",
+        "pubchemCid": "2777993",
+        "smiles": "[H][C@](CC(C)C)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1W6HzRJ8znUTN8qZ3YmwMusxGTEkm8RE6&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 13493,
+      "modificationType": {
+        "description": "(2S)-2-Aminohex-4-enoic acid",
+        "molarMass": 0.0,
+        "name": "2-Ahx",
+        "pubchemCid": "40507922",
+        "smiles": "C/C=C/C[C@H](N)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ZqFM5jgEKYsaNZrcs-JyMG2yIK67pIzn&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 13494,
+      "modificationType": {
+        "description": "N-dimethyl-allyl-L-tryptophan",
+        "molarMass": 0.0,
+        "name": "N-DMA-Trp",
+        "pubchemCid": "22216483",
+        "smiles": "N[C@H](C(O)=O)CC1=CN(C(C)(C)C=C)C2=CC=CC=C21",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1rrt3YmuOQA7-qqfh8-NLbmMEYg-Crf4r&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 13495,
+      "modificationType": {
+        "description": "N-methyl-L-leucine",
+        "molarMass": 0.0,
+        "name": "Me-Leu",
+        "pubchemCid": "2777993",
+        "smiles": "[H][C@](CC(C)C)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1W6HzRJ8znUTN8qZ3YmwMusxGTEkm8RE6&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 13496,
+      "modificationType": {
+        "description": "L-3-Nitrotyrosine",
+        "molarMass": 0.0,
+        "name": "N-Tyr",
+        "pubchemCid": "65124",
+        "smiles": "N[C@H](C(O)=O)CC1=CC([N+]([O-])=O)=C(C=C1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1me3LdxtKj1htaZehxZ8hb2hTjkIuqOAo&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_14861"
+}

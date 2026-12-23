@@ -1,0 +1,281 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Bojarska J",
+          "name": "Bojarska J"
+        },
+        {
+          "description": "Breza M",
+          "name": "Breza M"
+        },
+        {
+          "description": "Jaremko M",
+          "name": "Jaremko M"
+        },
+        {
+          "description": "Czyz M",
+          "name": "Czyz M"
+        },
+        {
+          "description": "Gajos-Michniewicz A",
+          "name": "Gajos-Michniewicz A"
+        },
+        {
+          "description": "Zimecki M",
+          "name": "Zimecki M"
+        },
+        {
+          "description": "Kaczmarek K",
+          "name": "Kaczmarek K"
+        },
+        {
+          "description": "Madura ID",
+          "name": "Madura ID"
+        },
+        {
+          "description": "Wojciechowski JM",
+          "name": "Wojciechowski JM"
+        },
+        {
+          "description": "Wolf WM",
+          "name": "Wolf WM"
+        }
+      ],
+      "id": 26578,
+      "journal": {
+        "description": "International Journal of Molecular Sciences",
+        "name": "Int J Mol Sci"
+      },
+      "pages": "7173",
+      "pubmed": {
+        "pubmedId": "35806175",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/35806175"
+      },
+      "title": "Structural and Biofunctional Insights into the Cyclo(Pro-Pro-Phe-Phe-) Scaffold from Experimental and In Silico Studies: Melanoma and Beyond",
+      "volume": "23",
+      "year": 2022
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_22407",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22407,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 8040,
+      "note": "",
+      "position1": 1,
+      "position2": 4,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "P11",
+  "noteReference": "<p>Linear derivative of P11 did not influence melanoma cell viability<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "PXXF",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7088707,
+      "lastUpdatedAt": "2026-09-05T05:07:18.561016",
+      "manuallyEdited": false,
+      "pubChemCid": "89534963",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/89534963",
+      "smiles": "O=C1C[C@H](Cc2ccccc2)NC(=O)[C@@H]2CCCCN2C(=O)[C@@H]2CCCN2C(=O)[C@H](Cc2ccccc2)N1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=18yAnf8Hpv3zEjYOZ_WDOogIcb-DkCuHC&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 21.733929,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "40.65",
+      "id": 176978,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human melanoma DMBC29",
+        "name": "Human melanoma DMBC29"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 24.006235,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "44.9",
+      "id": 176979,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human melanoma DMBC28",
+        "name": "Human melanoma DMBC28"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 26.733,
+      "activityMeasureGroup": {
+        "name": "10-20% Killing"
+      },
+      "activityMeasureValue": "12% Cell death",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "50",
+      "id": 176980,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human melanoma DMBC29",
+        "name": "Human melanoma DMBC29"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 26.733,
+      "activityMeasureGroup": {
+        "name": "0-10% Killing"
+      },
+      "activityMeasureValue": "5% Cell death",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "50",
+      "id": 176981,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22407,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human melanoma DMBC28",
+        "name": "Human melanoma DMBC28"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    },
+    {
+      "description": "",
+      "name": "Immunomodulation"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21521,
+      "modificationType": {
+        "description": "L-Homoproline, L-Pipecolinic acid",
+        "molarMass": 0.0,
+        "name": "HPro",
+        "pubchemCid": "439227",
+        "smiles": "OC([C@@H]1CCCCN1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1zpiyvTNThOaGHmUmnS8xlc8c5GreteCw&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 21522,
+      "modificationType": {
+        "description": "beta-Homophenylalanine, (S)-3-Amino-4-phenylbutanoic acid",
+        "molarMass": 0.0,
+        "name": "β-hPhe",
+        "pubchemCid": "2761537",
+        "smiles": "N[C@@](CC(O)=O)([H])CC1=CC=CC=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1sMLXZUiR4IlJUwC4o6KzSjUZJCso_U7w&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_22407"
+}

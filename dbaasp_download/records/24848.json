@@ -1,0 +1,257 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Lee MR",
+          "name": "Lee MR"
+        },
+        {
+          "description": "Raman N",
+          "name": "Raman N"
+        },
+        {
+          "description": "",
+          "name": "Gellman SH"
+        },
+        {
+          "description": "Lynn DM",
+          "name": "Lynn DM"
+        },
+        {
+          "description": "Palecek SP",
+          "name": "Palecek SP"
+        }
+      ],
+      "id": 29261,
+      "journal": {
+        "description": "ACS CHEMICAL BIOLOGY",
+        "name": "ACS Chem Biol"
+      },
+      "pages": "2975-2980",
+      "pubmed": {
+        "pubmedId": "29091404",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29091404"
+      },
+      "title": "Incorporation of β-Amino Acids Enhances the Antifungal Activity and Selectivity of the Helical Antimicrobial Peptide Aurein 1.2.",
+      "volume": "12",
+      "year": 2017
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24848",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1.9,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "1.9±0.1",
+      "id": 24094,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24848,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureForLysisGroup": {
+        "name": "20-30% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "28.4±5.0% Hemolysis",
+      "concentration": "4",
+      "id": 24095,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24848,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 24848,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Aurein-1.2/7Cc",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GXFKIXKKXLKLX",
+  "sequenceLength": 13,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7092828,
+      "lastUpdatedAt": "2026-09-05T05:07:48.6802",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H]1CCC[C@@H]1NC(=O)CN)C(=O)N[C@H](CC(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@H]1CCC[C@@H]1C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](CC(N)=O)Cc1ccccc1)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1LP-MLNOu8nLFKn7Wt-Ck1n5MJ7d2kOga&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "4",
+      "id": 197651,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 24848,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans SC5314"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 17592,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P82387",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P82387"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 24882,
+      "modificationType": {
+        "description": "(1S,2S)-2-aminocyclopentane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "(S,S)-ACPC",
+        "pubchemCid": "10997062",
+        "smiles": "O=C([C@@H]1[C@@H](N)CCC1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1whDrWQz9CJHUYBbPNge7JYQ1Z8ktQGmV&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 24883,
+      "modificationType": {
+        "description": "β-Homoisoleucine, (3R,4S)-3-amino-4-methylhexanoic acid",
+        "molarMass": 0.0,
+        "name": "β-hIle",
+        "pubchemCid": "16211048",
+        "smiles": "N[C@@H]([C@@H](C)CC)CC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1VQk6cNuVCCFkwsYDj45uVG2-rPqkLD8G&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 24884,
+      "modificationType": {
+        "description": "(1S,2S)-2-aminocyclopentane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "(S,S)-ACPC",
+        "pubchemCid": "10997062",
+        "smiles": "O=C([C@@H]1[C@@H](N)CCC1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1whDrWQz9CJHUYBbPNge7JYQ1Z8ktQGmV&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    },
+    {
+      "beforeModification": "",
+      "id": 24885,
+      "modificationType": {
+        "description": "beta-Homophenylalanine, (S)-3-Amino-4-phenylbutanoic acid",
+        "molarMass": 0.0,
+        "name": "β-hPhe",
+        "pubchemCid": "2761537",
+        "smiles": "N[C@@](CC(O)=O)([H])CC1=CC=CC=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1sMLXZUiR4IlJUwC4o6KzSjUZJCso_U7w&sz=w1000"
+      },
+      "note": "",
+      "position": 13
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24848"
+}

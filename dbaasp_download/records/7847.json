@@ -1,0 +1,206 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Zats GM"
+        },
+        {
+          "description": "",
+          "name": "Kovaliov M"
+        },
+        {
+          "description": "",
+          "name": "Albeck A"
+        },
+        {
+          "description": "",
+          "name": "Shatzmiller S"
+        }
+      ],
+      "id": 8929,
+      "journal": {
+        "description": "JOURNAL OF PEPTIDE SCIENCE",
+        "name": "J Pept Sci"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "25807936",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/25807936"
+      },
+      "title": "Antimicrobial benzodiazepine-based short cationic peptidomimetics.",
+      "volume": "",
+      "year": 2015
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_7847",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1000.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "2% Hemolysis",
+      "concentration": "1000",
+      "id": 6284,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 7847,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 7847,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "BDZ-P5",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KXK",
+  "sequenceLength": 3,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7062153,
+      "lastUpdatedAt": "2026-09-05T05:04:14.462374",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCCCC[C@H](NC(=O)CN1C(=O)CN(C(=O)[C@@H](N)CCCCN)C(c2ccccc2)c2ccccc21)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1j3hkg4rO71A8cGbKcK8yrB-QmZA_Via0&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">200",
+      "id": 56210,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Iso-Sensitest broth",
+        "name": "ISB"
+      },
+      "note": "",
+      "peptideId": 7847,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">200",
+      "id": 56211,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Iso-Sensitest broth",
+        "name": "ISB"
+      },
+      "note": "MRSA",
+      "peptideId": 7847,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 5780,
+      "modificationType": {
+        "description": "PhenylBenzoDiazepine–acetic acid, 2-(3-oxo-5-phenyl-2,3,4,5-tetrahydro-1H-benzo[b][1,4]diazepin-1-yl)acetic acid",
+        "molarMass": 0.0,
+        "name": "PhBDZ-AA",
+        "smiles": "O=C1N(CC(O)=O)C(C=CC=C2)=C2C(C3=CC=CC=C3)NC1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QoRH9_yRRoCtsgKyBy8l4hrhIxi92XjE&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_7847"
+}

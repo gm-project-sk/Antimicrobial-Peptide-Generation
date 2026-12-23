@@ -1,0 +1,392 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Almeida CV",
+          "name": "Almeida CV"
+        },
+        {
+          "description": "El Maddah F",
+          "name": "El Maddah F"
+        },
+        {
+          "description": "Kehraus S",
+          "name": "Kehraus S"
+        },
+        {
+          "description": "Schnakenburg G",
+          "name": "Schnakenburg G"
+        },
+        {
+          "description": "König GM",
+          "name": "König GM"
+        }
+      ],
+      "id": 26575,
+      "journal": {
+        "description": "Organic Letters",
+        "name": "Org Lett"
+      },
+      "pages": "528-531",
+      "pubmed": {
+        "pubmedId": "26771858",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/26771858"
+      },
+      "title": "Endolides A and B, Vasopressin and Serotonin-Receptor Interacting N-Methylated Peptides from the Sponge-Derived Fungus Stachylidium sp",
+      "volume": "18",
+      "year": 2016
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_22404",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22404,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 8037,
+      "note": "",
+      "position1": 1,
+      "position2": 4,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Endolide A",
+  "noteReference": "<p>Showed affinity to the vasopressin receptor 1A<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XLXV",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7088704,
+      "lastUpdatedAt": "2026-09-05T05:07:18.530638",
+      "manuallyEdited": false,
+      "pubChemCid": "132559160",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/132559160",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](Cc2ccoc2)N(C)C(=O)[C@H](C(C)C)NC(=O)[C@H](Cc2ccoc2)N(C)C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Wcscb5y5XF7Ej0cz_7pyoXyTWU0539bw&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5549,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "isolated from the sponge Callyspongia sp. cf. C. flammea",
+      "plasmid": null,
+      "source": "Stachylidium sp",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 41.54514,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "78,6",
+      "id": 176959,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22404,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma NCI-H460"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 53.263,
+      "activityMeasureGroup": {
+        "name": "LC50"
+      },
+      "activityMeasureValue": "LC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">100",
+      "id": 176960,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22404,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma NCI-H460"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 26.897816,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "50.5",
+      "id": 176961,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22404,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 53.263,
+      "activityMeasureGroup": {
+        "name": "LC50"
+      },
+      "activityMeasureValue": "LC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">100",
+      "id": 176962,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22404,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 45.433342,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "85.3",
+      "id": 176963,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22404,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human Astrocytoma SF-268",
+        "name": "Human Astrocytoma SF-268"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 53.263,
+      "activityMeasureGroup": {
+        "name": "LC50"
+      },
+      "activityMeasureValue": "LC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">100",
+      "id": 176964,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22404,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human Astrocytoma SF-268",
+        "name": "Human Astrocytoma SF-268"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 176965,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Not active up to 100 µM",
+      "peptideId": 22404,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 176966,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Not active up to 100 µM",
+      "peptideId": 22404,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus megaterium"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 176967,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Not active up to 100 µM",
+      "peptideId": 22404,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Mycotypha microspora",
+        "name": "Mycotypha microspora"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21516,
+      "modificationType": {
+        "description": "N-methyl-3-(3-Furyl)alanine",
+        "molarMass": 0.0,
+        "name": "Fur-Me-Ala",
+        "pubchemCid": "123505246",
+        "smiles": "OC([C@](NC)([H])CC1=COC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18uuSSte7nM9toJa7gOeLkCupKMCmcDjY&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21517,
+      "modificationType": {
+        "description": "N-methyl-3-(3-Furyl)alanine",
+        "molarMass": 0.0,
+        "name": "Fur-Me-Ala",
+        "pubchemCid": "123505246",
+        "smiles": "OC([C@](NC)([H])CC1=COC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18uuSSte7nM9toJa7gOeLkCupKMCmcDjY&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_22404"
+}

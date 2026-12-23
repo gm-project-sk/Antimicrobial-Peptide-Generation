@@ -1,0 +1,286 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "He Y"
+        },
+        {
+          "description": "",
+          "name": "Li M"
+        },
+        {
+          "description": "Su J",
+          "name": "Su J"
+        },
+        {
+          "description": "Ren Y",
+          "name": "Ren Y"
+        },
+        {
+          "description": "Fareed MS",
+          "name": "Fareed MS"
+        },
+        {
+          "description": "",
+          "name": "Shen Z"
+        },
+        {
+          "description": "",
+          "name": "Wang P"
+        },
+        {
+          "description": "Ji Q",
+          "name": "Ji Q"
+        },
+        {
+          "description": "",
+          "name": "Wang Z"
+        },
+        {
+          "description": "Wan D",
+          "name": "Wan D"
+        },
+        {
+          "description": "Ma T",
+          "name": "Ma T"
+        },
+        {
+          "description": "",
+          "name": "Yan J"
+        },
+        {
+          "description": "",
+          "name": "Wang K "
+        }
+      ],
+      "id": 28987,
+      "journal": {
+        "description": "European Journal of Medicinal Chemistry",
+        "name": "Eur J Med Chem"
+      },
+      "pages": "118078",
+      "pubmed": {
+        "pubmedId": "40848518",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/40848518"
+      },
+      "title": "Expanding the antimicrobial spectrum of lugdunin: Discovery of multi-cationic derivatives of lugdunin with antimicrobial activity against gram-positive and gram-negative bacteria",
+      "volume": "299",
+      "year": 2025
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24602",
+  "hemoliticCytotoxicActivities": [],
+  "id": 24602,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 8811,
+      "note": "",
+      "position1": 1,
+      "position2": 7,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Thiazolidine",
+        "id": 1,
+        "intraChainBondTypeId": 0,
+        "name": "THZD"
+      },
+      "id": 8812,
+      "note": "",
+      "position1": 1,
+      "position2": 7,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Lugdunin (2-Lys,5-Thr)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "CkXlTvV",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7092402,
+      "lastUpdatedAt": "2026-09-05T05:07:45.61297",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H]1NC(=O)[C@H](Cc2cn(Cc3ccc(-c4ccccc4)cc3)c3ccccc23)NC(=O)[C@@H](CCCCN)NC(=O)[C@@H]2CSC(N2)[C@H](C(C)C)NC(=O)[C@@H](C(C)C)NC(=O)[C@H]([C@@H](C)O)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1rNpaINkmMC63qurA86AcjpqrflEHkGyE&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 12.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "12.5",
+      "id": 194550,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24602,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "50",
+      "id": 194551,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24602,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 50.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "50",
+      "id": 194552,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24602,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 14053"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 24388,
+      "modificationType": {
+        "description": "1(N)-biphenylmethyl-L-tryptophan",
+        "molarMass": 0.0,
+        "name": "1(N)-BIP-Trp",
+        "smiles": "N[C@@H](CC1=CN(CC2=CC=C(C3=CC=CC=C3)C=C2)C4=C1C=CC=C4)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18NYMx5rAIIznSV_s_4FE1_e4tnGiLtdl&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24602"
+}

@@ -1,0 +1,972 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.95",
+      "id": 2504,
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "reference": "2",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "90% Biofilm Inhibitory Concentration",
+        "name": "MBIC90"
+      },
+      "activityMeasureValue": "MBIC90",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "7.6",
+      "id": 2505,
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "reference": "2",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Seo JK"
+        },
+        {
+          "description": "Kim DG",
+          "name": "Kim DG"
+        },
+        {
+          "description": "",
+          "name": "Lee JE"
+        },
+        {
+          "description": "Park KS",
+          "name": "Park KS"
+        },
+        {
+          "description": "",
+          "name": "Lee IA"
+        },
+        {
+          "description": "",
+          "name": "Lee KY"
+        },
+        {
+          "description": "Kim YO",
+          "name": "Kim YO"
+        },
+        {
+          "description": "",
+          "name": "Nam BH"
+        }
+      ],
+      "id": 23389,
+      "journal": {
+        "description": "Marine Drugs",
+        "name": "Mar Drugs"
+      },
+      "pages": "451",
+      "pubmed": {
+        "pubmedId": "34436290",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/34436290"
+      },
+      "title": "Antimicrobial Activity and Action Mechanisms of Arg-Rich Short Analog Peptides Designed from the C-Terminal Loop Region of American Oyster Defensin (AOD)",
+      "volume": "19",
+      "year": 2021
+    },
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Zhao J"
+        },
+        {
+          "description": "",
+          "name": "Zhang X"
+        },
+        {
+          "description": "",
+          "name": "Liu Y"
+        },
+        {
+          "description": "Geng Z",
+          "name": "Geng Z"
+        },
+        {
+          "description": "",
+          "name": "Dai J"
+        },
+        {
+          "description": "Guo Y",
+          "name": "Guo Y"
+        }
+      ],
+      "id": 29825,
+      "journal": {
+        "description": "Royal Society of Chemistry RSC Advances",
+        "name": "RSC Adv"
+      },
+      "pages": "19954-19965",
+      "pubmed": {
+        "pubmedId": "40510052",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/40510052"
+      },
+      "title": "Rational design and synthesis of potent active antimicrobial peptides based on American oyster defensin analogue A3",
+      "volume": "15",
+      "year": 2025
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_19732",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 100.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "<5% Hemolysis",
+      "concentration": "100",
+      "id": 18628,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "12-13% Cytotoxicity",
+      "concentration": "100",
+      "id": 18629,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human dermal fibroblasts"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 19732,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cystine",
+        "id": 4,
+        "intraChainBondTypeId": 0,
+        "name": "CST"
+      },
+      "id": 6531,
+      "note": "",
+      "position1": 1,
+      "position2": 9,
+      "type": {
+        "description": "Disulfide Bond",
+        "id": 58,
+        "name": "DSB"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "A3",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "CRRWRRRRC"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.61"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "2.54"
+    },
+    {
+      "name": "Net Charge",
+      "value": "6.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "12.10"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "19"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "64"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "-1.21"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.51"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "30.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "2.40"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.10"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "CRRWRRRRC",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7084033,
+      "lastUpdatedAt": "2026-09-05T05:06:45.572398",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "N=C(N)NCCC[C@@H]1NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](N)CSSC[C@@H](C(=O)O)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kdDahqiMSo1GHqN5iY2sZcrhCCym7kym&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7084034,
+      "lastUpdatedAt": "2026-09-05T05:06:45.575526",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NC(N)=NCCC[C@@H]1NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@@H](N)CSSC[C@@H](C(=O)O)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1k0Bp-9olUiUU65OQNxV2wbA3vpE84xIB&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.4,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "0.4",
+      "id": 155185,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis KCTC 1021"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 53.7,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "53.7",
+      "id": 155186,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Reinforced Clostridial Medium",
+        "name": "RCM"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Cutibacterium acnes KCTC 3314",
+        "name": "Cutibacterium acnes KCTC 3314"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.2,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "4.2",
+      "id": 155187,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis KCTC 1917"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.5,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "1.5",
+      "id": 155188,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Streptococcus mutans KCCM 40105",
+        "name": "Streptococcus mutans KCCM 40105"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.3,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "3.3",
+      "id": 155189,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Aeromonas hydrophila KCTC 2358"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.0,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "5",
+      "id": 155190,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli D31"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.8,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "6.8",
+      "id": 155191,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ML-35p"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.0,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "3",
+      "id": 155192,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pseudomonas aeruginosa KCTC 2004"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.5,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "6.5",
+      "id": 155193,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Salmonella enterica subsp. enterica serovar Typhimurium KCTC 2514"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 5.5,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "5.5",
+      "id": 155194,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Shigella sonnei KCTC 2009"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 54.0,
+      "activityMeasureGroup": {
+        "name": "MEC"
+      },
+      "activityMeasureValue": "MEC",
+      "cfu": "5E4",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "54",
+      "id": 155195,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Broth",
+        "name": "SDB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans KCTC 7965"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 31.2,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "31.2",
+      "id": 201213,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.9,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.9",
+      "id": 201214,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 3.9,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "3.9",
+      "id": 201215,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "2",
+      "saltType": "12.5% serum",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 7.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "7.8",
+      "id": 201216,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "2",
+      "saltType": "50% serum",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.9,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.9",
+      "id": 201217,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis CMCC 63501"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 31.2,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "31.2",
+      "id": 201218,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus cereus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 15.6,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "15.6",
+      "id": 201219,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 125.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "125",
+      "id": 201220,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 125.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "125",
+      "id": 201221,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Salmonella enterica subsp. enterica",
+        "name": "Salmonella enterica subsp. enterica"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.9,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.9",
+      "id": 201222,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 19732,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Salmonella enterica subsp. enterica serovar Paratyphi B",
+        "name": "Salmonella enterica subsp. enterica serovar Paratyphi B"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    },
+    {
+      "name": "DNA / RNA"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_19732"
+}

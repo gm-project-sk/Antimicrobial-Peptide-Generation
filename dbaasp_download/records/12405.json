@@ -1,0 +1,421 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Inui Kishi RN",
+          "name": "Inui Kishi RN"
+        },
+        {
+          "description": "Stach-Machado D",
+          "name": "Stach-Machado D"
+        },
+        {
+          "description": "Singulani JL",
+          "name": "Singulani JL"
+        },
+        {
+          "description": "Dos Santos CT",
+          "name": "Dos Santos CT"
+        },
+        {
+          "description": "",
+          "name": "Fusco-Almeida AM"
+        },
+        {
+          "description": "",
+          "name": "Cilli EM"
+        },
+        {
+          "description": "Freitas-Astúa J",
+          "name": "Freitas-Astúa J"
+        },
+        {
+          "description": "Picchi SC",
+          "name": "Picchi SC"
+        },
+        {
+          "description": "Machado MA",
+          "name": "Machado MA"
+        }
+      ],
+      "id": 14573,
+      "journal": {
+        "description": "",
+        "name": "PLoS One"
+      },
+      "pages": "e0203451",
+      "pubmed": {
+        "pubmedId": "30192822",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30192822"
+      },
+      "title": "Evaluation of cytotoxicity features of antimicrobial peptides with potential to control bacterial diseases of citrus.",
+      "volume": "13",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_12405",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 51741.25,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "14% Hemolysis",
+      "concentration": "25000",
+      "id": 10926,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 12405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 12405,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "LYS-Hylin-a1 [L6W], Lys-Hy-a1",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KIFGAIWPLALGALKNLIK"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.51"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.97"
+    },
+    {
+      "name": "Net Charge",
+      "value": "3.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.98"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "13"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "86"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.38"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.30"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "36.51"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "160.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.94"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.93"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KIFGAIWPLALGALKNLIK",
+  "sequenceLength": 19,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7070727,
+      "lastUpdatedAt": "2026-09-05T05:05:12.578712",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](C)NC(=O)CNC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](NC(=O)[C@@H](N)CCCCN)[C@@H](C)CC)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(C)C)C(=O)NCC(=O)N[C@@H](C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)O)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Sqd5fHz9c3Ymk_l4H-D95HFGRKvi7PdO&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.1393,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "2",
+      "id": 94983,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient Broth Yeast Extract ",
+        "name": "NBY"
+      },
+      "note": "Clinical isolate 306",
+      "peptideId": 12405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Xanthomonas citri",
+        "name": "Xanthomonas citri"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.1393,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 94984,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient Broth Yeast Extract ",
+        "name": "NBY"
+      },
+      "note": "Clinical isolate 306",
+      "peptideId": 12405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Xanthomonas citri",
+        "name": "Xanthomonas citri"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 8.2786,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "4",
+      "id": 94985,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast peptone mannitol Medium",
+        "name": "YPM"
+      },
+      "note": "",
+      "peptideId": 12405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Sinorhizobium meliloti USDA 1002",
+        "name": "Sinorhizobium meliloti USDA 1002"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 128.3183,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "62",
+      "id": 94986,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast peptone mannitol Medium",
+        "name": "YPM"
+      },
+      "note": "",
+      "peptideId": 12405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Sinorhizobium meliloti USDA 1002",
+        "name": "Sinorhizobium meliloti USDA 1002"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "NA",
+      "id": 94987,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast peptone mannitol Medium",
+        "name": "YPM"
+      },
+      "note": "Not active up to 64 µM",
+      "peptideId": 12405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Agrobacterium tumefaciens GV3101"
+      },
+      "unit": null
+    },
+    {
+      "activity": 8.2786,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "4",
+      "id": 94988,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient Broth Yeast Extract ",
+        "name": "NBY"
+      },
+      "note": "",
+      "peptideId": 12405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Methylobacterium sp.",
+        "name": "Methylobacterium sp."
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 16.5572,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "8",
+      "id": 94989,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient Broth Yeast Extract ",
+        "name": "NBY"
+      },
+      "note": "",
+      "peptideId": 12405,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Methylobacterium sp.",
+        "name": "Methylobacterium sp."
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 10470,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P85982",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P85982"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_12405"
+}

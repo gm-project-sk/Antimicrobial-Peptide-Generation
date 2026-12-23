@@ -1,0 +1,428 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wong JH"
+        },
+        {
+          "description": "",
+          "name": "Ng TB"
+        }
+      ],
+      "id": 1240,
+      "journal": {
+        "description": "PEPTIDES",
+        "name": "Peptides"
+      },
+      "pages": "963-968",
+      "pubmed": {
+        "pubmedId": "14499273",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/14499273"
+      },
+      "title": "Gymnin, a potent defensin-like antifungal peptide from the Yunnan bean (Gymnocladus chinensis Baill)",
+      "volume": "24",
+      "year": 2003
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_1650",
+  "hemoliticCytotoxicActivities": [],
+  "id": 1650,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Gymnin",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KTCENLADDY"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.71"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "1.18"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.57"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "23"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "132"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.08"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.40"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "80.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.00"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.99"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KTCENLADDY",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7050460,
+      "lastUpdatedAt": "2026-09-05T05:02:54.827287",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CS)NC(=O)[C@@H](NC(=O)[C@@H](N)CCCCN)[C@@H](C)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FTbMVkS9ILTAPYPuje61lqQp_mnBOBw6&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": null,
+      "id": 470,
+      "kingdom": {
+        "name": "Plantae"
+      },
+      "locus": null,
+      "note": null,
+      "plasmid": null,
+      "source": "Gymnocladus chinensis",
+      "subkingdom": "Viridiplantae"
+    }
+  ],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 2.34458,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2",
+      "id": 11496,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 1650,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Fusarium oxysporum"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 11.7229,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10",
+      "id": 11497,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Potato Dextrose Broth",
+        "name": "PDB"
+      },
+      "note": "",
+      "peptideId": 1650,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Didymella arachidicola"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 234.458,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 RT RDDP"
+      },
+      "activityMeasureValue": "IC50 RT RDDP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "200",
+      "id": 11498,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1650,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 58.6145,
+      "activityMeasureGroup": {
+        "name": "40-50% Cytotoxicity"
+      },
+      "activityMeasureValue": "40% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "50.0",
+      "id": 11499,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1650,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mouse lymphocytic leukemia L1210"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 7.3268123,
+      "activityMeasureGroup": {
+        "name": "20-30% Cytotoxicity"
+      },
+      "activityMeasureValue": "20% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.25",
+      "id": 11500,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1650,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mouse lymphocytic leukemia L1210"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 58.6145,
+      "activityMeasureGroup": {
+        "name": "40-50% Cytotoxicity"
+      },
+      "activityMeasureValue": "49% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "50.0",
+      "id": 11502,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1650,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mouse Myeloid Leukemia M1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 7.3268123,
+      "activityMeasureGroup": {
+        "name": "30-40% Cytotoxicity"
+      },
+      "activityMeasureValue": "32% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.25",
+      "id": 11503,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1650,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mouse Myeloid Leukemia M1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 58.6145,
+      "activityMeasureGroup": {
+        "name": "30-40% Cytotoxicity"
+      },
+      "activityMeasureValue": "37% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "50.0",
+      "id": 11505,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1650,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 7.3268123,
+      "activityMeasureGroup": {
+        "name": "10-20% Cytotoxicity"
+      },
+      "activityMeasureValue": "18% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.25",
+      "id": 11506,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 1650,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    },
+    {
+      "description": "",
+      "name": "Virus Reverse Transcriptase"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 1642,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P84200",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P84200"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_1650"
+}

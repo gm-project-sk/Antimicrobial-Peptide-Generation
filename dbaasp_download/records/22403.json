@@ -1,0 +1,175 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Xiang WS",
+          "name": "Xiang WS"
+        },
+        {
+          "description": "Wang JD",
+          "name": "Wang JD"
+        },
+        {
+          "description": "",
+          "name": "Wang XJ"
+        },
+        {
+          "description": "",
+          "name": "Zhang J"
+        }
+      ],
+      "id": 26574,
+      "journal": {
+        "description": "JOURNAL OF ANTIBIOTICS",
+        "name": "J Antibiot (Tokyo)"
+      },
+      "pages": "501-505",
+      "pubmed": {
+        "pubmedId": "19609291",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/19609291"
+      },
+      "title": "Bingchamides A and B, two novel cyclic pentapeptides from the Streptomyces bingchenggensis: fermentation, isolation, structure elucidation and biological properties",
+      "volume": "62",
+      "year": 2009
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_22403",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22403,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 8036,
+      "note": "",
+      "position1": 1,
+      "position2": 5,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Bingchamide B",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "IFFXL",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7088703,
+      "lastUpdatedAt": "2026-09-05T05:07:18.520525",
+      "manuallyEdited": false,
+      "pubChemCid": "101492869",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/101492869",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc2ccoc2)N(C)C(=O)[C@H](Cc2ccccc2)NC(=O)[C@H](Cc2ccccc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1pSzikoPLEoHn26nLQFcf7ArKVUzEZ3z0&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5548,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces bingchenggensis",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 18.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "18",
+      "id": 176958,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22403,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human colon adenocarcinoma HCT 116"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21515,
+      "modificationType": {
+        "description": "N-methyl-3-(3-Furyl)alanine",
+        "molarMass": 0.0,
+        "name": "Fur-Me-Ala",
+        "pubchemCid": "123505246",
+        "smiles": "OC([C@](NC)([H])CC1=COC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18uuSSte7nM9toJa7gOeLkCupKMCmcDjY&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_22403"
+}

@@ -1,0 +1,280 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Pathak S"
+        },
+        {
+          "description": "",
+          "name": "Chauhan VS"
+        }
+      ],
+      "id": 7066,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "2178-2188",
+      "pubmed": {
+        "pubmedId": "21321136",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/21321136"
+      },
+      "title": "Rationale-based, de novo design of dehydrophenylalanine-containing antibiotic peptides and systematic modification in sequence for enhanced potency.",
+      "volume": "55",
+      "year": 2011
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_6273",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 8.1001,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "5% Hemolysis",
+      "concentration": "5",
+      "id": 5155,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 6273,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 40.5005,
+      "activityMeasureForLysisGroup": {
+        "name": "70-80% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "75% Hemolysis",
+      "concentration": "25",
+      "id": 5156,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 6273,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 6273,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "VSL1",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XKAXWKXVKXVK",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7058894,
+      "lastUpdatedAt": "2026-09-05T05:03:53.209512",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(=O)N/C(=C\\c1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](C)C(=O)N/C(=C\\c1ccccc1)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCCCN)C(=O)N/C(=C\\c1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N/C(=C\\c1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(N)=O)C(C)C)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1yu8pzLkSY5Mi8TWXWOXXZHACa7ZNRihC&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 8.1001,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "5",
+      "id": 44563,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6273,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ML-35p"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 81.001,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "50",
+      "id": 44564,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 6273,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus ATCC 700699"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 3977,
+      "modificationType": {
+        "description": "2,3-Didehydrophenylalanine",
+        "molarMass": 0.0,
+        "name": "DHF",
+        "pubchemCid": "5702627",
+        "smiles": "N/C(C(O)=O)=C\\C1=CC=CC=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QOPfw_hNlwhowNKhLuhlHO97N1oY2PWE&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 3978,
+      "modificationType": {
+        "description": "2,3-Didehydrophenylalanine",
+        "molarMass": 0.0,
+        "name": "DHF",
+        "pubchemCid": "5702627",
+        "smiles": "N/C(C(O)=O)=C\\C1=CC=CC=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QOPfw_hNlwhowNKhLuhlHO97N1oY2PWE&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 3979,
+      "modificationType": {
+        "description": "2,3-Didehydrophenylalanine",
+        "molarMass": 0.0,
+        "name": "DHF",
+        "pubchemCid": "5702627",
+        "smiles": "N/C(C(O)=O)=C\\C1=CC=CC=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QOPfw_hNlwhowNKhLuhlHO97N1oY2PWE&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 3980,
+      "modificationType": {
+        "description": "2,3-Didehydrophenylalanine",
+        "molarMass": 0.0,
+        "name": "DHF",
+        "pubchemCid": "5702627",
+        "smiles": "N/C(C(O)=O)=C\\C1=CC=CC=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QOPfw_hNlwhowNKhLuhlHO97N1oY2PWE&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_6273"
+}

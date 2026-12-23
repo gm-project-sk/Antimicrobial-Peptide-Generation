@@ -1,0 +1,179 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Lau QY"
+        },
+        {
+          "description": "",
+          "name": "Ng FM"
+        },
+        {
+          "description": "",
+          "name": "Cheong JW"
+        },
+        {
+          "description": "",
+          "name": "Yap YY"
+        },
+        {
+          "description": "",
+          "name": "Tan YY"
+        },
+        {
+          "description": "",
+          "name": "Jureen R"
+        },
+        {
+          "description": "",
+          "name": "Hill J"
+        },
+        {
+          "description": "",
+          "name": "Chia CS"
+        }
+      ],
+      "id": 9711,
+      "journal": {
+        "description": "European Journal of Medicinal Chemistry",
+        "name": "Eur J Med Chem"
+      },
+      "pages": "138-144",
+      "pubmed": {
+        "pubmedId": "26489599",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/26489599"
+      },
+      "title": "Discovery of an ultra-short linear antibacterial tetrapeptide with anti-MRSA activity from a structure-activity relationship study.",
+      "volume": "105",
+      "year": 2015
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_8471",
+  "hemoliticCytotoxicActivities": [],
+  "id": 8471,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "RXR",
+  "sequenceLength": 3,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7063369,
+      "lastUpdatedAt": "2026-09-05T05:04:22.250473",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "N=C(N)NCCC[C@H](NC(=O)[C@H](Cc1ccc(-c2ccccc2)cc1)NC(=O)[C@@H](N)CCCNC(=N)N)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1yCbNL-KNzTfiPyV1XdA88mFCvUmWiNjf&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7063370,
+      "lastUpdatedAt": "2026-09-05T05:04:22.253284",
+      "manuallyEdited": false,
+      "pubChemCid": "44439060",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/44439060",
+      "smiles": "NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](Cc1ccc(-c2ccccc2)cc1)NC(=O)[C@@H](N)CCCN=C(N)N",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1m4rOpnuAcMtklnJNT8jmsRq7x_rfcaSx&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 55.268,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">100",
+      "id": 60986,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 8471,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus USA 100"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 6195,
+      "modificationType": {
+        "description": "Biphenylalanine, L-4-phenyl-phenylalanine  ",
+        "molarMass": 0.0,
+        "name": "BIP",
+        "pubchemCid": "2761815",
+        "smiles": "OC([C@](N)([H])CC1=CC=C(C2=CC=CC=C2)C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=15DirYrPJYJsyumCyJjzJsXJ9sM4kZpqb&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_8471"
+}

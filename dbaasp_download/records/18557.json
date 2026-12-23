@@ -1,0 +1,197 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Fdhila F",
+          "name": "Fdhila F"
+        },
+        {
+          "description": "Vázquez V",
+          "name": "Vázquez V"
+        },
+        {
+          "description": "Sánchez JL",
+          "name": "Sánchez JL"
+        },
+        {
+          "description": "Riguera R",
+          "name": "Riguera R"
+        }
+      ],
+      "id": 22002,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "1299-1301",
+      "pubmed": {
+        "pubmedId": "14575426",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/14575426"
+      },
+      "title": "dd-diketopiperazines: antibiotics active against Vibrio anguillarum isolated from marine bacteria associated with cultures of Pecten maximus.",
+      "volume": "66",
+      "year": 2003
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_18557",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18557,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 5980,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo (trans-4-OH-Pro-Phe)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xf",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7081967,
+      "lastUpdatedAt": "2026-09-05T05:06:30.891118",
+      "manuallyEdited": false,
+      "pubChemCid": "44566898",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/44566898",
+      "smiles": "O=C1N[C@H](Cc2ccccc2)C(=O)N2C[C@H](O)C[C@H]12",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1uLQjgmmT8TmdDlvSLumcfs_Ezs7IGmMf&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4552,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "Bacteria isolated from cultures of larvae of molluscs Pecten maximus",
+      "plasmid": null,
+      "source": "Roseobacter gallaeciensis CECT 5719",
+      "subkingdom": "Negabacteria"
+    },
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4553,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "Bacteria isolated from cultures of larvae of molluscs Pecten maximus",
+      "plasmid": null,
+      "source": "Roseobacter sp. CECT 5718",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.07,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.07",
+      "id": 143845,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18557,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Vibrio anguillarum R82",
+        "name": "Vibrio anguillarum R82"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Membrane Protein"
+    },
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    },
+    {
+      "description": "",
+      "name": "Immunomodulation"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 16923,
+      "modificationType": {
+        "description": "cis-4-Hydroxy-D-proline",
+        "molarMass": 0.0,
+        "name": "cis-4-D-Hyp",
+        "pubchemCid": "440014",
+        "smiles": "O=C(O)[C@@H]1NC[C@H](O)C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Ie1awWsWQTGKPIi7l73VD7ZIWXN_dvZU&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_18557"
+}

@@ -1,0 +1,274 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Bai D",
+          "name": "Bai D"
+        },
+        {
+          "description": "Yu S",
+          "name": "Yu S"
+        },
+        {
+          "description": "",
+          "name": "Zhong S"
+        },
+        {
+          "description": "",
+          "name": "Zhao B"
+        },
+        {
+          "description": "",
+          "name": "Qiu S"
+        },
+        {
+          "description": "",
+          "name": "Chen J"
+        },
+        {
+          "description": "Lunagariya J",
+          "name": "Lunagariya J"
+        },
+        {
+          "description": "Liao X",
+          "name": "Liao X"
+        },
+        {
+          "description": "",
+          "name": "Xu S"
+        }
+      ],
+      "id": 23745,
+      "journal": {
+        "description": "International Journal of Molecular Sciences",
+        "name": "Int J Mol Sci"
+      },
+      "pages": "544",
+      "pubmed": {
+        "pubmedId": "28287429",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28287429"
+      },
+      "title": "d-Amino Acid Position Influences the Anticancer Activity of Galaxamide Analogs: An Apoptotic Mechanism Study.",
+      "volume": "18",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_20047",
+  "hemoliticCytotoxicActivities": [],
+  "id": 20047,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 6641,
+      "note": "",
+      "position1": 1,
+      "position2": 5,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Galaxamide [L3F]",
+  "noteReference": "<p>Induces apoptosis by disrupting the potential of mitochondrial membranes, producing ROS, and activating oxidative-stress-mediated signaling<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XLFXL",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7084577,
+      "lastUpdatedAt": "2026-09-05T05:06:49.463148",
+      "manuallyEdited": false,
+      "pubChemCid": "56953467",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/56953467",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](CC(C)C)N(C)C(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)N(C)C(=O)[C@H](Cc2ccccc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ydQfyGI6f1bdpnULzN7DvtayFoKnh8-n&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 5.85,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "5.85±0.13",
+      "id": 157552,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20047,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 13.03,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "13.03±0.33",
+      "id": 157553,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20047,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 6.85,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "6.85±0.26",
+      "id": 157554,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20047,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 9.76,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "9.76±0.18",
+      "id": 157555,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20047,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MDA-MB-435"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Mitochondrial membrane",
+      "name": "Mitochondrial membrane"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19106,
+      "modificationType": {
+        "description": "N-methyl-L-leucine",
+        "molarMass": 0.0,
+        "name": "Me-Leu",
+        "pubchemCid": "2777993",
+        "smiles": "[H][C@](CC(C)C)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1W6HzRJ8znUTN8qZ3YmwMusxGTEkm8RE6&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 19107,
+      "modificationType": {
+        "description": "N-methyl-L-leucine",
+        "molarMass": 0.0,
+        "name": "Me-Leu",
+        "pubchemCid": "2777993",
+        "smiles": "[H][C@](CC(C)C)(C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1W6HzRJ8znUTN8qZ3YmwMusxGTEkm8RE6&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_20047"
+}

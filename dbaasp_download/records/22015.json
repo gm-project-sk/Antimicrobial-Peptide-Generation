@@ -1,0 +1,231 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Youssef DTA",
+          "name": "Youssef DTA"
+        },
+        {
+          "description": "Alahdal AM",
+          "name": "Alahdal AM"
+        }
+      ],
+      "id": 26108,
+      "journal": {
+        "description": "MOLECULES",
+        "name": "Molecules"
+      },
+      "pages": "394",
+      "pubmed": {
+        "pubmedId": "29439550",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29439550"
+      },
+      "title": "Cytotoxic and Antimicrobial Compounds from the Marine-Derived Fungus, Penicillium Species",
+      "volume": "23",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_22015",
+  "hemoliticCytotoxicActivities": [],
+  "id": 22015,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 7815,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Penicillatide B, cyclo(Pro–2-OH–Phe)",
+  "noteReference": "<p>Active against S. aureus, V. anguillarum, C. albicans with 19, 20, 10 mm inhibition zones<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "px",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7088018,
+      "lastUpdatedAt": "2026-09-05T05:07:13.633034",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "O=C1N[C@@](O)(Cc2ccccc2)C(=O)N2CCC[C@H]12",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1u6VQ7sz0fTaAHx8nj1if6rXHvNcvnazr&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5433,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Penicillium sp.",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 6.40113,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "23",
+      "id": 173737,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22015,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human colon adenocarcinoma HCT 116"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 13.9155,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">=50",
+      "id": 173738,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22015,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 13.9155,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">=50",
+      "id": 173739,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 22015,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 20752,
+      "modificationType": {
+        "description": "2-Hydroxy-L-phenylalanine",
+        "molarMass": 0.0,
+        "name": "2-OH-Phe",
+        "pubchemCid": "21118764",
+        "smiles": "N[C@@](C(O)=O)(O)CC1=CC=CC=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1SO99hcpUHfcJwF7GZH8-DFd4RPW9rkI6&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_22015"
+}

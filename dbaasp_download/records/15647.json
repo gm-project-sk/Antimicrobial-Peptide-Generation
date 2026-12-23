@@ -1,0 +1,206 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Zheng BJ",
+          "name": "Zheng BJ"
+        },
+        {
+          "description": "",
+          "name": "et al."
+        }
+      ],
+      "id": 18407,
+      "journal": {
+        "description": "Antiviral Therapy",
+        "name": "Antivir Ther"
+      },
+      "pages": "393-403",
+      "pubmed": {
+        "pubmedId": "15918330",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/15918330"
+      },
+      "title": "Synthetic peptides outside the spike protein heptad repeat regions as potent inhibitors of SARS-associated coronavirus.",
+      "volume": "10",
+      "year": 2005
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_15647",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 14181,
+      "ionicStrength": "",
+      "note": "Not active up to 100 µg/ml",
+      "peptideId": 15647,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "Monkey kidney cells FRhK-4",
+        "name": "Monkey kidney cells FRhK-4"
+      },
+      "unit": null
+    }
+  ],
+  "id": 15647,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "SARS-CoV Sgp (890–909)[T894A]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "GIGVAQNVLYENQKQIANQF"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.08"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.32"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "6.14"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "19"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "28"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.14"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.29"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "14.16"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "80.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.75"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.92"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "GIGVAQNVLYENQKQIANQF",
+  "sequenceLength": 20,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7076574,
+      "lastUpdatedAt": "2026-09-05T05:05:53.85076",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)CN)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)O)[C@@H](C)CC)C(C)C)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1S3Vzc4CbDYtX0WpED5uhAKG0ZGJJmIFB&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "description": "IC90",
+        "name": "IC90"
+      },
+      "activityMeasureValue": "IC90",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">500",
+      "id": 120654,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of CPE in FRhK-4 cells",
+      "peptideId": 15647,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "SARS-CoV",
+        "name": "SARS-CoV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 12834,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "P59594",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P59594"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15647"
+}

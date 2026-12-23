@@ -1,0 +1,227 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Li HY"
+        },
+        {
+          "description": "",
+          "name": "Zawahir Z"
+        },
+        {
+          "description": "",
+          "name": "Song LD"
+        },
+        {
+          "description": "",
+          "name": "Long YQ"
+        },
+        {
+          "description": "",
+          "name": "Neamati N"
+        }
+      ],
+      "id": 7065,
+      "journal": {
+        "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+        "name": "J Med Chem"
+      },
+      "pages": "4477-4486",
+      "pubmed": {
+        "pubmedId": "16854053",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/16854053"
+      },
+      "title": "Sequence-based design and discovery of peptide inhibitors of HIV-1 integrase: insight into the binding mode of the enzyme.",
+      "volume": "49",
+      "year": 2006
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_6272",
+  "hemoliticCytotoxicActivities": [],
+  "id": 6272,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "ACWWAG"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.94"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.65"
+    },
+    {
+      "name": "Net Charge",
+      "value": "1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "8.91"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "9"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "78"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.44"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.48"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "24.73"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "150.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "2.31"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.94"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "ACWWAG",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7058893,
+      "lastUpdatedAt": "2026-09-05T05:03:53.198804",
+      "manuallyEdited": false,
+      "pubChemCid": "16074157",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/16074157",
+      "smiles": "C[C@H](N)C(=O)N[C@@H](CS)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](C)C(=O)NCC(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1dVHwPevuhrjB-MmYu7gSnSfuQS6qXQq1&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 69.183,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 IN 3'EP"
+      },
+      "activityMeasureValue": "IC50 IN 3'EP",
+      "cfu": null,
+      "cfuGroup": null,
+      "concentration": ">100",
+      "id": 44561,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of integrase activity (3' end processing).",
+      "peptideId": 6272,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 41.5098,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 IN ST"
+      },
+      "activityMeasureValue": "IC50 IN ST",
+      "cfu": null,
+      "cfuGroup": null,
+      "concentration": "60",
+      "id": 44562,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of integrase activity (strand transfer).",
+      "peptideId": 6272,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "HIV-1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus Integrase"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_6272"
+}

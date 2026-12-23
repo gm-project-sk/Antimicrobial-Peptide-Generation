@@ -1,0 +1,471 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "(2R,3S)-3-hydroxy-2,11-dimethyltetradecanoic acid",
+    "molarMass": 0.0,
+    "name": "3-OH-2,11-Me-C14",
+    "smiles": "CCCC(C)CCCCCCC[C@H](O)[C@@H](C)C(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1KM9YXcvyCX9iEduOZs5eABxa0REr06L6&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "MacIntyre LW",
+          "name": "MacIntyre LW"
+        },
+        {
+          "description": "Marchbank DH",
+          "name": "Marchbank DH"
+        },
+        {
+          "description": "Correa H",
+          "name": "Correa H"
+        },
+        {
+          "description": "Kerr RG",
+          "name": "Kerr RG"
+        }
+      ],
+      "id": 25061,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "2768-2772",
+      "pubmed": {
+        "pubmedId": "30525612",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30525612"
+      },
+      "title": "Fusaristatin C, a Cyclic Lipodepsipeptide from Pithomyces sp. RKDO 1698.",
+      "volume": "81",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_21146",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 93.1806,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureForLysisValue": "IC50",
+      "concentration": "180",
+      "id": 20237,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Vero cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 21146,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 7236,
+      "note": "0 - N terminal fatty acid",
+      "position1": 0,
+      "position2": 3,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "(2R,3S)-3-hydroxy-2,11-dimethyltetradecanoic acid",
+    "molarMass": 0.0,
+    "name": "3-OH-2,11-Me-C14",
+    "smiles": "CCCC(C)CCCCCCC[C@H](O)[C@@H](C)C(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1KM9YXcvyCX9iEduOZs5eABxa0REr06L6&sz=w1000"
+  },
+  "name": "Fusaristatin C",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXS",
+  "sequenceLength": 3,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086482,
+      "lastUpdatedAt": "2026-09-05T05:07:02.941809",
+      "manuallyEdited": false,
+      "pubChemCid": "155511073",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/155511073",
+      "smiles": "C=C1NC(=O)[C@H](C)[C@H](CCCCCCCC(C)CCC)OC(=O)[C@H](CO)NC(=O)CCNC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=12maJe5eCeytbQPcoILcbbaktHDUXqpzg&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5088,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Pithomyces sp.",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 166774,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA; Not active up to 265 µM",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33591"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 166775,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 265 µM",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus warneri ATCC 17917",
+        "name": "Staphylococcus warneri ATCC 17917"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 166776,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "VRE; Not active up to 265 µM",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Enterococcus faecium EF379",
+        "name": "Enterococcus faecium EF379"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 166777,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 265 µM",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Pseudomonas aeruginosa ATCC 14210",
+        "name": "Pseudomonas aeruginosa ATCC 14210"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 166778,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 265 µM",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Proteus vulgaris ATCC 12454",
+        "name": "Proteus vulgaris ATCC 12454"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 166779,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "Not active up to 265 µM",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 166780,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 265 µM",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida albicans ATCC 14035",
+        "name": "Candida albicans ATCC 14035"
+      },
+      "unit": null
+    },
+    {
+      "activity": 54.87302,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "106",
+      "id": 166781,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 51.24933,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "99",
+      "id": 166782,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MDA-MB-231"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 24.84816,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "48",
+      "id": 166783,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21146,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human colon adenocarcinoma HCT 116"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Unknown",
+      "name": "Unknown"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19756,
+      "modificationType": {
+        "description": "2,3-didehydroalanine, 2-aminoprop-2-enoic acid",
+        "molarMass": 0.0,
+        "name": "DHA",
+        "pubchemCid": "123991",
+        "smiles": "NC(C(O)=O)=C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Sd8u1SNGgFlG1dIEW8mYVFh3gVc1s24m&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 19757,
+      "modificationType": {
+        "description": "beta-Alanine, 3-Aminopropanoic acid",
+        "molarMass": 0.0,
+        "name": "βALA",
+        "pubchemCid": "239",
+        "smiles": "NCCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1OxI_4rcJXxxoFFYtEhekEfwzS1bVVc3f&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_21146"
+}

@@ -1,0 +1,278 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wang J"
+        },
+        {
+          "description": "",
+          "name": "Zhang L"
+        },
+        {
+          "description": "Teng K",
+          "name": "Teng K"
+        },
+        {
+          "description": "",
+          "name": "Sun S"
+        },
+        {
+          "description": "",
+          "name": "Sun Z"
+        },
+        {
+          "description": "",
+          "name": "Zhong J"
+        }
+      ],
+      "id": 25222,
+      "journal": {
+        "description": "APPLIED AND ENVIRONMENTAL MICROBIOLOGY",
+        "name": "Appl Environ Microbiol"
+      },
+      "pages": "2633-2643",
+      "pubmed": {
+        "pubmedId": "24532070",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/24532070"
+      },
+      "title": "Cerecidins, novel lantibiotics from Bacillus cereus with potent antimicrobial activity.",
+      "volume": "80",
+      "year": 2014
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_21275",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21275,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Methyl lanthionine",
+        "id": 5,
+        "intraChainBondTypeId": 0,
+        "name": "MeLAN"
+      },
+      "id": 7334,
+      "note": "",
+      "position1": 1,
+      "position2": 5,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Lanthionine",
+        "id": 3,
+        "intraChainBondTypeId": 0,
+        "name": "LAN"
+      },
+      "id": 7335,
+      "note": "",
+      "position1": 15,
+      "position2": 19,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cerecidin A7 [Dhb13A]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "TXPLCVGVIIGIAASIKICK",
+  "sequenceLength": 20,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086730,
+      "lastUpdatedAt": "2026-09-05T05:07:04.5643",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "C/C=C1\\NC(=O)[C@@H](N)C(C)SC[C@@H](C(=O)N[C@H](C(=O)NCC(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@H]2CSC[C@@H](C(=O)N[C@@H](CCCCN)C(=O)O)NC(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H](CCCCN)NC(=O)[C@H]([C@@H](C)CC)NC2=O)[C@@H](C)CC)[C@@H](C)CC)[C@@H](C)CC)C(C)C)C(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H]2CCCN2C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=12Xf2Ni49P8RoHXd_pgCP6XT62ZChEL5o&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.03125,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.03125",
+      "id": 167813,
+      "ionicStrength": "",
+      "medium": {
+        "description": "16 g/liter trypton, 10 g/liter yeast extract, 5 g/liter NaCl, pH 7.4",
+        "name": "2xty"
+      },
+      "note": "",
+      "peptideId": 21275,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Micrococcus flavus NCIB 8166",
+        "name": "Micrococcus flavus NCIB 8166"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.3125,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": " 0.3125",
+      "id": 167814,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 21275,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Bacillus cereus AS1.352",
+        "name": "Bacillus cereus AS1.352"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.625,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.625",
+      "id": 167815,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "",
+      "peptideId": 21275,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Enterococcus faecalis V583"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.5,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.5",
+      "id": 167816,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "MDA S. aureus 1-1",
+      "peptideId": 21275,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "T",
+      "id": 19926,
+      "modificationType": {
+        "description": "2,3-didehydrobutyric acid, (2Z)-2-Amino-2-butenoic acid",
+        "molarMass": 0.0,
+        "name": "DHB",
+        "pubchemCid": "6449989",
+        "smiles": "N/C(C(O)=O)=C\\C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_mvwqiS3d1baAQIYUG9T52V3Gu2dXhKM&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_21275"
+}

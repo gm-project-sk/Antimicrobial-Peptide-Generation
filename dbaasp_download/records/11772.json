@@ -1,0 +1,426 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Rishi P",
+          "name": "Rishi P"
+        },
+        {
+          "description": "Vij S",
+          "name": "Vij S"
+        },
+        {
+          "description": "",
+          "name": "Maurya IK"
+        },
+        {
+          "description": "Kaur UJ",
+          "name": "Kaur UJ"
+        },
+        {
+          "description": "Bharati S",
+          "name": "Bharati S"
+        },
+        {
+          "description": "Tewari R",
+          "name": "Tewari R"
+        }
+      ],
+      "id": 13774,
+      "journal": {
+        "description": "Microbial Pathogenesis",
+        "name": "Microb Pathog"
+      },
+      "pages": "11-20",
+      "pubmed": {
+        "pubmedId": "30118800",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30118800"
+      },
+      "title": "Peptides as adjuvants for ampicillin and oxacillin against methicillin-resistant Staphylococcus aureus (MRSA).",
+      "volume": "124",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_11772",
+  "hemoliticCytotoxicActivities": [],
+  "id": 11772,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KLAMSMSFNFVFYFMVNFDD"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.64"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.64"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.73"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "14"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "75"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.49"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.32"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "836.03"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "100.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.44"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.02"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KLAMSMSFNFVFYFMVNFDD",
+  "sequenceLength": 20,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7069545,
+      "lastUpdatedAt": "2026-09-05T05:05:04.2191",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CSCC[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](CO)C(=O)N[C@@H](CCSC)C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCSC)C(=O)N[C@H](C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)O)C(C)C)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1bXFlnkMq5cbuwKgUG_yRQC14o7dFGxyI&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Ampicillin",
+      "antibioticPeptideActivity": "0.125",
+      "fici": "0.25",
+      "id": 726,
+      "peptideActivity": "307",
+      "peptideAntibioticActivity": "38",
+      "peptideId": 11772,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Staphylococcus aureus ATCC 9144"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Oxacillin",
+      "antibioticPeptideActivity": "0.125",
+      "fici": "0.25",
+      "id": 727,
+      "peptideActivity": "307",
+      "peptideAntibioticActivity": "38",
+      "peptideId": 11772,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Staphylococcus aureus ATCC 9144"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "8",
+      "antibioticId": null,
+      "antibioticName": "Ampicillin",
+      "antibioticPeptideActivity": "4",
+      "fici": "0.625",
+      "id": 728,
+      "peptideActivity": "38",
+      "peptideAntibioticActivity": "5",
+      "peptideId": 11772,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Staphylococcus aureus E4049",
+        "name": "Staphylococcus aureus E4049"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1",
+      "antibioticId": null,
+      "antibioticName": "Oxacillin",
+      "antibioticPeptideActivity": "0.5",
+      "fici": "1.0",
+      "id": 729,
+      "peptideActivity": "38",
+      "peptideAntibioticActivity": "19",
+      "peptideId": 11772,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Staphylococcus aureus E4049",
+        "name": "Staphylococcus aureus E4049"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "16",
+      "antibioticId": null,
+      "antibioticName": "Ampicillin",
+      "antibioticPeptideActivity": "8",
+      "fici": "0.625",
+      "id": 730,
+      "peptideActivity": "307",
+      "peptideAntibioticActivity": "38",
+      "peptideId": 11772,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Staphylococcus aureus 5118",
+        "name": "Staphylococcus aureus 5118"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "4",
+      "antibioticId": null,
+      "antibioticName": "Oxacillin",
+      "antibioticPeptideActivity": "2",
+      "fici": "0.625",
+      "id": 731,
+      "peptideActivity": "307",
+      "peptideAntibioticActivity": "38",
+      "peptideId": 11772,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Staphylococcus aureus 5118",
+        "name": "Staphylococcus aureus 5118"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 307.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "307",
+      "id": 90113,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 11772,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus ATCC 9144"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 307.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "307",
+      "id": 90114,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA clinical isolate 5118",
+      "peptideId": 11772,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus 5118",
+        "name": "Staphylococcus aureus 5118"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 38.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "38",
+      "id": 90115,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Clinical isolate",
+      "peptideId": 11772,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus E4049",
+        "name": "Staphylococcus aureus E4049"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 614.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "614",
+      "id": 90116,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA clinical isolates 3968, 3412, 5252, 5226",
+      "peptideId": 11772,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus 3968",
+        "name": "Staphylococcus aureus 3968"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_11772"
+}

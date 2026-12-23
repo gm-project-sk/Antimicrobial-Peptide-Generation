@@ -1,0 +1,407 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Shirley DJ",
+          "name": "Shirley DJ"
+        },
+        {
+          "description": "Chrom CL",
+          "name": "Chrom CL"
+        },
+        {
+          "description": "Richards EA",
+          "name": "Richards EA"
+        },
+        {
+          "description": "Carone BR",
+          "name": "Carone BR"
+        },
+        {
+          "description": "",
+          "name": "Caputo GA"
+        }
+      ],
+      "id": 14530,
+      "journal": {
+        "description": "Peptide science (Hoboken, N.J.)",
+        "name": "Pept Sci (Hoboken)"
+      },
+      "pages": "e24074",
+      "pubmed": {
+        "pubmedId": "30637367",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30637367"
+      },
+      "title": "Antimicrobial activity of a porphyrin binding peptide.",
+      "volume": "110",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_12366",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 32.07735,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "0% Hemolysis",
+      "concentration": "15",
+      "id": 10894,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 12366,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Sheep erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 12366,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXLIXVWAXGFXXAXXLFXGIG",
+  "sequenceLength": 22,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7070650,
+      "lastUpdatedAt": "2026-09-05T05:05:12.04747",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)CNC(=O)[C@H](CN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CN)NC(=O)[C@H](CN)NC(=O)[C@H](C)NC(=O)[C@H](CN)NC(=O)[C@H](CN)NC(=O)[C@H](Cc1ccccc1)NC(=O)CNC(=O)[C@H](CN)NC(=O)[C@H](C)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H](NC(=O)[C@H](CN)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CN)NC(=O)[C@@H](N)CN)[C@@H](C)CC)C(C)C)C(=O)NCC(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xzz5MamOkvpDiBR0QqeTYyf1SiPGSH9m&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 32.07735,
+      "activityMeasureGroup": {
+        "name": "0-10% Cytotoxicity"
+      },
+      "activityMeasureValue": "8% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "15",
+      "id": 94680,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 12366,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.0203614,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "1.88",
+      "id": 94773,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 12366,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli D31"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 8.019338,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "3.75",
+      "id": 94774,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 12366,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 10145"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 32.07735,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": "15",
+      "id": 94775,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 12366,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 700603"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 32.07735,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5",
+      "cfuGroup": {
+        "name": "1E4 - 1E5"
+      },
+      "concentration": ">15",
+      "id": 94776,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 12366,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 27660",
+        "name": "Staphylococcus aureus ATCC 27660"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 10515,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 10516,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 10517,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 10518,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    },
+    {
+      "beforeModification": "",
+      "id": 10519,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 12
+    },
+    {
+      "beforeModification": "",
+      "id": 10520,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 13
+    },
+    {
+      "beforeModification": "",
+      "id": 10521,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 15
+    },
+    {
+      "beforeModification": "",
+      "id": 10522,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 16
+    },
+    {
+      "beforeModification": "",
+      "id": 10523,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 19
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_12366"
+}

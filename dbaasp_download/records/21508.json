@@ -1,0 +1,276 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "2,3-epoxydecanoic acid",
+    "molarMass": 0.0,
+    "name": "Epd",
+    "pubchemCid": "10313434",
+    "smiles": "CCCCCCCC1C(O1)C(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FK6B_rij-tNBSZ1pGZsfRBQqtJ_n6j4C&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Yoshida M",
+          "name": "Kitani S"
+        },
+        {
+          "description": "",
+          "name": "Yoshida M"
+        },
+        {
+          "description": "Boonlucksanawong O",
+          "name": "Boonlucksanawong O"
+        },
+        {
+          "description": "Panbangred W",
+          "name": "Panbangred W"
+        },
+        {
+          "description": "Anuegoonpipat A",
+          "name": "Anuegoonpipat A"
+        },
+        {
+          "description": "Kurosu T",
+          "name": "Kurosu T"
+        },
+        {
+          "description": "Ikuta K",
+          "name": "Ikuta K"
+        },
+        {
+          "description": "Igarashi Y",
+          "name": "Igarashi Y"
+        },
+        {
+          "description": "Nihira T",
+          "name": "Nihira T"
+        }
+      ],
+      "id": 25524,
+      "journal": {
+        "description": "JOURNAL OF ANTIBIOTICS",
+        "name": "J Antibiot (Tokyo)"
+      },
+      "pages": "662-666",
+      "pubmed": {
+        "pubmedId": "29567952",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29567952"
+      },
+      "title": "Cystargamide B, a cyclic lipodepsipeptide with protease inhibitory activity from Streptomyces sp.",
+      "volume": "71",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_21508",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21508,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 7460,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "2,3-epoxydecanoic acid",
+    "molarMass": 0.0,
+    "name": "Epd",
+    "pubchemCid": "10313434",
+    "smiles": "CCCCCCCC1C(O1)C(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1FK6B_rij-tNBSZ1pGZsfRBQqtJ_n6j4C&sz=w1000"
+  },
+  "name": "Cystargamide B",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "TFEXxG",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7087086,
+      "lastUpdatedAt": "2026-09-05T05:07:07.237458",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCC1OC1C(=O)N[C@@H]1C(=O)N[C@@H](Cc2ccccc2)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc2c[nH]c3ccc(O)cc23)C(=O)N[C@H](c2ccc(O)cc2)C(=O)NCC(=O)O[C@@H]1C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1GH4FPqd0SfH2q9H1Iyg4lf2P3Gor86bA&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5270,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptomyces sp.",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 200.0,
+      "activityMeasureGroup": {
+        "name": "60-70% Inhibition"
+      },
+      "activityMeasureValue": "67% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "200",
+      "id": 169638,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "inhibition of protease of NS2B/NS3",
+      "peptideId": 21508,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Dengue virus-2",
+        "name": "DENV-2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "40-50% Inhibition"
+      },
+      "activityMeasureValue": "44% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 169639,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "inhibition of protease of NS2B/NS3",
+      "peptideId": 21508,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Dengue virus-2",
+        "name": "DENV-2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 131.4,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50 PR"
+      },
+      "activityMeasureValue": "IC50 PR ",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "131.4",
+      "id": 169640,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21508,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Dengue virus-2",
+        "name": "DENV-2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus Protease"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 20205,
+      "modificationType": {
+        "description": "5-Hydroxytryptophan",
+        "molarMass": 0.0,
+        "name": "5-OH-Trp",
+        "pubchemCid": "439280",
+        "smiles": "N[C@@](C(O)=O)([H])CC1=CNC2=C1C=C(O)C=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1qa9Cy0SHO2j4qJRGOzdEbgx8edYtJkoB&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 20206,
+      "modificationType": {
+        "description": "D-4-hydroxy-phenylglycine",
+        "molarMass": 0.0,
+        "name": "D-4-OH-Phg",
+        "pubchemCid": "89853",
+        "smiles": "N[C@@](C1=CC=C(O)C=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1iMN_y_nIyNDyV6iVLOY5wPHb3ItTIYEb&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_21508"
+}

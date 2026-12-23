@@ -1,0 +1,984 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "Minimum Biofilm Inhibitory Concentration",
+        "name": "MBIC"
+      },
+      "activityMeasureValue": "MBIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "128",
+      "id": 158,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "TSB with glucos",
+      "peptideId": 13869,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "Minimum Biofilm Inhibitory Concentration",
+        "name": "MBIC"
+      },
+      "activityMeasureValue": "MBIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 159,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "TSB with glucos",
+      "peptideId": 13869,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "10-20% Inhibition"
+      },
+      "activityMeasureValue": "10% Inhibition",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 160,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "TSB with glucos; inhibition of biofilm formation",
+      "peptideId": 13869,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Zhong C",
+          "name": "Zhong C"
+        },
+        {
+          "description": "",
+          "name": "Liu T"
+        },
+        {
+          "description": "Gou S",
+          "name": "Gou S"
+        },
+        {
+          "description": "",
+          "name": "He Y"
+        },
+        {
+          "description": "Zhu N",
+          "name": "Zhu N"
+        },
+        {
+          "description": "",
+          "name": "Zhu Y"
+        },
+        {
+          "description": "",
+          "name": "Wang L"
+        },
+        {
+          "description": "",
+          "name": "Liu H"
+        },
+        {
+          "description": "",
+          "name": "Zhang Y"
+        },
+        {
+          "description": "Yao J",
+          "name": "Yao J"
+        },
+        {
+          "description": "Ni J",
+          "name": "Ni J"
+        }
+      ],
+      "id": 16318,
+      "journal": {
+        "description": "European Journal of Medicinal Chemistry",
+        "name": "Eur J Med Chem"
+      },
+      "pages": "111636",
+      "pubmed": {
+        "pubmedId": "31466017",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31466017"
+      },
+      "title": "Design and synthesis of new N-terminal fatty acid modified-antimicrobial peptide analogues with potent in vitro biological activity.",
+      "volume": "182",
+      "year": 2019
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "description": "",
+    "name": "Multimer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_13869",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 4.61312,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": ">256",
+      "id": 12546,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 13869,
+  "interchainBonds": [
+    {
+      "chain1": 1,
+      "chain2": 1,
+      "chain3": null,
+      "chain4": null,
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "id": 230,
+      "note": "",
+      "participatingInCycle": "no",
+      "type": {
+        "description": "Bond linked with Triazolic bridge",
+        "id": 23425,
+        "name": "TRZB"
+      }
+    }
+  ],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [
+    {
+      "CTerminus": {
+        "description": "Amide, NH2",
+        "molarMass": 0.0,
+        "name": "AMD",
+        "smiles": "N[*]",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+      },
+      "NTerminus": {
+        "description": "Caproic acid, Hexanoic acid",
+        "molarMass": 0.0,
+        "name": "C6",
+        "pubchemCid": "8892",
+        "smiles": "CCCCCC(=O)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ljA4GQZStZBPKz6G4DiHdfD1EMFK04kn&sz=w1000"
+      },
+      "antibiofilmActivities": [],
+      "articles": [
+        {
+          "additional": "",
+          "authors": [
+            {
+              "description": "Zhong C",
+              "name": "Zhong C"
+            },
+            {
+              "description": "",
+              "name": "Liu T"
+            },
+            {
+              "description": "Gou S",
+              "name": "Gou S"
+            },
+            {
+              "description": "",
+              "name": "He Y"
+            },
+            {
+              "description": "Zhu N",
+              "name": "Zhu N"
+            },
+            {
+              "description": "",
+              "name": "Zhu Y"
+            },
+            {
+              "description": "",
+              "name": "Wang L"
+            },
+            {
+              "description": "",
+              "name": "Liu H"
+            },
+            {
+              "description": "",
+              "name": "Zhang Y"
+            },
+            {
+              "description": "Yao J",
+              "name": "Yao J"
+            },
+            {
+              "description": "Ni J",
+              "name": "Ni J"
+            }
+          ],
+          "id": 16313,
+          "journal": {
+            "description": "European Journal of Medicinal Chemistry",
+            "name": "Eur J Med Chem"
+          },
+          "pages": "111636",
+          "pubmed": {
+            "pubmedId": "31466017",
+            "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31466017"
+          },
+          "title": "Design and synthesis of new N-terminal fatty acid modified-antimicrobial peptide analogues with potent in vitro biological activity.",
+          "volume": "182",
+          "year": 2019
+        }
+      ],
+      "cTerminus": {
+        "description": "Amide, NH2",
+        "molarMass": 0.0,
+        "name": "AMD",
+        "smiles": "N[*]",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+      },
+      "complexity": {
+        "name": "Monomer"
+      },
+      "coordinationBonds": [],
+      "dbaaspId": "DBAASPS_13863",
+      "hemoliticCytotoxicActivities": [],
+      "id": 13863,
+      "interchainBonds": [],
+      "intrachainBonds": [],
+      "majorName": "",
+      "monomers": [],
+      "nTerminus": {
+        "description": "Caproic acid, Hexanoic acid",
+        "molarMass": 0.0,
+        "name": "C6",
+        "pubchemCid": "8892",
+        "smiles": "CCCCCC(=O)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ljA4GQZStZBPKz6G4DiHdfD1EMFK04kn&sz=w1000"
+      },
+      "name": "Pra-Anoplin [K5,8k]",
+      "noteReference": "<p>This peptide is a part of Dimer</p>",
+      "opms": [],
+      "pdbs": [],
+      "physicoChemicalProperties": null,
+      "pubChem": null,
+      "sequence": "XGLLkRIkTLL",
+      "sequenceLength": 11,
+      "smiles": [
+        {
+          "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+          "id": 7073403,
+          "lastUpdatedAt": "2026-09-05T05:05:31.295168",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C#CC[C@H](NC(=O)CCCCC)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](CCCCN)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)[C@@H](C)O)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1IEclwRwOu8xaCkRkTDVI8E1rdJkbSsMu&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+          "id": 7073404,
+          "lastUpdatedAt": "2026-09-05T05:05:31.298163",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "C#CC[C@H](NC(=O)CCCCC)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](CCCCN)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)[C@@H](C)O)[C@@H](C)CC",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1-LafTN-717dfVifgsMD1cHUhcO6tonLj&sz=w1000"
+        }
+      ],
+      "sourceGenes": [],
+      "structureModel": null,
+      "synergies": [],
+      "synthesisType": {
+        "name": "Synthetic"
+      },
+      "targetActivities": [],
+      "targetGroups": [],
+      "targetObjects": [],
+      "uniprots": [
+        {
+          "description": "",
+          "id": 11559,
+          "proPeptide": {
+            "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+            "name": "Peptide"
+          },
+          "uniprotId": "P0C005",
+          "uniprotUrl": "http://www.uniprot.org/uniprot/P0C005"
+        }
+      ],
+      "unusualAminoAcids": [
+        {
+          "beforeModification": "",
+          "id": 12166,
+          "modificationType": {
+            "description": "L-Propargylglycine",
+            "molarMass": 0.0,
+            "name": "Pra",
+            "pubchemCid": "168091",
+            "smiles": "N[C@@H](CC#C)C(O)=O",
+            "smilesImageUrl": "https://drive.google.com/thumbnail?id=1icq3D78q2TjVp-KUnOR10ZGn1G4AWIXk&sz=w1000"
+          },
+          "note": "",
+          "position": 1
+        }
+      ],
+      "url": "https://dbaasp.org/peptide-card?id=DBAASPS_13863"
+    },
+    {
+      "CTerminus": {
+        "description": "Amide, NH2",
+        "molarMass": 0.0,
+        "name": "AMD",
+        "smiles": "N[*]",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+      },
+      "NTerminus": {
+        "description": "Acetyl group",
+        "molarMass": 0.0,
+        "name": "ACT",
+        "smiles": "CC([*])=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+      },
+      "antibiofilmActivities": [],
+      "articles": [
+        {
+          "additional": "",
+          "authors": [
+            {
+              "description": "Zhong C",
+              "name": "Zhong C"
+            },
+            {
+              "description": "",
+              "name": "Liu T"
+            },
+            {
+              "description": "Gou S",
+              "name": "Gou S"
+            },
+            {
+              "description": "",
+              "name": "He Y"
+            },
+            {
+              "description": "Zhu N",
+              "name": "Zhu N"
+            },
+            {
+              "description": "",
+              "name": "Zhu Y"
+            },
+            {
+              "description": "",
+              "name": "Wang L"
+            },
+            {
+              "description": "",
+              "name": "Liu H"
+            },
+            {
+              "description": "",
+              "name": "Zhang Y"
+            },
+            {
+              "description": "Yao J",
+              "name": "Yao J"
+            },
+            {
+              "description": "Ni J",
+              "name": "Ni J"
+            }
+          ],
+          "id": 16309,
+          "journal": {
+            "description": "European Journal of Medicinal Chemistry",
+            "name": "Eur J Med Chem"
+          },
+          "pages": "111636",
+          "pubmed": {
+            "pubmedId": "31466017",
+            "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31466017"
+          },
+          "title": "Design and synthesis of new N-terminal fatty acid modified-antimicrobial peptide analogues with potent in vitro biological activity.",
+          "volume": "182",
+          "year": 2019
+        }
+      ],
+      "cTerminus": {
+        "description": "Amide, NH2",
+        "molarMass": 0.0,
+        "name": "AMD",
+        "smiles": "N[*]",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+      },
+      "complexity": {
+        "name": "Monomer"
+      },
+      "coordinationBonds": [],
+      "dbaaspId": "DBAASPS_13867",
+      "hemoliticCytotoxicActivities": [],
+      "id": 13867,
+      "interchainBonds": [],
+      "intrachainBonds": [],
+      "majorName": "",
+      "monomers": [],
+      "nTerminus": {
+        "description": "Acetyl group",
+        "molarMass": 0.0,
+        "name": "ACT",
+        "smiles": "CC([*])=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+      },
+      "name": "Lys(N3)-Anoplin [K5,8k]",
+      "noteReference": "<p>This peptide is a part of Dimer</p>",
+      "opms": [],
+      "pdbs": [],
+      "physicoChemicalProperties": null,
+      "pubChem": null,
+      "sequence": "XGGLLkRIkTLL",
+      "sequenceLength": 12,
+      "smiles": [
+        {
+          "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+          "id": 7073411,
+          "lastUpdatedAt": "2026-09-05T05:05:31.347142",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)CNC(=O)[C@H](CCCCNN=[N+]=[N-])NC(C)=O)C(=O)N[C@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)[C@@H](C)O",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=1xMqKKy9k3lUu8yPb-f4kfW6tLZrvKlhZ&sz=w1000"
+        },
+        {
+          "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+          "id": 7073412,
+          "lastUpdatedAt": "2026-09-05T05:05:31.350252",
+          "manuallyEdited": false,
+          "pubChemCid": null,
+          "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+          "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)CNC(=O)[C@H](CCCCNN=[N+]=[N-])NC(C)=O)C(=O)N[C@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)[C@@H](C)O",
+          "smilesImageUrl": "https://drive.google.com/thumbnail?id=15a8M126Az5TJwCZtLtSebLGVc1CwmDyz&sz=w1000"
+        }
+      ],
+      "sourceGenes": [],
+      "structureModel": null,
+      "synergies": [],
+      "synthesisType": {
+        "name": "Synthetic"
+      },
+      "targetActivities": [],
+      "targetGroups": [],
+      "targetObjects": [],
+      "uniprots": [
+        {
+          "description": "",
+          "id": 11564,
+          "proPeptide": {
+            "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+            "name": "Peptide"
+          },
+          "uniprotId": "P0C005",
+          "uniprotUrl": "http://www.uniprot.org/uniprot/P0C005"
+        }
+      ],
+      "unusualAminoAcids": [
+        {
+          "beforeModification": "",
+          "id": 12170,
+          "modificationType": {
+            "description": "6N-L-Azidolysine",
+            "molarMass": 0.0,
+            "name": "Lys(N3)",
+            "pubchemCid": "87134231",
+            "smiles": "N[C@@H](CCCCNN=[N+]=[N-])C(O)=O",
+            "smilesImageUrl": "https://drive.google.com/thumbnail?id=1KCIdiLEjUdMEjTyg1Lqqn6CaVQVoeZlo&sz=w1000"
+          },
+          "note": "",
+          "position": 1
+        }
+      ],
+      "url": "https://dbaasp.org/peptide-card?id=DBAASPS_13867"
+    }
+  ],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p>Retained its antimicrobial activity against E. coli ATCC 25922 at 2000 µg/ml Trypsin and at 2 µg/ml Chymotrypsin<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "",
+  "sequenceLength": 0,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7073415,
+      "lastUpdatedAt": "2026-09-05T05:05:31.373284",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCC(=O)N[C@@H](Cc1cn(NCCCC[C@H](NC(C)=O)C(=O)NCC(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](CCCCN)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)[C@@H](C)O)[C@@H](C)CC)nn1)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](CCCCN)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)[C@@H](C)O)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_GQkiGmiXoLanwGp3g8DJLrKEpiZDkxN&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7073416,
+      "lastUpdatedAt": "2026-09-05T05:05:31.37656",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCC(=O)N[C@@H](Cc1cn(NCCCC[C@H](NC(C)=O)C(=O)NCC(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](CCCCN)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)[C@@H](C)O)[C@@H](C)CC)nn1)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](CCCCN)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H](C(=O)N[C@H](CCCCN)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O)[C@@H](C)O)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jsjlnuF11ZN5_Mpvx1HfL1PXzIDRQJBw&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.14416,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 108313,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Also in 10% serum",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.14416,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 108325,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ML-35"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.14416,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 108336,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.28832,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 108348,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 700603"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.15328,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "64",
+      "id": 108359,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Also with 4.5 mM KCl and 1 mM MgCl2",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1.15328,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "64",
+      "id": 108371,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus 936"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.07208,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 108382,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis ATCC 23857"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.57664,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 108394,
+      "ionicStrength": "150",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.28832,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 108395,
+      "ionicStrength": "4.5/1",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "KCl/MgCl2",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.07208,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 108396,
+      "ionicStrength": "0.004",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "FeCl3",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.30656,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "128",
+      "id": 108409,
+      "ionicStrength": "150",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.57664,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 108410,
+      "ionicStrength": "0.004",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13869,
+      "ph": "",
+      "reference": "1",
+      "saltType": "FeCl3",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    },
+    {
+      "name": "DNA / RNA"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_13869"
+}

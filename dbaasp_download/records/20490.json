@@ -1,0 +1,294 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "19.59",
+      "id": 453,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "TSB with glucose; MRSA",
+      "peptideId": 20490,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Haney EF"
+        },
+        {
+          "description": "Barbosa SC",
+          "name": "Barbosa SC"
+        },
+        {
+          "description": "Baquir B",
+          "name": "Baquir B"
+        },
+        {
+          "description": "Hancock REW",
+          "name": "Hancock REW"
+        }
+      ],
+      "id": 24241,
+      "journal": {
+        "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+        "name": "J Med Chem"
+      },
+      "pages": "10294-10304",
+      "pubmed": {
+        "pubmedId": "31664827",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/31664827"
+      },
+      "title": "Influence of Non-natural Cationic Amino Acids on the Biological Activity Profile of Innate Defense Regulator Peptides.",
+      "volume": "62",
+      "year": 2019
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_20490",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 50.8228,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "7% Cytotoxicity",
+      "concentration": "40",
+      "id": 19512,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 20490,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human PBMC"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 20490,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "1018-Dpr 5",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "VXLIVXVXIWXX",
+  "sequenceLength": 12,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7085374,
+      "lastUpdatedAt": "2026-09-05T05:06:54.981618",
+      "manuallyEdited": false,
+      "pubChemCid": "155554900",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/155554900",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CN)NC(=O)[C@@H](NC(=O)[C@H](CN)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CN)NC(=O)[C@@H](N)C(C)C)[C@@H](C)CC)C(C)C)C(C)C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CN)C(=O)N[C@@H](CN)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1sln4eSV71uv7IE1s4FjckdRwGa6G0-3g&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 10.16456,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 160174,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 20490,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 81.31648,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">64",
+      "id": 160175,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "TSB with glucose; MRSA",
+      "peptideId": 20490,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19165,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 19166,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 19167,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 19168,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    },
+    {
+      "beforeModification": "",
+      "id": 19169,
+      "modificationType": {
+        "description": "(S)-2,3-diaminopropionic acid",
+        "molarMass": 0.0,
+        "name": "DAP",
+        "pubchemCid": "97328",
+        "smiles": "N[C@](CN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13ogEzpNJPF9VRuPAzlk8POpEUn01B9Bs&sz=w1000"
+      },
+      "note": "",
+      "position": 12
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_20490"
+}

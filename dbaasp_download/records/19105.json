@@ -1,0 +1,414 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Fredenhagen A",
+          "name": "Fredenhagen A"
+        },
+        {
+          "description": "Fendrich G",
+          "name": "Fendrich G"
+        },
+        {
+          "description": "Märki F",
+          "name": "Märki F"
+        },
+        {
+          "description": "Märki W",
+          "name": "Märki W"
+        },
+        {
+          "description": "Gruner J",
+          "name": "Gruner J"
+        },
+        {
+          "description": "Raschdorf F",
+          "name": "Raschdorf F"
+        },
+        {
+          "description": "Peter HH",
+          "name": "Peter HH"
+        }
+      ],
+      "id": 25332,
+      "journal": {
+        "description": "JOURNAL OF ANTIBIOTICS",
+        "name": "J Antibiot (Tokyo)"
+      },
+      "pages": "1403-1412",
+      "pubmed": {
+        "pubmedId": "2125590",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/2125590"
+      },
+      "title": "Duramycins B and C, two new lanthionine containing antibiotics as inhibitors of phospholipase A2. Structural revision of duramycin and cinnamycin",
+      "volume": "43",
+      "year": 1990
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_19105",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 3.093615,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureForLysisValue": "IC50",
+      "concentration": "1.5±0.1",
+      "id": 20408,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 19105,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human leukocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 19105,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Methyl lanthionine",
+        "id": 5,
+        "intraChainBondTypeId": 0,
+        "name": "MeLAN"
+      },
+      "id": 6293,
+      "note": "",
+      "position1": 1,
+      "position2": 18,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Methyl lanthionine",
+        "id": 5,
+        "intraChainBondTypeId": 0,
+        "name": "MeLAN"
+      },
+      "id": 7395,
+      "note": "",
+      "position1": 5,
+      "position2": 11,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Lanthionine",
+        "id": 3,
+        "intraChainBondTypeId": 0,
+        "name": "LAN"
+      },
+      "id": 7396,
+      "note": "",
+      "position1": 4,
+      "position2": 14,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 23,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 7397,
+      "note": "Lysinoalanine (Ser-Lys)",
+      "position1": 6,
+      "position2": 19,
+      "type": {
+        "description": "Amine Bond",
+        "id": 26137,
+        "name": "AMN"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Lantibiotic Duramycin B",
+  "noteReference": "<p>Exhibits weak antibacterial activity against B.subtilis<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "CRQSCXFGPLTFVCXGNTK",
+  "sequenceLength": 19,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7082853,
+      "lastUpdatedAt": "2026-09-05T05:06:37.425793",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@@H]2CCCN2C(=O)CNC(=O)[C@H](Cc2ccccc2)NC(=O)C2CNCCCC[C@@H](C(=O)O)NC(=O)[C@H]3NC(=O)[C@H](CC(N)=O)NC(=O)CNC(=O)[C@H](C(O)C(=O)O)NC(=O)[C@@H]4CSC[C@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](N)CSC3C)C(=O)N[C@@H](CSC(C)[C@H](NC1=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](C(C)C)C(=O)N4)C(=O)N2",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=102AIbiMXyOvKY23n-sYp4atuq4AWLimR&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7082854,
+      "lastUpdatedAt": "2026-09-05T05:06:37.428675",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@@H]2CCCN2C(=O)CNC(=O)[C@H](Cc2ccccc2)NC(=O)C2CNCCCC[C@@H](C(=O)O)NC(=O)[C@H]3NC(=O)[C@H](CC(N)=O)NC(=O)CNC(=O)[C@H](C(O)C(=O)O)NC(=O)[C@@H]4CSC[C@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@@H](N)CSC3C)C(=O)N[C@@H](CSC(C)[C@H](NC1=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](C(C)C)C(=O)N4)C(=O)N2",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1WT2mOasOENvZTw4fZikeXptK_sKOvOU1&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4739,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Streptoverticillium sp. R2075",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 149793,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "by radial diffusion assay",
+      "peptideId": 19105,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 149794,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "by radial diffusion assay",
+      "peptideId": 19105,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus mitis"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 149804,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "by radial diffusion assay",
+      "peptideId": 19105,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 168581,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "by radial diffusion assay",
+      "peptideId": 19105,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Klebsiella pneumoniae"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 168582,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "by radial diffusion assay",
+      "peptideId": 19105,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Proteus vulgaris ATCC 9484",
+        "name": "Proteus vulgaris ATCC 9484"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 168583,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "by radial diffusion assay",
+      "peptideId": 19105,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Membrane Protein"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 16187,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P36502",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P36502"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "S",
+      "id": 18075,
+      "modificationType": {
+        "description": "2,3-didehydroalanine, 2-aminoprop-2-enoic acid",
+        "molarMass": 0.0,
+        "name": "DHA",
+        "pubchemCid": "123991",
+        "smiles": "NC(C(O)=O)=C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Sd8u1SNGgFlG1dIEW8mYVFh3gVc1s24m&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "D",
+      "id": 20074,
+      "modificationType": {
+        "description": "3-Hydroxy-L-aspartic acid",
+        "molarMass": 0.0,
+        "name": "3-OH-Asp",
+        "pubchemCid": "440175",
+        "smiles": "N[C@H](C(O)=O)C(O)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1AhOpCpjY3vQqAvwouDDbRzrmpQv5S1ah&sz=w1000"
+      },
+      "note": "",
+      "position": 15
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_19105"
+}

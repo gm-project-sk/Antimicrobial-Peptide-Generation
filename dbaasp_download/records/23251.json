@@ -1,0 +1,612 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "90% Biofilm Inhibitory Concentration",
+        "name": "MBIC90"
+      },
+      "activityMeasureValue": "MBIC90",
+      "cfu": "2E7",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "64",
+      "id": 2201,
+      "medium": {
+        "description": "Dulbecco's modified Eagle's medium",
+        "name": "DMEM"
+      },
+      "note": "DMEM with 10% FBS; inhibition of biofilm formation",
+      "peptideId": 23251,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "2E7",
+      "cfuGroup": {
+        "name": "1E7 - 1E8"
+      },
+      "concentration": "64",
+      "id": 2202,
+      "medium": {
+        "description": "Dulbecco's modified Eagle's medium",
+        "name": "DMEM"
+      },
+      "note": "DMEM with 10% FBS; Inhibition of mature biofilms",
+      "peptideId": 23251,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Yang L"
+        },
+        {
+          "description": "",
+          "name": "Tian Z"
+        },
+        {
+          "description": "Zhao W",
+          "name": "Zhao W"
+        },
+        {
+          "description": "",
+          "name": "Zhang J"
+        },
+        {
+          "description": "Tian C",
+          "name": "Tian C"
+        },
+        {
+          "description": "",
+          "name": "Zhou L"
+        },
+        {
+          "description": "Jiao Z",
+          "name": "Jiao Z"
+        },
+        {
+          "description": "",
+          "name": "Peng J"
+        },
+        {
+          "description": "",
+          "name": "Guo G"
+        }
+      ],
+      "id": 27503,
+      "journal": {
+        "description": "Bioorganic Chemistry",
+        "name": "Bioorg Chem"
+      },
+      "pages": "106679",
+      "pubmed": {
+        "pubmedId": "37329812",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/37329812"
+      },
+      "title": "Novel antimicrobial peptide DvAMP serves as a promising antifungal agent against Cryptococcus neoformans.",
+      "volume": "138",
+      "year": 2023
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_23251",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 22255,
+      "ionicStrength": "",
+      "note": "Not active up to 64 µg/mL",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "Human hepatocyte cells HL-7702 (L02)",
+        "name": "Human hepatocyte cells HL-7702 (L02)"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 22256,
+      "ionicStrength": "",
+      "note": "Not active up to 64 µg/mL",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": null
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureForLysisGroup": {
+        "name": "40-50% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "40% Hemolysis",
+      "concentration": "128",
+      "id": 22257,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 23251,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Dvir\\GJ25723, DvAMP",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "EKKPWARLRFKFKLLKGLAKKMK",
+  "sequenceLength": 23,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7090215,
+      "lastUpdatedAt": "2026-09-05T05:07:29.125548",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CSCC[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](C)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=14jujemprPaMdqdm5-xlr2VYdE2QvK-2f&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7090216,
+      "lastUpdatedAt": "2026-09-05T05:07:29.128714",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CSCC[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](C)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=10YAQo0m8ve_0CWpjYhNqeojTtQmsA3Gs&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "0.25",
+      "antibioticId": null,
+      "antibioticName": "Amphotericin B",
+      "antibioticPeptideActivity": "",
+      "fici": "1",
+      "id": 5209,
+      "peptideActivity": "4",
+      "peptideAntibioticActivity": "",
+      "peptideId": 23251,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "4",
+      "antibioticId": null,
+      "antibioticName": "Fluconazole",
+      "antibioticPeptideActivity": "",
+      "fici": "1",
+      "id": 5210,
+      "peptideActivity": "4",
+      "peptideAntibioticActivity": "",
+      "peptideId": 23251,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "4",
+      "id": 183358,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "also with 4.5 mM KCl; at pH 4",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 183359,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Sabouraud Dextrose Agar",
+        "name": "SDA"
+      },
+      "note": "",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "4",
+      "id": 183360,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Cryptococcus neoformans KN99a",
+        "name": "Cryptococcus neoformans KN99a"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "128",
+      "id": 183361,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 10231"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "4",
+      "id": 183362,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida tropicalis ATCC 20962",
+        "name": "Candida tropicalis ATCC 20962"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "2",
+      "id": 183363,
+      "ionicStrength": "150",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "also with 10% FBS",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "NaCl",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "64",
+      "id": 183364,
+      "ionicStrength": "2",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "CaCl2",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "8",
+      "id": 183365,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 23251,
+      "ph": "10",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2.5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": ">128",
+      "id": 183366,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "with 10mg/ml Trypsin",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans var. grubii H99"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "10-20% Cytotoxicity"
+      },
+      "activityMeasureValue": "10% Cytotoxicity",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "64",
+      "id": 183367,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 23251,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    },
+    {
+      "name": "DNA / RNA"
+    },
+    {
+      "description": "Mitochondrial membrane",
+      "name": "Mitochondrial membrane"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 16886,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "A0A0Q9WXM1",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/A0A0Q9WXM1"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23251"
+}

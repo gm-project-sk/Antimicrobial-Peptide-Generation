@@ -1,0 +1,229 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Henriksen JR",
+          "name": "Henriksen JR"
+        },
+        {
+          "description": "Etzerodt T",
+          "name": "Etzerodt T"
+        },
+        {
+          "description": "Gjetting T",
+          "name": "Gjetting T"
+        },
+        {
+          "description": "Andresen TL",
+          "name": "Andresen TL"
+        }
+      ],
+      "id": 15257,
+      "journal": {
+        "description": "",
+        "name": "PLoS One"
+      },
+      "pages": "e91007",
+      "pubmed": {
+        "pubmedId": "24621994",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/24621994"
+      },
+      "title": "Side chain hydrophobicity modulates therapeutic activity and membrane selectivity of antimicrobial peptide mastoparan-X.",
+      "volume": "9",
+      "year": 2014
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_12972",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1.65721,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "5% Hemolysis",
+      "concentration": "1±1",
+      "id": 11614,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 12972,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 12972,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Mastoparan-X [A8Adc]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "INWKGIAXMAKKLL",
+  "sequenceLength": 14,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7071824,
+      "lastUpdatedAt": "2026-09-05T05:05:20.011656",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCC[C@H](NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](N)[C@@H](C)CC)[C@@H](C)CC)C(=O)N[C@@H](CCSC)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1BSDNn1rmuuAil1mwvVkxDa9VxaD_0pWi&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 6.960282,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4.2±0.8",
+      "id": 101061,
+      "ionicStrength": "",
+      "medium": {
+        "description": "M9 minimal medium",
+        "name": "M9"
+      },
+      "note": "",
+      "peptideId": 12972,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Lactococcus lactis MG1363"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.960282,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4.2±0.8",
+      "id": 101062,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 12972,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli INV-a",
+        "name": "Escherichia coli INV-a"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 10943,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P0C1M4",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P0C1M4"
+    },
+    {
+      "description": "",
+      "id": 10944,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P01515",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P01515"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 11210,
+      "modificationType": {
+        "description": "2-Aminodecanoic acid",
+        "molarMass": 0.0,
+        "name": "2-Adc",
+        "pubchemCid": "12810660",
+        "smiles": "CCCCCCCC[C@](C(O)=O)([H])N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_FgijXdX6IXIBM6TY0KxzTG0PZuuMvzJ&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_12972"
+}

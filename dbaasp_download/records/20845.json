@@ -1,0 +1,816 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Singh SS",
+          "name": "Singh SS"
+        },
+        {
+          "description": "Sharma D",
+          "name": "Sharma D"
+        },
+        {
+          "description": "Singh C",
+          "name": "Singh C"
+        },
+        {
+          "description": "",
+          "name": "Kumar S"
+        },
+        {
+          "description": "",
+          "name": "Singh PK"
+        },
+        {
+          "description": "Sharma A",
+          "name": "Sharma A"
+        },
+        {
+          "description": "Das DK",
+          "name": "Das DK"
+        },
+        {
+          "description": "Pinnaka AK",
+          "name": "Pinnaka AK"
+        },
+        {
+          "description": "Thakur KG",
+          "name": "Thakur KG"
+        },
+        {
+          "description": "Ringe RP",
+          "name": "Ringe RP"
+        },
+        {
+          "description": "",
+          "name": "Korpole S"
+        }
+      ],
+      "id": 24699,
+      "journal": {
+        "description": "JOURNAL OF APPLIED MICROBIOLOGY",
+        "name": "J Appl Microbiol"
+      },
+      "pages": "lxad054",
+      "pubmed": {
+        "pubmedId": "36914211",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/36914211"
+      },
+      "title": "Brevicillin, a novel lanthipeptide from the genus Brevibacillus with antimicrobial, antifungal, and antiviral activity.",
+      "volume": "134",
+      "year": 2023
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_20845",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 6.0,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "6",
+      "id": 20013,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rabbit erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureForLysisValue": "50% Cell death",
+      "concentration": "25",
+      "id": 20014,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human embryonic kidney HEK293T cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureForLysisValue": "50% Cell death",
+      "concentration": "25",
+      "id": 20015,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Vero E6 cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 20845,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Lanthionine",
+        "id": 3,
+        "intraChainBondTypeId": 0,
+        "name": "LAN"
+      },
+      "id": 6905,
+      "note": "By similarity",
+      "position1": 0,
+      "position2": 10,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Methyl lanthionine",
+        "id": 5,
+        "intraChainBondTypeId": 0,
+        "name": "MeLAN"
+      },
+      "id": 6906,
+      "note": "By similarity",
+      "position1": 0,
+      "position2": 14,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Methyl lanthionine",
+        "id": 5,
+        "intraChainBondTypeId": 0,
+        "name": "MeLAN"
+      },
+      "id": 6907,
+      "note": "By similarity",
+      "position1": 0,
+      "position2": 19,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Lanthionine",
+        "id": 3,
+        "intraChainBondTypeId": 0,
+        "name": "LAN"
+      },
+      "id": 6908,
+      "note": "By similarity",
+      "position1": 0,
+      "position2": 23,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Methyl lanthionine",
+        "id": 5,
+        "intraChainBondTypeId": 0,
+        "name": "MeLAN"
+      },
+      "id": 6909,
+      "note": "By similarity",
+      "position1": 0,
+      "position2": 24,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Lantibiotic Brevicillin",
+  "noteReference": "<p>All Cys are involved in thioether bond formation, but positions of dehydrated Ser and Thr are not defined.<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "SDSVVSDIICTTFCSVTWCQ"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.63"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.66"
+    },
+    {
+      "name": "Net Charge",
+      "value": "-2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "2.83"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "2"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "9"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.53"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.26"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "467.71"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "60.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.34"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.14"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "SDSVVSDIICTTFCSVTWCQSNCC",
+  "sequenceLength": 24,
+  "smiles": [],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": {
+        "name": "NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/nuccore/JAGQDN000000000"
+      },
+      "gene": "",
+      "id": 4975,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Brevibacillus sp. AF8",
+      "subkingdom": "Unibacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.2,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.2",
+      "id": 163762,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli MTCC 1934",
+        "name": "Escherichia coli MTCC 1934"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.8",
+      "id": 163763,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Vibrio cholerae MTCC 3905"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.0",
+      "id": 163764,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Pseudomonas aeruginosa MTCC 1934"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.8,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.8",
+      "id": 163765,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus MTCC 1430"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.6,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.6",
+      "id": 163766,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Listeria monocytogenes MTCC 839"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.2,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.2",
+      "id": 163767,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Micrococcus luteus MTCC 106"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.2,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.2",
+      "id": 163768,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus subtilis MTCC 121"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 40.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "40",
+      "id": 163769,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida albicans MTCC 183",
+        "name": "Candida albicans MTCC 183"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 40.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "40",
+      "id": 163770,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Candida tropicalis MTCC 184"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 30.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "30",
+      "id": 163771,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida glabrata MTCC 3019",
+        "name": "Candida glabrata MTCC 3019"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 45.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "45",
+      "id": 163772,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida haemulonii MTCC 2766",
+        "name": "Candida haemulonii MTCC 2766"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 45.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "45",
+      "id": 163773,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast extract peptone dextrose. Abbreviated as YPD",
+        "name": "YEPD"
+      },
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Candida inconspicua MTCC 1074",
+        "name": "Candida inconspicua MTCC 1074"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 10.0,
+      "activityMeasureGroup": {
+        "description": "IC90 REP",
+        "name": "IC90 REP"
+      },
+      "activityMeasureValue": "IC90 REP",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10",
+      "id": 163774,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition in Vero E6 cells",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "SARS-CoV-2",
+        "name": "SARS-CoV-2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 0.5,
+      "activityMeasureGroup": {
+        "description": "Inhibition of cell entry",
+        "name": "IC50 E"
+      },
+      "activityMeasureValue": "IC50 E",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.5",
+      "id": 163775,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of infection in Vero E6 cells",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "SARS-CoV PsV",
+        "name": "SARS-CoV PsV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureValue": "50% Cell death",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "25",
+      "id": 163776,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 20845,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma A549"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    },
+    {
+      "description": "",
+      "name": "Virus replication"
+    },
+    {
+      "description": "",
+      "name": "Virus entry"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_20845"
+}

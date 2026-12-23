@@ -1,0 +1,215 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Asfaw H",
+          "name": "Asfaw H"
+        },
+        {
+          "description": "",
+          "name": "et al."
+        }
+      ],
+      "id": 12124,
+      "journal": {
+        "description": "",
+        "name": "PLoS One"
+      },
+      "pages": "e0176088",
+      "pubmed": {
+        "pubmedId": "28423019",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28423019"
+      },
+      "title": "Design, synthesis and structure-activity relationship study of wollamide B; a new potential anti TB agent.",
+      "volume": "12",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_10435",
+  "hemoliticCytotoxicActivities": [],
+  "id": 10435,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 3745,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Wollamide B [l3D-Me-Leu, N5Me-Asn]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "WLxVXx",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7066991,
+      "lastUpdatedAt": "2026-09-05T05:04:46.822951",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@@H](CCCN)NC(=O)[C@H](CC(N)=O)N(C)C(=O)[C@H](C(C)C)NC(=O)[C@@H](CC(C)C)N(C)C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1hunf1pXfcFzEzpDsBTv6qQJQOGdaf8mm&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 62.8784,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">80",
+      "id": 78066,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 10435,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Rv"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 78.598,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">100",
+      "id": 78067,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10435,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Unknown",
+      "name": "Unknown"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 8354,
+      "modificationType": {
+        "description": "N-methyl-D-leucine",
+        "molarMass": 0.0,
+        "name": "D-Me-Leu",
+        "pubchemCid": "6951123",
+        "smiles": "CC(C)C[C@H](C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1VeXYHho_UcAuyb-rp_zUDbUYkmssgjUY&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 8355,
+      "modificationType": {
+        "description": "N-Methyl-L-asparagine",
+        "molarMass": 0.0,
+        "name": "Me-Asn",
+        "pubchemCid": "13205024",
+        "smiles": "NC(C[C@@H](C(O)=O)NC)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=18PFI_TGNtC6kJyURo6FyHPxd2KckCqmR&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 8356,
+      "modificationType": {
+        "description": "D-Ornithine",
+        "molarMass": 0.0,
+        "name": "D-Orn",
+        "pubchemCid": "57211671",
+        "smiles": "OC([C@@](N)([H])CCCN)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1WMdgrXVwL-JDXd9uUJfFKWwdrXOD0gV2&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_10435"
+}

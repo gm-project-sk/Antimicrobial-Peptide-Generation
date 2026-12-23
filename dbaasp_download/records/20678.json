@@ -1,0 +1,348 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "18",
+      "id": 870,
+      "medium": {
+        "description": "Tryptone yeast extract",
+        "name": "TYE"
+      },
+      "note": "",
+      "peptideId": 20678,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Streptococcus mutans ATCC 25175"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "48",
+      "id": 871,
+      "medium": {
+        "description": "Sabouraud Dextrose Broth",
+        "name": "SDB"
+      },
+      "note": "",
+      "peptideId": 20678,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "",
+        "name": "Candida albicans ATCC 28366"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 872,
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "No inhibition of biofilm formation up to 96 µg/mL",
+      "peptideId": 20678,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "",
+        "name": "Fusobacterium nucleatum ATCC 25586"
+      },
+      "unit": null
+    },
+    {
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 873,
+      "medium": {
+        "description": "Todd Hewitt broth",
+        "name": "THB"
+      },
+      "note": "No inhibition of biofilm formation up to 96 µg/mL",
+      "peptideId": 20678,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Porphyromonas gingivalis ATCC 33277"
+      },
+      "unit": null
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Simon G",
+          "name": "Simon G"
+        },
+        {
+          "description": "Bérubé C",
+          "name": "Bérubé C"
+        },
+        {
+          "description": "Voyer N",
+          "name": "Voyer N"
+        },
+        {
+          "description": "Grenier D",
+          "name": "Grenier D"
+        }
+      ],
+      "id": 24508,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry",
+        "name": "Bioorg Med Chem"
+      },
+      "pages": "2323-2331",
+      "pubmed": {
+        "pubmedId": "30528685",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30528685"
+      },
+      "title": "Anti-biofilm and anti-adherence properties of novel cyclic dipeptides against oral pathogens.",
+      "volume": "27",
+      "year": 2019
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_20678",
+  "hemoliticCytotoxicActivities": [],
+  "id": 20678,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6832,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(D-Tyr(Bzl)-D-Tyr(Bzl))",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xx",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7085711,
+      "lastUpdatedAt": "2026-09-05T05:06:57.306747",
+      "manuallyEdited": false,
+      "pubChemCid": "155542695",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/155542695",
+      "smiles": "O=C1N[C@H](Cc2ccc(OCc3ccccc3)cc2)C(=O)N[C@@H]1Cc1ccc(OCc2ccccc2)cc1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=15Rr-QwtzLiEr4ramwuR05hvjZNhAYkMj&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 162185,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 192 µg/ml",
+      "peptideId": 20678,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli ATCC 15939",
+        "name": "Escherichia coli ATCC 15939"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 162186,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 192 µg/ml",
+      "peptideId": 20678,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 10145"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 162187,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 192 µg/ml",
+      "peptideId": 20678,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 162188,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 192 µg/ml",
+      "peptideId": 20678,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Listeria monocytogenes WSLC 1001"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19251,
+      "modificationType": {
+        "description": "O-Benzyl-D-tyrosine",
+        "molarMass": 0.0,
+        "name": "D-Tyr-Bn",
+        "pubchemCid": "725704",
+        "smiles": "N[C@H](CC1=CC=C(OCC2=CC=CC=C2)C=C1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1bPSLpQuMx692y8IRODElW55VOoHeDUVV&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 19252,
+      "modificationType": {
+        "description": "O-Benzyl-D-tyrosine",
+        "molarMass": 0.0,
+        "name": "D-Tyr-Bn",
+        "pubchemCid": "725704",
+        "smiles": "N[C@H](CC1=CC=C(OCC2=CC=CC=C2)C=C1)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1bPSLpQuMx692y8IRODElW55VOoHeDUVV&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_20678"
+}

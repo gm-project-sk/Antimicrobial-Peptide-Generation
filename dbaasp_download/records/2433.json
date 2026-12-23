@@ -1,0 +1,480 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Owen DR",
+          "name": "Owen DR"
+        },
+        {
+          "description": "Owen DR, Kenner LA",
+          "name": "Kenner LA"
+        }
+      ],
+      "id": 19057,
+      "journal": {
+        "description": "PATENT US 6875744B2",
+        "name": "PATENT US 6875744B2"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/"
+      },
+      "title": "Short bioactive peptides",
+      "volume": "",
+      "year": 2005
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_2433",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 800.0,
+      "activityMeasureForLysisGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureForLysisValue": "LD50",
+      "concentration": "800",
+      "id": 14820,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human fibroblasts WI-38"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 850.0,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "50% Hemolysis",
+      "concentration": "850",
+      "id": 14821,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 2433,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "FLAK-120F",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "WALAL"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.33"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-2.06"
+    },
+    {
+      "name": "Net Charge",
+      "value": "1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.50"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "6"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "143"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.88"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.54"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.99"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "310.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.39"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.89"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "WALAL",
+  "sequenceLength": 5,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7051866,
+      "lastUpdatedAt": "2026-09-05T05:03:04.535149",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@@H](N)Cc1c[nH]c2ccccc12)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1n0UyTsVo11fAQZSRrEUJXiOEb7B_fN8J&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "antibioticActivity": "20",
+      "antibioticId": null,
+      "antibioticName": "Tamoxifen",
+      "antibioticPeptideActivity": "4",
+      "fici": "0.242",
+      "id": 1101,
+      "peptideActivity": "240",
+      "peptideAntibioticActivity": "10",
+      "peptideId": 2433,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 25.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "25",
+      "id": 18713,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic medium 3",
+        "name": "AM3"
+      },
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 6538"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "100",
+      "id": 18714,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Antibiotic medium 3",
+        "name": "AM3"
+      },
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 9027"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 100.0,
+      "activityMeasureGroup": {
+        "name": "MFC"
+      },
+      "activityMeasureValue": "MFC",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "100",
+      "id": 18715,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Saccharomyces cerevisiae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 240.0,
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureValue": "LD50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "240",
+      "id": 18716,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 440.0,
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureValue": "LD50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "440",
+      "id": 18719,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human colon adenocarcinoma SW480"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 600.0,
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureValue": "LD50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "600",
+      "id": 18720,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human melanoma BMKC",
+        "name": "Human melanoma BMKC"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 370.0,
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureValue": "LD50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "370",
+      "id": 18721,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma H1299"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 302.0,
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureValue": "LD50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "302",
+      "id": 18722,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human cervical carcinoma HeLa S3"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 570.0,
+      "activityMeasureGroup": {
+        "name": "LD50"
+      },
+      "activityMeasureValue": "LD50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "570",
+      "id": 19077,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 2433,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human prostate adenocarcinoma PC-3"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_2433"
+}

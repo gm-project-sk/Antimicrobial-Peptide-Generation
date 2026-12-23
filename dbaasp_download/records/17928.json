@@ -1,0 +1,242 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wessolowski A"
+        },
+        {
+          "description": "",
+          "name": "Bienert M"
+        },
+        {
+          "description": "",
+          "name": "Dathe M"
+        }
+      ],
+      "id": 21237,
+      "journal": {
+        "description": "Journal of Peptide Research",
+        "name": "J Pept Res"
+      },
+      "pages": "159-169",
+      "pubmed": {
+        "pubmedId": "15357671",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/15357671"
+      },
+      "title": "Antimicrobial activity of arginine- and tryptophan-rich hexapeptides: the effects of aromatic clusters, D-amino acid substitution and cyclization",
+      "volume": "64",
+      "year": 2004
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_17928",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 102.823,
+      "activityMeasureForLysisGroup": {
+        "name": "40-50% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "48.6% Hemolysis",
+      "concentration": "100",
+      "id": 16876,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 17928,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 17928,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 5775,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "FRXXRR",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7080894,
+      "lastUpdatedAt": "2026-09-05T05:06:23.352937",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "N=C(N)NCCC[C@@H]1NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc2ccccc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1hHQkFVM-Uhka1c8zaRCTD212sefjumps&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7080895,
+      "lastUpdatedAt": "2026-09-05T05:06:23.355934",
+      "manuallyEdited": false,
+      "pubChemCid": "11216921",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/11216921",
+      "smiles": "NC(N)=NCCC[C@@H]1NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](Cc2ccccc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=14ItE7_LOhV2_GBtZQuCTNH4Sr23_yDEC&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 8.020194,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2.5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "7.8",
+      "id": 139587,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 17928,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli DH5alpha"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.05646,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2.5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2.0",
+      "id": 139588,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 17928,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis PY22"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 16250,
+      "modificationType": {
+        "description": "2-naphthylalanine, (S)-2-Amino-3-(naphthalen-2-yl)propanoic acid",
+        "molarMass": 0.0,
+        "name": "2-NAL",
+        "pubchemCid": "185915",
+        "smiles": "N[C@](CC1=CC2=CC=CC=C2C=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ioteo2ckTGHQ1bTvLI_GyAaj0SYoSrDY&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 16251,
+      "modificationType": {
+        "description": "2-naphthylalanine, (S)-2-Amino-3-(naphthalen-2-yl)propanoic acid",
+        "molarMass": 0.0,
+        "name": "2-NAL",
+        "pubchemCid": "185915",
+        "smiles": "N[C@](CC1=CC2=CC=CC=C2C=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ioteo2ckTGHQ1bTvLI_GyAaj0SYoSrDY&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_17928"
+}

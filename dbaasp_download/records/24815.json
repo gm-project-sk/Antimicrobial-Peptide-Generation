@@ -1,0 +1,395 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Chang DH",
+          "name": "Chang DH"
+        },
+        {
+          "description": "Richardson JD",
+          "name": "Richardson JD"
+        },
+        {
+          "description": "Lee MR",
+          "name": "Lee MR"
+        },
+        {
+          "description": "Lynn DM",
+          "name": "Lynn DM"
+        },
+        {
+          "description": "Palecek SP",
+          "name": "Palecek SP"
+        },
+        {
+          "description": "Van Lehn RC",
+          "name": "Van Lehn RC"
+        }
+      ],
+      "id": 29228,
+      "journal": {
+        "description": "Chemical Science",
+        "name": "Chem Sci"
+      },
+      "pages": "5579-5594",
+      "pubmed": {
+        "pubmedId": "40028619",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/40028619"
+      },
+      "title": "Machine learning-driven discovery of highly selective antifungal peptides containing non-canonical β-amino acids.",
+      "volume": "16",
+      "year": 2025
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24815",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 3516.7,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "3516.7",
+      "id": 24006,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24815,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 24815,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Aurein-1.2/4-1",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GLXKVXKKXIKXF",
+  "sequenceLength": 13,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7092794,
+      "lastUpdatedAt": "2026-09-05T05:07:48.337562",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H]1CCC[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)C[C@H](C)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H]1CCC[C@@H]1NC(=O)[C@H](CC(C)C)NC(=O)CN)C(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)CC(=O)N[C@@H](Cc1ccccc1)C(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1lFGAUCm7nwp7_9C2CDLUs0mepY2VK1Kt&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "128",
+      "id": 197468,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "",
+      "peptideId": 24815,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans SC5314"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "64",
+      "id": 197469,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "Clinical isolate 98-234",
+      "peptideId": 24815,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida tropicalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "128",
+      "id": 197470,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "Clinical isolate 5986",
+      "peptideId": 24815,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida parapsilosis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "256",
+      "id": 197471,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Roswell Park Memorial Institute 1640",
+        "name": "RPMI-1640"
+      },
+      "note": "Clinical isolate 5376",
+      "peptideId": 24815,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida glabrata"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 256.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "256",
+      "id": 197472,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24815,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33591"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 197473,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24815,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 17566,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the amino acid sequence of the UniProt entry.",
+        "name": "Peptide"
+      },
+      "uniprotId": "P82387",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P82387"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 24741,
+      "modificationType": {
+        "description": "(1S,2S)-2-aminocyclopentane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "(S,S)-ACPC",
+        "pubchemCid": "10997062",
+        "smiles": "O=C([C@@H]1[C@@H](N)CCC1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1whDrWQz9CJHUYBbPNge7JYQ1Z8ktQGmV&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 24742,
+      "modificationType": {
+        "description": "β-Homoalanine, (S)-3-Aminobutyric acid",
+        "molarMass": 0.0,
+        "name": "β-hAla",
+        "pubchemCid": "2761506",
+        "smiles": "N[C@@H](C)CC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1oDS1C4-cnVWkMObRxU0JR8Cte3MNiSAQ&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 24743,
+      "modificationType": {
+        "description": "(1S,2S)-2-aminocyclopentane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "(S,S)-ACPC",
+        "pubchemCid": "10997062",
+        "smiles": "O=C([C@@H]1[C@@H](N)CCC1)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1whDrWQz9CJHUYBbPNge7JYQ1Z8ktQGmV&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    },
+    {
+      "beforeModification": "",
+      "id": 24744,
+      "modificationType": {
+        "description": "β-Homolysine, (S)-3,7-Diaminoheptanoic acid",
+        "molarMass": 0.0,
+        "name": "β-hLys",
+        "pubchemCid": "2761529",
+        "smiles": "N[C@@H](CCCCN)CC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1yppXXqduBVnwBknJ0iUICrijD3_UzGYm&sz=w1000"
+      },
+      "note": "",
+      "position": 12
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24815"
+}

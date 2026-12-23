@@ -1,0 +1,326 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Bionda N",
+          "name": "Bionda N"
+        },
+        {
+          "description": "Stawikowski M",
+          "name": "Stawikowski M"
+        },
+        {
+          "description": "Stawikowska R",
+          "name": "Stawikowska R"
+        },
+        {
+          "description": "",
+          "name": "Cudic M"
+        },
+        {
+          "description": "López-Vallejo F",
+          "name": "López-Vallejo F"
+        },
+        {
+          "description": "Treitl D",
+          "name": "Treitl D"
+        },
+        {
+          "description": "Medina-Franco J",
+          "name": "Medina-Franco J"
+        },
+        {
+          "description": "",
+          "name": "Cudic P"
+        }
+      ],
+      "id": 12201,
+      "journal": {
+        "description": "",
+        "name": "ChemMedChem"
+      },
+      "pages": "871-882",
+      "pubmed": {
+        "pubmedId": "22392790",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22392790"
+      },
+      "title": "Effects of cyclic lipodepsipeptide structural modulation on stability, antibacterial activity, and human cell toxicity.",
+      "volume": "7",
+      "year": 2012
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_10503",
+  "hemoliticCytotoxicActivities": [],
+  "id": 10503,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 3757,
+      "note": "",
+      "position1": 2,
+      "position2": 7,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Fusaricidin A/LI-F04a 12",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XTvYxna",
+  "sequenceLength": 7,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7067111,
+      "lastUpdatedAt": "2026-09-05T05:04:47.671306",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)[C@H]1NC(=O)[C@@H](NC(=O)CCCCCCCCCCCNC(=N)N)[C@@H](C)OC(=O)[C@@H](C)NC(=O)[C@@H](CC(N)=O)NC(=O)[C@@H]([C@@H](C)O)NC(=O)[C@H](Cc2ccc(O)cc2)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1YBxkh8SIJ9tgOefkAibJEcgHBO0qBz37&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 78622,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10503,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 78623,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 10503,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33591"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "16",
+      "id": 78624,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSE",
+      "peptideId": 10503,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus epidermidis ATCC 27626",
+        "name": "Staphylococcus epidermidis ATCC 27626"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 64.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "64",
+      "id": 78625,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10503,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Streptococcus pyogenes ATCC 19615"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 78626,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 512 µg/ml",
+      "peptideId": 10503,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli K-12 ATCC 29181",
+        "name": "Escherichia coli K-12 ATCC 29181"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 78627,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 512 µg/ml",
+      "peptideId": 10503,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae K6 ATCC 700603"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21547,
+      "modificationType": {
+        "description": "12-guanidino dodecanoic acid",
+        "molarMass": 0.0,
+        "name": "12-Guan-C12",
+        "pubchemCid": "54212513",
+        "smiles": "O=C(CCCCCCCCCCCNC(N)=N)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1uOy9WunEe5PKu14iPTL_Fq-xzyWdEf_X&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21548,
+      "modificationType": {
+        "description": "D-allo-threonine, (2R,3R)-2-amino-3-hydroxybutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-Allo-Thr",
+        "pubchemCid": "90624",
+        "smiles": "C[C@H]([C@H](C(O)=O)N)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1YXt9KWFc6Jg_ZpQOAz43lp_95r9ntZOa&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_10503"
+}

@@ -1,0 +1,259 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Vilas Boas LCP",
+          "name": "Vilas Boas LCP"
+        },
+        {
+          "description": "de Lima LMP",
+          "name": "de Lima LMP"
+        },
+        {
+          "description": "",
+          "name": "Migliolo L"
+        },
+        {
+          "description": "Mendes GD",
+          "name": "Mendes GD"
+        },
+        {
+          "description": "de Jesus MG",
+          "name": "de Jesus MG"
+        },
+        {
+          "description": "",
+          "name": "Franco OL"
+        },
+        {
+          "description": "",
+          "name": "Silva PA"
+        }
+      ],
+      "id": 18342,
+      "journal": {
+        "description": "BIOPOLYMERS",
+        "name": "Biopolymers"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "27161201",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/27161201"
+      },
+      "title": "Linear Antimicrobial Peptides With Activity Against Herpes Simplex Virus 1 and Aichi Virus",
+      "volume": "108",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_15595",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 256.0,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureForLysisValue": "50% Cell death",
+      "concentration": "256",
+      "id": 14136,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 15595,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Vero cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 15595,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Pa-MAP 1.6, Antifreeze peptide analogue",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KTAATLADTLADTAATLAKA"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.21"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.56"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "5.99"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "14"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "121"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.42"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.15"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "7.30"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "200.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.32"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.94"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KTAATLADTLADTAATLAKAAAA",
+  "sequenceLength": 23,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7076486,
+      "lastUpdatedAt": "2026-09-05T05:05:53.188322",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@@H](N)CCCCN)[C@@H](C)O)[C@@H](C)O)[C@@H](C)O)[C@@H](C)O)[C@@H](C)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1diihIg5MZXOcIHAaaiZqtxkZyfpx480t&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 120222,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "No inhibition in Vero cells up to 128 µg/ml",
+      "peptideId": 15595,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Herpes simplex virus-1",
+        "name": "HSV-1"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 120223,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "No inhibition in Vero cells up to 128 µg/ml",
+      "peptideId": 15595,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Aichi virus",
+        "name": "Aichi virus"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 12805,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P04002",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P04002"
+    },
+    {
+      "description": "",
+      "id": 12806,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "Q03659",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/Q03659"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15595"
+}

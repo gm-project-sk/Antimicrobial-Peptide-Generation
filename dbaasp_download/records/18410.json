@@ -1,0 +1,234 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Singh SB"
+        },
+        {
+          "description": "Zink DL",
+          "name": "Zink DL"
+        },
+        {
+          "description": "Liesch JM",
+          "name": "Liesch JM"
+        },
+        {
+          "description": "Mosley RT",
+          "name": "Mosley RT"
+        },
+        {
+          "description": "Dombrowski AW",
+          "name": "Dombrowski AW"
+        },
+        {
+          "description": "Bills GF",
+          "name": "Bills GF"
+        },
+        {
+          "description": "Darkin-Rattray SJ",
+          "name": "Darkin-Rattray SJ"
+        },
+        {
+          "description": "Schmatz DM",
+          "name": "Schmatz DM"
+        },
+        {
+          "description": "Goetz MA",
+          "name": "Goetz MA"
+        }
+      ],
+      "id": 21817,
+      "journal": {
+        "description": "Journal of Organic Chemistry",
+        "name": "J Org Chem"
+      },
+      "pages": "815-825",
+      "pubmed": {
+        "pubmedId": "11856024",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/11856024"
+      },
+      "title": "Structure and chemistry of apicidins, a class of novel cyclic tetrapeptides without a terminal alpha-keto epoxide as inhibitors of histone deacetylase with potent antiprotozoal activities.",
+      "volume": "67",
+      "year": 2002
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_18410",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18410,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 5890,
+      "note": "",
+      "position1": 1,
+      "position2": 4,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Apicidin B",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXIp",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7081806,
+      "lastUpdatedAt": "2026-09-05T05:06:29.421588",
+      "manuallyEdited": false,
+      "pubChemCid": "11028452",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/11028452",
+      "smiles": "CCC(=O)CCCCC[C@@H]1NC(=O)[C@H]2CCCN2C(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H](Cc2cn(OC)c3ccccc23)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QVXWqNr024Aq4nY9gZPhT4ltDGcjY45q&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 4438,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Fusarium sp.",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.18270595,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.411",
+      "id": 142728,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18410,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Eimeria tenella"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.08401806,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "0.189",
+      "id": 142729,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18410,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Plasmodium falciparum"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Parasite"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Cytoplasmic Protein"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 21110,
+      "modificationType": {
+        "description": "(S)-2-amino-8-oxodecanoic acid",
+        "molarMass": 0.0,
+        "name": "Aoda",
+        "pubchemCid": "11708501",
+        "smiles": "N[C@@H](CCCCCC(CC)=O)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1TsrybJaFdoHq5aAJNI_KlM71Y7qmtYwd&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 21111,
+      "modificationType": {
+        "description": "N-methoxy-L-tryptophan",
+        "molarMass": 0.0,
+        "name": "OMe-Trp",
+        "pubchemCid": "91820125",
+        "smiles": "N[C@H](C(O)=O)CC1=CN(OC)C2=C1C=CC=C2",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1zZMLIygkxdcAG9u849pZAd44N2z5rTOH&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_18410"
+}

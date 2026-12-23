@@ -1,0 +1,363 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "14-methylpentadecanoic acid",
+    "molarMass": 0.0,
+    "name": "14-Me-C15",
+    "pubchemCid": "36247",
+    "smiles": "CC(C)CCCCCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1hx-PXaH52oBJEnyakVUMgb1K_80OoSBd&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Roberts TC",
+          "name": "Roberts TC"
+        },
+        {
+          "description": "Smith PA",
+          "name": "Smith PA"
+        },
+        {
+          "description": "Cirz RT",
+          "name": "Cirz RT"
+        },
+        {
+          "description": "Romesberg FE",
+          "name": "Romesberg FE"
+        }
+      ],
+      "id": 24874,
+      "journal": {
+        "description": "JOURNAL OF THE AMERICAN CHEMICAL SOCIETY",
+        "name": "J Am Chem Soc"
+      },
+      "pages": "15830-15838",
+      "pubmed": {
+        "pubmedId": "18052061",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/18052061"
+      },
+      "title": "Structural and initial biological analysis of synthetic arylomycin A2.",
+      "volume": "129",
+      "year": 2007
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_20990",
+  "hemoliticCytotoxicActivities": [],
+  "id": 20990,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Biaryl",
+        "id": 13,
+        "intraChainBondTypeId": 0,
+        "name": "BAR"
+      },
+      "id": 7013,
+      "note": "",
+      "position1": 4,
+      "position2": 6,
+      "type": {
+        "description": "Carbon Bond (C-C)",
+        "id": 26135,
+        "name": "CAR"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "14-methylpentadecanoic acid",
+    "molarMass": 0.0,
+    "name": "14-Me-C15",
+    "pubchemCid": "36247",
+    "smiles": "CC(C)CCCCCCCCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1hx-PXaH52oBJEnyakVUMgb1K_80OoSBd&sz=w1000"
+  },
+  "name": "Arylomycin A2 analogue 39",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "xaGXAY",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086256,
+      "lastUpdatedAt": "2026-09-05T05:07:01.111075",
+      "manuallyEdited": false,
+      "pubChemCid": "24763683",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/24763683",
+      "smiles": "CC(C)CCCCCCCCCCCCC(=O)N(C)[C@H](CO)C(=O)N[C@H](C)C(=O)NCC(=O)N[C@@H]1C(=O)N[C@@H](C)C(=O)N[C@H](C(=O)O)Cc2ccc(O)c(c2)-c2cc1ccc2O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1_QvtajQmMnp2qaXrSUZ_5rWpGRF3bIlj&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 111.37024,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 165251,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli MG1655"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 111.37024,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 165252,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli MG1655 w/PMBn",
+        "name": "Escherichia coli MG1655 w/PMBn"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 111.37024,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">128",
+      "id": 165253,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus NCTC 8325"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.87008,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1",
+      "id": 165254,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus epidermidis ATCC 35984"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 165255,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Bacillus anthracis Sterne"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 165256,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "NA",
+      "id": 165257,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Nutrient broth ",
+        "name": "NB"
+      },
+      "note": "",
+      "peptideId": 20990,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 51299"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Membrane Protein"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 19609,
+      "modificationType": {
+        "description": "N-methyl-D-serine",
+        "molarMass": 0.0,
+        "name": "D-Me-Ser",
+        "pubchemCid": "5288119",
+        "smiles": "OC[C@H](C(O)=O)NC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1sD6O8tKaFqvn2WQ3sIuHi3wpIktOOWhH&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 19610,
+      "modificationType": {
+        "description": "4-hydroxy-L-phenylglycine, Oxfenicine",
+        "molarMass": 0.0,
+        "name": "4-OH-Phg",
+        "pubchemCid": "36143",
+        "smiles": "N[C@](C1=CC=C(O)C=C1)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1RgRhd0g4pzorA0d9AzYDFBgqgRy0BKPb&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_20990"
+}

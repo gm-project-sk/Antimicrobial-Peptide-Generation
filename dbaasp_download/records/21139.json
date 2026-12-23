@@ -1,0 +1,252 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Ishida K",
+          "name": "Ishida K"
+        },
+        {
+          "description": "Nakagawa H",
+          "name": "Nakagawa H"
+        },
+        {
+          "description": "",
+          "name": "Murakami M"
+        }
+      ],
+      "id": 25048,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "1315-1317",
+      "pubmed": {
+        "pubmedId": "11000050",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/11000050"
+      },
+      "title": "Microcyclamide, a cytotoxic cyclic hexapeptide from the cyanobacterium Microcystis aeruginosa.",
+      "volume": "63",
+      "year": 2000
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_21139",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21139,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 7229,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Thiazole",
+        "id": 2,
+        "intraChainBondTypeId": 0,
+        "name": "THZ"
+      },
+      "id": 7230,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Methyloxazole",
+        "id": 18,
+        "intraChainBondTypeId": 0,
+        "name": "MeOXZ"
+      },
+      "id": 7231,
+      "note": "",
+      "position1": 3,
+      "position2": 4,
+      "type": {
+        "description": "Ether Bond",
+        "id": 26134,
+        "name": "ETH"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Thiazole",
+        "id": 2,
+        "intraChainBondTypeId": 0,
+        "name": "THZ"
+      },
+      "id": 7232,
+      "note": "",
+      "position1": 5,
+      "position2": 6,
+      "type": {
+        "description": "Thioether Bond",
+        "id": 59,
+        "name": "TIE"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Microcyclamide",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XCATIC",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7086473,
+      "lastUpdatedAt": "2026-09-05T05:07:02.864986",
+      "manuallyEdited": false,
+      "pubChemCid": "10555282",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/10555282",
+      "smiles": "CC[C@H](C)[C@@H]1NC(=O)c2nc(oc2C)[C@H](C)NC(=O)c2csc(n2)[C@H](Cc2cncn2C)NC(=O)c2csc1n2",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1162CAYuJE7cy3K4X9ST7OG-s-_LNGsNK&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": {
+        "name": "NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/protein/CAO82085.1"
+      },
+      "gene": "mcaE",
+      "id": 5084,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Microcystis aeruginosa",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.2,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.2",
+      "id": 166682,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 21139,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Mouse lymphoma cells P388",
+        "name": "Mouse lymphoma cells P388"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Unknown",
+      "name": "Unknown"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 16061,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "A8Y993",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/A8Y993"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "H",
+      "id": 19753,
+      "modificationType": {
+        "description": "3-N-Methyl-L-histidine",
+        "molarMass": 0.0,
+        "name": "3-Me-His",
+        "pubchemCid": "64969",
+        "smiles": "N[C@H](C(O)=O)CC1=CN=CN1C",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1V_SxlF6BCUNpYiRFbcb2PcgtaYwLN-fd&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_21139"
+}

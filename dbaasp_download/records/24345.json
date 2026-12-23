@@ -1,0 +1,578 @@
+{
+  "CTerminus": {
+    "description": "2-phenylethylamine",
+    "molarMass": 0.0,
+    "name": "PEA",
+    "pubchemCid": "1001",
+    "smiles": "NCCC1=CC=CC=C1",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1uZoQMls5R_nbSkESVmEuvw_Lo_bjgGQA&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "N-lauril-carbamic acid, dodecylaminomethanoic acid",
+    "molarMass": 0.0,
+    "name": "C12-CA",
+    "pubchemCid": "3026654",
+    "smiles": "OC(NCCCCCCCCCCCC)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1OzSovFa6ypMrvQ3u5m1OoxAh7EcV583G&sz=w1000"
+  },
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "name": "20-30% Inhibition"
+      },
+      "activityMeasureValue": "29% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "25",
+      "id": 2317,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "TSB with 1% glucose. MRSA",
+      "peptideId": 24345,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 15187",
+        "name": "Staphylococcus aureus ATCC 15187"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "70-80% Inhibition"
+      },
+      "activityMeasureValue": "77% Inhibition",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "100",
+      "id": 2318,
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "TSB with 1% glucose. MRSA",
+      "peptideId": 24345,
+      "reference": "1",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 15187",
+        "name": "Staphylococcus aureus ATCC 15187"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Sarkar AR",
+          "name": "Sarkar AR"
+        },
+        {
+          "description": "Kumari J",
+          "name": "Kumari J"
+        },
+        {
+          "description": "Rathore A",
+          "name": "Rathore A"
+        },
+        {
+          "description": "Chowdhary R",
+          "name": "Chowdhary R"
+        },
+        {
+          "description": "Manhas R",
+          "name": "Manhas R"
+        },
+        {
+          "description": "Firdous S",
+          "name": "Firdous S"
+        },
+        {
+          "description": "Mahapa A",
+          "name": "Mahapa A"
+        },
+        {
+          "description": "Rai R",
+          "name": "Rai R"
+        }
+      ],
+      "id": 28715,
+      "journal": {
+        "description": "JOURNAL OF ANTIBIOTICS",
+        "name": "J Antibiot (Tokyo)"
+      },
+      "pages": "794-801",
+      "pubmed": {
+        "pubmedId": "39472525",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/39472525"
+      },
+      "title": "Antimicrobial activity of α/β hybrid peptides incorporating tBu-β3,3Ac6c against methicillin-resistant Staphylococcus aureus",
+      "volume": "77",
+      "year": 2024
+    }
+  ],
+  "cTerminus": {
+    "description": "2-phenylethylamine",
+    "molarMass": 0.0,
+    "name": "PEA",
+    "pubchemCid": "1001",
+    "smiles": "NCCC1=CC=CC=C1",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1uZoQMls5R_nbSkESVmEuvw_Lo_bjgGQA&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24345",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 32.9005,
+      "activityMeasureForLysisGroup": {
+        "name": "20-30% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "24% Hemolysis",
+      "concentration": "50",
+      "id": 23502,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rabbit erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 13.1602,
+      "activityMeasureForLysisGroup": {
+        "name": "20-30% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "20% Hemolysis",
+      "concentration": "20",
+      "id": 23503,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rabbit erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.29005,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "16% Hemolysis",
+      "concentration": "5",
+      "id": 23504,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Rabbit erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 24345,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "N-lauril-carbamic acid, dodecylaminomethanoic acid",
+    "molarMass": 0.0,
+    "name": "C12-CA",
+    "pubchemCid": "3026654",
+    "smiles": "OC(NCCCCCCCCCCCC)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1OzSovFa6ypMrvQ3u5m1OoxAh7EcV583G&sz=w1000"
+  },
+  "name": "Lys-tBu-βAc6c",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KX",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7091965,
+      "lastUpdatedAt": "2026-09-05T05:07:42.40859",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCCCCCCCCCNC(=O)N[C@@H](CCCCN)C(=O)NC1(CC(=O)NCCc2ccccc2)CCC(C(C)(C)C)CC1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1JDdNCsgTHyKiSu0RqbtHDNIombhrB1w4&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "3.1",
+      "antibioticId": null,
+      "antibioticName": "Vancomycin",
+      "antibioticPeptideActivity": "0.31",
+      "fici": "0.11",
+      "id": 5476,
+      "peptideActivity": "25",
+      "peptideAntibioticActivity": "0.4",
+      "peptideId": 24345,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "Staphylococcus aureus ATCC 15187",
+        "name": "Staphylococcus aureus ATCC 15187"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 16.45025,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "25",
+      "id": 192423,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 65.801,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "100",
+      "id": 192424,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Acinetobacter baumannii MTCC 9869",
+        "name": "Acinetobacter baumannii MTCC 9869"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 16.45025,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "25",
+      "id": 192425,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 65.801,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "100",
+      "id": 192426,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 51299"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 32.9005,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "50",
+      "id": 192427,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 65.801,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": ">100",
+      "id": 192428,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Klebsiella pneumoniae ATCC 753888",
+        "name": "Klebsiella pneumoniae ATCC 753888"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 16.45025,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "25",
+      "id": 192429,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "MRSA",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 15187",
+        "name": "Staphylococcus aureus ATCC 15187"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 16.45025,
+      "activityMeasureGroup": {
+        "name": "MBC"
+      },
+      "activityMeasureValue": "MBC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "25",
+      "id": 192430,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "MRSA",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 15187",
+        "name": "Staphylococcus aureus ATCC 15187"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 16.45025,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1.5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "25",
+      "id": 192431,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "5 MDR clinical isolates",
+      "peptideId": 24345,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 24153,
+      "modificationType": {
+        "description": "4-tert-butyl-3,3-aminocyclohexane carboxylic acid",
+        "molarMass": 0.0,
+        "name": "tBu-βAc6c",
+        "pubchemCid": "60176721",
+        "smiles": "N[C@]1(CC(O)=O)CCC(C(C)(C)C)CC1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1SkksLhMV21_yC1p1oU7725Qv4iV3U3VL&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24345"
+}

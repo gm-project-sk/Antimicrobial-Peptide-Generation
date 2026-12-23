@@ -1,0 +1,245 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Ryge TS"
+        },
+        {
+          "description": "",
+          "name": "Hansen PR"
+        }
+      ],
+      "id": 29446,
+      "journal": {
+        "description": "JOURNAL OF PEPTIDE SCIENCE",
+        "name": "J Pept Sci"
+      },
+      "pages": "727-734",
+      "pubmed": {
+        "pubmedId": "16161020",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/16161020"
+      },
+      "title": "Novel lysine-peptoid hybrids with antibacterial properties",
+      "volume": "11",
+      "year": 2005
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_25011",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 34.2925,
+      "activityMeasureForLysisGroup": {
+        "name": "90-100% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "100% Hemolysis",
+      "concentration": "50",
+      "id": 24282,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 25011,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 25011,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Nnm-Npm(p-CH3)-Nnm-NNLe",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXXX",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093067,
+      "lastUpdatedAt": "2026-09-05T05:07:50.63565",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CCCCN(CC(N)=O)C(=O)CN(Cc1ccc2ccccc2c1)C(=O)CN(Cc1ccc(C)cc1)C(=O)CNCc1ccc2ccccc2c1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=13kYQdp61CaXUtzMwT_WZrIncp3A9ikfE&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.3716999,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "<2",
+      "id": 199058,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25011,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.1151,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3-6",
+      "id": 199059,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 25011,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 25174,
+      "modificationType": {
+        "description": "N-(1-Naphthylmethyl)glycine",
+        "molarMass": 0.0,
+        "name": "Nnm",
+        "pubchemCid": "13236055",
+        "smiles": "OC(CNCC1=CC2=CC=CC=C2C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1v23m-OhBokX6jEEHXh3Loy6E0eVBfFyY&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 25175,
+      "modificationType": {
+        "description": "N-(4-methylbenzyl)glycine",
+        "molarMass": 0.0,
+        "name": "Npm(p-CH3)",
+        "pubchemCid": "413852",
+        "smiles": "CC1=CC=C(CNCC(O)=O)C=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1RZFtcYwiWFzEEOeVchZHbpw4jQRluzSM&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 25176,
+      "modificationType": {
+        "description": "N-(1-Naphthylmethyl)glycine",
+        "molarMass": 0.0,
+        "name": "Nnm",
+        "pubchemCid": "13236055",
+        "smiles": "OC(CNCC1=CC2=CC=CC=C2C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1v23m-OhBokX6jEEHXh3Loy6E0eVBfFyY&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 25177,
+      "modificationType": {
+        "description": "N-Butylglycine",
+        "molarMass": 0.0,
+        "name": "NNLe",
+        "pubchemCid": "413376",
+        "smiles": "CCCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1SA7gxQMjwklEbqGaO-Df5uVYLFm_foGM&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_25011"
+}

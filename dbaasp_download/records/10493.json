@@ -1,0 +1,268 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Bionda N",
+          "name": "Bionda N"
+        },
+        {
+          "description": "Stawikowski M",
+          "name": "Stawikowski M"
+        },
+        {
+          "description": "Stawikowska R",
+          "name": "Stawikowska R"
+        },
+        {
+          "description": "",
+          "name": "Cudic M"
+        },
+        {
+          "description": "López-Vallejo F",
+          "name": "López-Vallejo F"
+        },
+        {
+          "description": "Treitl D",
+          "name": "Treitl D"
+        },
+        {
+          "description": "Medina-Franco J",
+          "name": "Medina-Franco J"
+        },
+        {
+          "description": "",
+          "name": "Cudic P"
+        }
+      ],
+      "id": 12192,
+      "journal": {
+        "description": "",
+        "name": "ChemMedChem"
+      },
+      "pages": "871-882",
+      "pubmed": {
+        "pubmedId": "22392790",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22392790"
+      },
+      "title": "Effects of cyclic lipodepsipeptide structural modulation on stability, antibacterial activity, and human cell toxicity.",
+      "volume": "7",
+      "year": 2012
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_10493",
+  "hemoliticCytotoxicActivities": [],
+  "id": 10493,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 3747,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "Fusaricidin A/LI-F04a 2",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "TvVxna",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7067101,
+      "lastUpdatedAt": "2026-09-05T05:04:47.565505",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(=O)N[C@@H]1C(=O)N[C@H](C(C)C)C(=O)N[C@@H](C(C)C)C(=O)N[C@H]([C@@H](C)O)C(=O)N[C@H](CC(N)=O)C(=O)N[C@H](C)C(=O)O[C@@H]1C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1igl7XB6HRK6hwEmrbRdj5B3PTBsJ_O_R&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 78564,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 10493,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33591"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 128.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">128",
+      "id": 78565,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "VRSA",
+      "peptideId": 10493,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus ATCC 700699"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 78566,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 512 µg/ml",
+      "peptideId": 10493,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli K-12 ATCC 29181",
+        "name": "Escherichia coli K-12 ATCC 29181"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 78567,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 512 µg/ml",
+      "peptideId": 10493,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae K6 ATCC 700603"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 8383,
+      "modificationType": {
+        "description": "D-allo-threonine, (2R,3R)-2-amino-3-hydroxybutanoic acid",
+        "molarMass": 0.0,
+        "name": "D-Allo-Thr",
+        "pubchemCid": "90624",
+        "smiles": "C[C@H]([C@H](C(O)=O)N)O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1YXt9KWFc6Jg_ZpQOAz43lp_95r9ntZOa&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_10493"
+}

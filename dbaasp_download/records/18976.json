@@ -1,0 +1,164 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Pérez-Picaso L",
+          "name": "Pérez-Picaso L"
+        },
+        {
+          "description": "Olivo HF",
+          "name": "Olivo HF"
+        },
+        {
+          "description": "Argotte-Ramos R",
+          "name": "Argotte-Ramos R"
+        },
+        {
+          "description": "Rodríguez-Gutiérrez M",
+          "name": "Rodríguez-Gutiérrez M"
+        },
+        {
+          "description": "Rios MY",
+          "name": "Rios MY"
+        }
+      ],
+      "id": 22503,
+      "journal": {
+        "description": "Bioorganic & Medicinal Chemistry Letters",
+        "name": "Bioorg Med Chem Lett"
+      },
+      "pages": "7048-7051",
+      "pubmed": {
+        "pubmedId": "23084276",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23084276"
+      },
+      "title": "Linear and cyclic dipeptides with antimalarial activity.",
+      "volume": "22",
+      "year": 2012
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18976",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18976,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 6206,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(Sar-Phe)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XF",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7082692,
+      "lastUpdatedAt": "2026-09-05T05:06:36.028664",
+      "manuallyEdited": false,
+      "pubChemCid": "71461298",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/71461298",
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccccc2)C1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ctVG_Bgr33ou5oKGOrG-k3JSMN4g_MGs&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 0.53399277,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "2.26",
+      "id": 148285,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 18976,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Plasmodium berghei"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Parasite"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 17699,
+      "modificationType": {
+        "description": "N-methylglycine, Sarcosine",
+        "molarMass": 0.0,
+        "name": "Sar",
+        "pubchemCid": "1088",
+        "smiles": "O=C(O)CNC",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=13hnqhPDl99LRs0KbgSVFYdJQpvEYtPhT&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18976"
+}

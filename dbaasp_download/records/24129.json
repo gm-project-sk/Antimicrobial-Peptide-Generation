@@ -1,0 +1,372 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": {
+    "description": "5-bromoindol-3-yl-acetic acid",
+    "molarMass": 0.0,
+    "name": "(5-Br-indol)Ac",
+    "pubchemCid": "96734",
+    "smiles": "O=C(O)CC1=CNC2=C1C=C(Br)C=C2",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13k7sCWfc1m0XYZLN4uA84SwLiNhOTRaF&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Molchanova N",
+          "name": "Molchanova N"
+        },
+        {
+          "description": "",
+          "name": "Hansen PR"
+        },
+        {
+          "description": "Damborg P",
+          "name": "Damborg P"
+        },
+        {
+          "description": "",
+          "name": "Franzyk H"
+        }
+      ],
+      "id": 28477,
+      "journal": {
+        "description": "JOURNAL OF PEPTIDE SCIENCE",
+        "name": "J Pept Sci"
+      },
+      "pages": "e3098",
+      "pubmed": {
+        "pubmedId": "29962075",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29962075"
+      },
+      "title": "Fluorinated antimicrobial lysine-based peptidomimetics with activity against methicillin-resistant Staphylococcus pseudintermedius",
+      "volume": "24",
+      "year": 2018
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24129",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 250.0,
+      "activityMeasureForLysisGroup": {
+        "name": "10-20% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "250",
+      "id": 23268,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24129,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 24129,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "5-bromoindol-3-yl-acetic acid",
+    "molarMass": 0.0,
+    "name": "(5-Br-indol)Ac",
+    "pubchemCid": "96734",
+    "smiles": "O=C(O)CC1=CNC2=C1C=C(Br)C=C2",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13k7sCWfc1m0XYZLN4uA84SwLiNhOTRaF&sz=w1000"
+  },
+  "name": "(Lys-βNPhe(F))5",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KXKXKXKXKX",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7091593,
+      "lastUpdatedAt": "2026-09-05T05:07:39.708644",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCCCC[C@H](NC(=O)CCN(Cc1ccc(F)cc1)C(=O)[C@H](CCCCN)NC(=O)CCN(Cc1ccccc1)C(=O)[C@H](CCCCN)NC(=O)CCN(Cc1ccc(F)cc1)C(=O)[C@H](CCCCN)NC(=O)CCN(Cc1ccc(F)cc1)C(=O)[C@H](CCCCN)NC(=O)Cc1c[nH]c2ccc(Br)cc12)C(=O)N(CCC(N)=O)Cc1ccc(F)cc1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1hQE4GkFXjzgpxXEIRtM6zLoxPNyPUkHN&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 190759,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 24129,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 190760,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 24129,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 190761,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 24129,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 190762,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSA",
+      "peptideId": 24129,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1-2",
+      "id": 190763,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "7 MSSP and MRSP dog isolates",
+      "peptideId": 24129,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus pseudintermedius"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 23791,
+      "modificationType": {
+        "description": "N-(4-fluoro)benzyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNPhe(F)",
+        "pubchemCid": "16768962",
+        "smiles": "OC(CCNCC1=CC=C(F)C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1aPyIWPLha4NGMz08LH5OHAyxBjE5BX3i&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 23792,
+      "modificationType": {
+        "description": "N-(4-fluoro)benzyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNPhe(F)",
+        "pubchemCid": "16768962",
+        "smiles": "OC(CCNCC1=CC=C(F)C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1aPyIWPLha4NGMz08LH5OHAyxBjE5BX3i&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 23793,
+      "modificationType": {
+        "description": "N-benzyl-beta-alanine, N-(phenylmethyl)-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNPhe",
+        "pubchemCid": "225173",
+        "smiles": "OC(CCNCC1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ZcPNis60iwlUavEhEm2S1v1eyfDPxUrY&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 23794,
+      "modificationType": {
+        "description": "N-(4-fluoro)benzyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNPhe(F)",
+        "pubchemCid": "16768962",
+        "smiles": "OC(CCNCC1=CC=C(F)C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1aPyIWPLha4NGMz08LH5OHAyxBjE5BX3i&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 23795,
+      "modificationType": {
+        "description": "N-(4-fluoro)benzyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNPhe(F)",
+        "pubchemCid": "16768962",
+        "smiles": "OC(CCNCC1=CC=C(F)C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1aPyIWPLha4NGMz08LH5OHAyxBjE5BX3i&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24129"
+}

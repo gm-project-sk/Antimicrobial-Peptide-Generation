@@ -1,0 +1,585 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Vaara M"
+        },
+        {
+          "description": "Siikanen O",
+          "name": "Siikanen O"
+        },
+        {
+          "description": "Apajalahti J",
+          "name": "Apajalahti J"
+        },
+        {
+          "description": "",
+          "name": "Fox JW"
+        },
+        {
+          "description": "",
+          "name": "Frimodt-Møller N"
+        },
+        {
+          "description": "He H",
+          "name": "He H"
+        },
+        {
+          "description": "Poudyal A",
+          "name": "Poudyal A"
+        },
+        {
+          "description": "",
+          "name": "Li J"
+        },
+        {
+          "description": "Nation RL",
+          "name": "Nation RL"
+        },
+        {
+          "description": "Vaara T",
+          "name": "Vaara T"
+        }
+      ],
+      "id": 21369,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "3341-3346 ",
+      "pubmed": {
+        "pubmedId": "20479195 ",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/20479195 "
+      },
+      "title": "A novel polymyxin derivative that lacks the fatty acid tail and carries only three positive charges has strong synergism with agents excluded by the intact outer membrane.",
+      "volume": "54 ",
+      "year": 2010
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_18028",
+  "hemoliticCytotoxicActivities": [],
+  "id": 18028,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Amide bond in the cycle (Lactam)",
+        "id": 22,
+        "intraChainBondTypeId": 0,
+        "name": "LAC"
+      },
+      "id": 5818,
+      "note": "",
+      "position1": 3,
+      "position2": 9,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Acetyl group",
+    "molarMass": 0.0,
+    "name": "ACT",
+    "smiles": "CC([*])=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=101kEVWh5VWCFj2TUW-may1j2l-IAGOYt&sz=w1000"
+  },
+  "name": "Polymyxin NAB741",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "TsXXfLXXT",
+  "sequenceLength": 9,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7081051,
+      "lastUpdatedAt": "2026-09-05T05:06:24.542633",
+      "manuallyEdited": false,
+      "pubChemCid": "53323381",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/53323381",
+      "smiles": "CC(=O)N[C@H](C(=O)N[C@H](CO)C(=O)N[C@H]1CCNC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CCN)NC1=O)[C@@H](C)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=12uaYVvuXBfd9i6qK8me0QxGRBEBlltsQ&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "4-16",
+      "antibioticId": null,
+      "antibioticName": "Rifampin",
+      "antibioticPeptideActivity": "0.016",
+      "fici": "0.129-0.126",
+      "id": 3531,
+      "peptideActivity": "32",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 18028,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "16-48",
+      "antibioticId": null,
+      "antibioticName": "Clarithromycin",
+      "antibioticPeptideActivity": "0.094-0.19",
+      "fici": "0.094-0.128",
+      "id": 3532,
+      "peptideActivity": "32",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 18028,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "4-12",
+      "antibioticId": null,
+      "antibioticName": "Rifampin",
+      "antibioticPeptideActivity": "0.047",
+      "fici": "0.111-0.129",
+      "id": 3533,
+      "peptideActivity": "40",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 18028,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Escherichia coli IH3080"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "12-16",
+      "antibioticId": null,
+      "antibioticName": "Clarithromycin",
+      "antibioticPeptideActivity": "0.125-0.25",
+      "fici": "0.126-0.135",
+      "id": 3534,
+      "peptideActivity": "40",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 18028,
+      "reference": "1",
+      "targetSpecie": {
+        "description": "",
+        "name": "Escherichia coli IH3080"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "12-32",
+      "antibioticId": null,
+      "antibioticName": "Rifampin",
+      "antibioticPeptideActivity": "0.5",
+      "fici": "0.125-0.141",
+      "id": 3535,
+      "peptideActivity": "40",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 18028,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Klebsiella pneumoniae ATCC 13883"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "12-24",
+      "antibioticId": null,
+      "antibioticName": "Clarithromycin",
+      "antibioticPeptideActivity": "1-2",
+      "fici": "0.167-0.292",
+      "id": 3536,
+      "peptideActivity": "40",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 18028,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Klebsiella pneumoniae ATCC 13883"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "6-32",
+      "antibioticId": null,
+      "antibioticName": "Rifampin",
+      "antibioticPeptideActivity": "0.016-0.023",
+      "fici": "0.126-0.129",
+      "id": 3537,
+      "peptideActivity": "32",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 18028,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Enterobacter cloacae ATCC 23355"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "48-96",
+      "antibioticId": null,
+      "antibioticName": "Clarithromycin",
+      "antibioticPeptideActivity": "0.5-0.75",
+      "fici": "0.135-0.141",
+      "id": 3538,
+      "peptideActivity": "32",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 18028,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Enterobacter cloacae ATCC 23355"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "1.5-4",
+      "antibioticId": null,
+      "antibioticName": "Rifampin",
+      "antibioticPeptideActivity": "0.094-0.19",
+      "fici": "0.131-0.158",
+      "id": 3539,
+      "peptideActivity": "84",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 18028,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "antibioticActivity": "8-16",
+      "antibioticId": null,
+      "antibioticName": "Clarithromycin",
+      "antibioticPeptideActivity": "0.5",
+      "fici": "0.156-0.208",
+      "id": 3540,
+      "peptideActivity": "84",
+      "peptideAntibioticActivity": "4",
+      "peptideId": 18028,
+      "reference": "1",
+      "targetSpecie": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 139902,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 18028,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 40.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "40",
+      "id": 139903,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 18028,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli IH3080"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 40.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "40",
+      "id": 139904,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 18028,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 13883"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "32",
+      "id": 139905,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 18028,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterobacter cloacae ATCC 23355"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 84.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "84",
+      "id": 139906,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 18028,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 16289,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 16290,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 16292,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 16293,
+      "modificationType": {
+        "description": "(S)-2,4-diaminobutyric acid ",
+        "molarMass": 0.0,
+        "name": "DAB",
+        "pubchemCid": "134490",
+        "smiles": "N[C@](CCN)([H])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1jYS8Ktv4MLEyKey4K3DlHCFkdeWMAPmE&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_18028"
+}

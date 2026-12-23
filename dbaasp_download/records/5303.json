@@ -1,0 +1,202 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Bessin Y"
+        },
+        {
+          "description": "",
+          "name": "Saint N"
+        },
+        {
+          "description": "",
+          "name": "Marri L"
+        },
+        {
+          "description": "",
+          "name": "Marchini D"
+        },
+        {
+          "description": "",
+          "name": "Molle G"
+        }
+      ],
+      "id": 5892,
+      "journal": {
+        "description": "BIOCHIMICA et BIOPHYSICA ACTA ",
+        "name": "Biochim Biophys Acta"
+      },
+      "pages": "148-156",
+      "pubmed": {
+        "pubmedId": "15581850",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/15581850"
+      },
+      "title": "Antibacterial activity and pore-forming properties of ceratotoxins: a mechanism of action based on the barrel stave model.",
+      "volume": "1667",
+      "year": 2004
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_5303",
+  "hemoliticCytotoxicActivities": [],
+  "id": 5303,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Ceratotoxin-A (17-36)",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "GKIALPIAKAALPVAAGLVG"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.15"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-1.37"
+    },
+    {
+      "name": "Net Charge",
+      "value": "2.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.73"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "8"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "111"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.57"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.22"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "25.57"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "180.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.37"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.96"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "GKIALPIAKAALPVAAGLVG",
+  "sequenceLength": 20,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7056964,
+      "lastUpdatedAt": "2026-09-05T05:03:40.276194",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CCCCN)NC(=O)CN)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(C)C)C(=O)N1CCC[C@H]1C(=O)N[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(C)C)C(=O)N1CCC[C@H]1C(=O)N[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)NCC(=O)O)C(C)C)C(C)C)[C@@H](C)CC",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1HrxlsqNbHwxqPw9TPQRLmwJbJ9EEiJ6Z&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 38196,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria-Bertani agar",
+        "name": "LBA"
+      },
+      "note": "Not active up to 1000 micro M",
+      "peptideId": 5303,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli LE392"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 4683,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "P36190",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P36190"
+    },
+    {
+      "description": "",
+      "id": 4684,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "O17512",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/O17512"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_5303"
+}

@@ -1,0 +1,328 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Molchanova N",
+          "name": "Molchanova N"
+        },
+        {
+          "description": "",
+          "name": "Hansen PR"
+        },
+        {
+          "description": "Damborg P",
+          "name": "Damborg P"
+        },
+        {
+          "description": "",
+          "name": "Franzyk H"
+        }
+      ],
+      "id": 28464,
+      "journal": {
+        "description": "JOURNAL OF PEPTIDE SCIENCE",
+        "name": "J Pept Sci"
+      },
+      "pages": "e3098",
+      "pubmed": {
+        "pubmedId": "29962075",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/29962075"
+      },
+      "title": "Fluorinated antimicrobial lysine-based peptidomimetics with activity against methicillin-resistant Staphylococcus pseudintermedius",
+      "volume": "24",
+      "year": 2018
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24116",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 500.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "3% Hemolysis",
+      "concentration": "500",
+      "id": 23255,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 24116,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 24116,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "(Lys-βNPe(F)-Lys-βNPe)2-Lys-βNPe(F)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "KXKXKXKXKX",
+  "sequenceLength": 10,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7091580,
+      "lastUpdatedAt": "2026-09-05T05:07:39.574326",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCCCC[C@H](NC(=O)CCN(CCc1ccccc1)C(=O)[C@H](CCCCN)NC(=O)CCN(CCc1ccc(F)cc1)C(=O)[C@H](CCCCN)NC(=O)CCN(CCc1ccccc1)C(=O)[C@H](CCCCN)NC(=O)CCN(CCc1ccc(F)cc1)C(=O)[C@@H](N)CCCCN)C(=O)N(CCC(N)=O)CCc1ccc(F)cc1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1JVNc_OWkhj62bUuFyF1bSXRMurm2kfTs&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 190700,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 24116,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1",
+      "id": 190701,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "MRSP dog isolate ST71",
+      "peptideId": 24116,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus pseudintermedius"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 190702,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 24116,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 190703,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 24116,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 23725,
+      "modificationType": {
+        "description": "N-4-fluoro-2-phenylethyl-β-alanine, 3-[2-(4-fluorophenyl)ethylamino]propanoic acid",
+        "molarMass": 0.0,
+        "name": "βNPe(F)",
+        "pubchemCid": "28830193",
+        "smiles": "OC(CCNCCC1=CC=C(F)C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1iG_QOB_mksJKJFo3RdcProsCAbbGxaYr&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 23726,
+      "modificationType": {
+        "description": "N-2-phenylethyl-β-alanine, 3-(2-phenylethylamino)propanoic acid",
+        "molarMass": 0.0,
+        "name": "βNpe",
+        "pubchemCid": "9877962",
+        "smiles": "OC(CCNCCC1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1BufIs6Dvf-hqoZg93_9YQ3jzhiqTRRwV&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 23727,
+      "modificationType": {
+        "description": "N-4-fluoro-2-phenylethyl-β-alanine, 3-[2-(4-fluorophenyl)ethylamino]propanoic acid",
+        "molarMass": 0.0,
+        "name": "βNPe(F)",
+        "pubchemCid": "28830193",
+        "smiles": "OC(CCNCCC1=CC=C(F)C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1iG_QOB_mksJKJFo3RdcProsCAbbGxaYr&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 23728,
+      "modificationType": {
+        "description": "N-2-phenylethyl-β-alanine, 3-(2-phenylethylamino)propanoic acid",
+        "molarMass": 0.0,
+        "name": "βNpe",
+        "pubchemCid": "9877962",
+        "smiles": "OC(CCNCCC1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1BufIs6Dvf-hqoZg93_9YQ3jzhiqTRRwV&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 23729,
+      "modificationType": {
+        "description": "N-4-fluoro-2-phenylethyl-β-alanine, 3-[2-(4-fluorophenyl)ethylamino]propanoic acid",
+        "molarMass": 0.0,
+        "name": "βNPe(F)",
+        "pubchemCid": "28830193",
+        "smiles": "OC(CCNCCC1=CC=C(F)C=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1iG_QOB_mksJKJFo3RdcProsCAbbGxaYr&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24116"
+}

@@ -1,0 +1,458 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Vestergaard M",
+          "name": "Vestergaard M"
+        },
+        {
+          "description": "Skive B",
+          "name": "Skive B"
+        },
+        {
+          "description": "Damborg P",
+          "name": "Damborg P"
+        },
+        {
+          "description": "Ingmer H",
+          "name": "Ingmer H"
+        },
+        {
+          "description": "",
+          "name": "Franzyk H"
+        }
+      ],
+      "id": 28170,
+      "journal": {
+        "description": "International Journal of Molecular Sciences",
+        "name": "Int J Mol Sci"
+      },
+      "pages": "5617",
+      "pubmed": {
+        "pubmedId": "34070683",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/34070683"
+      },
+      "title": "Peptide/β-Peptoid Hybrids with Activity against Vancomycin-Resistant Enterococci: Influence of Hydrophobicity and Structural Features on Antibacterial and Hemolytic Properties.",
+      "volume": "22",
+      "year": 2021
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_23846",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 400.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "2.6% Hemolysis",
+      "concentration": "400",
+      "id": 22927,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 23846,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 23846,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "(hArg-βNspe-Lys-βNspe)4",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXKXXXKXXXKXXXKX",
+  "sequenceLength": 16,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7091126,
+      "lastUpdatedAt": "2026-09-05T05:07:36.201798",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "C[C@@H](c1ccccc1)N(CCC(=O)N[C@@H](CCCCN)C(=O)N(CCC(=O)N[C@@H](CCCCNC(=N)N)C(=O)N(CCC(=O)N[C@@H](CCCCN)C(=O)N(CCC(=O)N[C@@H](CCCCNC(=N)N)C(=O)N(CCC(=O)N[C@@H](CCCCN)C(=O)N(CCC(N)=O)[C@@H](C)c1ccccc1)[C@@H](C)c1ccccc1)[C@@H](C)c1ccccc1)[C@@H](C)c1ccccc1)[C@@H](C)c1ccccc1)C(=O)C[C@H](CCCNC(=N)N)NC(=O)CCN(C(=O)[C@H](CCCCN)NC(=O)CCN(C(=O)[C@@H](N)CCCCNC(=N)N)[C@@H](C)c1ccccc1)[C@@H](C)c1ccccc1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=10C729Xe0lRKH4_3toKj-7rTh8ri54Ew8&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 188286,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23846,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecium ATCC 19434"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4-8",
+      "id": 188287,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Clinical isolates D344R, 3978, 2961,1798",
+      "peptideId": 23846,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecium"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 188288,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "",
+      "peptideId": 23846,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis ATCC 29212"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16-32",
+      "id": 188289,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth 2, Cation-Adjusted",
+        "name": "CAMHB"
+      },
+      "note": "Animal isolates 38262, 39002",
+      "peptideId": 23846,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 42.0,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "42",
+      "id": 188290,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 23846,
+      "ph": "",
+      "reference": "",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 22718,
+      "modificationType": {
+        "description": "L-Homoarginine",
+        "molarMass": 0.0,
+        "name": "hArg",
+        "pubchemCid": "9085",
+        "smiles": "NC(NCCCC[C@@](N)([H])C(O)=O)=N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1haHYrCjtubt4bRia-LXEObTvEv7EsUMn&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 22719,
+      "modificationType": {
+        "description": "N-(S)-1-phenylethyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNspe",
+        "pubchemCid": "767606",
+        "smiles": "OC(CCN[C@@H](C)C1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jh-wZ6rIXQoEgR0G2Kyg9DlE3fh5dy0W&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 22720,
+      "modificationType": {
+        "description": "N-(S)-1-phenylethyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNspe",
+        "pubchemCid": "767606",
+        "smiles": "OC(CCN[C@@H](C)C1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jh-wZ6rIXQoEgR0G2Kyg9DlE3fh5dy0W&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 22721,
+      "modificationType": {
+        "description": "Beta-homoarginine, (3S)-3-amino-6-(diaminomethylideneamino)hexanoic acid",
+        "molarMass": 0.0,
+        "name": "β-hArg",
+        "pubchemCid": "40148136",
+        "smiles": "N[C@@H](CCCNC(N)=N)CC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1YKGy15FzvlfM4Kmj6wyetAC5vrFHjNhB&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 22722,
+      "modificationType": {
+        "description": "N-(S)-1-phenylethyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNspe",
+        "pubchemCid": "767606",
+        "smiles": "OC(CCN[C@@H](C)C1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jh-wZ6rIXQoEgR0G2Kyg9DlE3fh5dy0W&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 22723,
+      "modificationType": {
+        "description": "N-(S)-1-phenylethyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNspe",
+        "pubchemCid": "767606",
+        "smiles": "OC(CCN[C@@H](C)C1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jh-wZ6rIXQoEgR0G2Kyg9DlE3fh5dy0W&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    },
+    {
+      "beforeModification": "",
+      "id": 22724,
+      "modificationType": {
+        "description": "L-Homoarginine",
+        "molarMass": 0.0,
+        "name": "hArg",
+        "pubchemCid": "9085",
+        "smiles": "NC(NCCCC[C@@](N)([H])C(O)=O)=N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1haHYrCjtubt4bRia-LXEObTvEv7EsUMn&sz=w1000"
+      },
+      "note": "",
+      "position": 9
+    },
+    {
+      "beforeModification": "",
+      "id": 22725,
+      "modificationType": {
+        "description": "N-(S)-1-phenylethyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNspe",
+        "pubchemCid": "767606",
+        "smiles": "OC(CCN[C@@H](C)C1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jh-wZ6rIXQoEgR0G2Kyg9DlE3fh5dy0W&sz=w1000"
+      },
+      "note": "",
+      "position": 10
+    },
+    {
+      "beforeModification": "",
+      "id": 22726,
+      "modificationType": {
+        "description": "N-(S)-1-phenylethyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNspe",
+        "pubchemCid": "767606",
+        "smiles": "OC(CCN[C@@H](C)C1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jh-wZ6rIXQoEgR0G2Kyg9DlE3fh5dy0W&sz=w1000"
+      },
+      "note": "",
+      "position": 12
+    },
+    {
+      "beforeModification": "",
+      "id": 22727,
+      "modificationType": {
+        "description": "L-Homoarginine",
+        "molarMass": 0.0,
+        "name": "hArg",
+        "pubchemCid": "9085",
+        "smiles": "NC(NCCCC[C@@](N)([H])C(O)=O)=N",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1haHYrCjtubt4bRia-LXEObTvEv7EsUMn&sz=w1000"
+      },
+      "note": "",
+      "position": 13
+    },
+    {
+      "beforeModification": "",
+      "id": 22728,
+      "modificationType": {
+        "description": "N-(S)-1-phenylethyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNspe",
+        "pubchemCid": "767606",
+        "smiles": "OC(CCN[C@@H](C)C1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jh-wZ6rIXQoEgR0G2Kyg9DlE3fh5dy0W&sz=w1000"
+      },
+      "note": "",
+      "position": 14
+    },
+    {
+      "beforeModification": "",
+      "id": 22729,
+      "modificationType": {
+        "description": "N-(S)-1-phenylethyl-beta-alanine",
+        "molarMass": 0.0,
+        "name": "βNspe",
+        "pubchemCid": "767606",
+        "smiles": "OC(CCN[C@@H](C)C1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jh-wZ6rIXQoEgR0G2Kyg9DlE3fh5dy0W&sz=w1000"
+      },
+      "note": "",
+      "position": 16
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23846"
+}

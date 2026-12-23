@@ -1,0 +1,381 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Houyvet B",
+          "name": "Houyvet B"
+        },
+        {
+          "description": "Zanuttini B",
+          "name": "Zanuttini B"
+        },
+        {
+          "description": "Corre E",
+          "name": "Corre E"
+        },
+        {
+          "description": "Le Corguillé G",
+          "name": "Le Corguillé G"
+        },
+        {
+          "description": "",
+          "name": "Henry J"
+        },
+        {
+          "description": "Zatylny-Gaudin C",
+          "name": "Zatylny-Gaudin C"
+        }
+      ],
+      "id": 14839,
+      "journal": {
+        "description": "",
+        "name": "Amino Acids"
+      },
+      "pages": "1573-1582",
+      "pubmed": {
+        "pubmedId": "30121851",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/30121851"
+      },
+      "title": "Design of antimicrobial peptides from a cuttlefish database.",
+      "volume": "50",
+      "year": 2018
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_12637",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 416.91,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "0% Hemolysis",
+      "concentration": "200",
+      "id": 11173,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 12637,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 12637,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "AT20",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "AKAFKKAFEKLAAVVPFGGT"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "1.30"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-0.37"
+    },
+    {
+      "name": "Net Charge",
+      "value": "3.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "10.71"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "13"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "129"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.21"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.36"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "4.68"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "90.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.80"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.94"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "AKAFKKAFEKLAAVVPFGGT",
+  "sequenceLength": 20,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7071186,
+      "lastUpdatedAt": "2026-09-05T05:05:15.644533",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](C)N)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@H](C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccccc1)C(=O)NCC(=O)NCC(=O)N[C@H](C(=O)O)[C@@H](C)O)C(C)C)C(C)C",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ABjlsFZ5vjj801FmiaKOtgT_XVYfogLp&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 97676,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Brain-Heart Infusion Broth",
+        "name": "BHIB"
+      },
+      "note": "Not active up to 250 µM",
+      "peptideId": 12637,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Listeria monocytogenes CIP 110871",
+        "name": "Listeria monocytogenes CIP 110871"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 97687,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "Not active up to 250 µM",
+      "peptideId": 12637,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Enterococcus faecalis CIP 76.117"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 97699,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Columbia Broth",
+        "name": "ColB"
+      },
+      "note": "Not active up to 250 µM",
+      "peptideId": 12637,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus CIP 53.156"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 97710,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "Not active up to 250 µM",
+      "peptideId": 12637,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Bacillus megaterium CIP 51.17",
+        "name": "Bacillus megaterium CIP 51.17"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 97722,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "Not active up to 250 µM",
+      "peptideId": 12637,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Escherichia coli CIP 54.8T",
+        "name": "Escherichia coli CIP 54.8T"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 97734,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "Not active up to 250 µM",
+      "peptideId": 12637,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Salmonella typhimurium CIP 103446",
+        "name": "Salmonella typhimurium CIP 103446"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 97745,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Peptone broth",
+        "name": "PB"
+      },
+      "note": "Not active up to 250 µM; PB with NaCl 15 g/L",
+      "peptideId": 12637,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Vibrio alginolyticus CIP 109819",
+        "name": "Vibrio alginolyticus CIP 109819"
+      },
+      "unit": null
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "-",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 97754,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Tryptone Soya Broth",
+        "name": "TSB"
+      },
+      "note": "Not active up to 250 µM",
+      "peptideId": 12637,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Aeromonas salmonicida CIP 103209T",
+        "name": "Aeromonas salmonicida CIP 103209T"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_12637"
+}

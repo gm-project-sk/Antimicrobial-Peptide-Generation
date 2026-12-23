@@ -1,0 +1,229 @@
+{
+  "CTerminus": null,
+  "NTerminus": {
+    "description": "Enanthic acid, Heptanoic acid",
+    "molarMass": 0.0,
+    "name": "C7",
+    "pubchemCid": "8094",
+    "smiles": "CCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13S0K5wsPgv85l1Nd3ZNwvzOdUx3mHLds&sz=w1000"
+  },
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Pomini AM",
+          "name": "Pomini AM"
+        },
+        {
+          "description": "Marsaioli AJ",
+          "name": "Marsaioli AJ"
+        }
+      ],
+      "id": 25731,
+      "journal": {
+        "description": "Journal of Natural Products",
+        "name": "J Nat Prod"
+      },
+      "pages": "1032-1036",
+      "pubmed": {
+        "pubmedId": "18465897",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/18465897"
+      },
+      "title": "Absolute configuration and antimicrobial activity of acylhomoserine lactones.",
+      "volume": "71",
+      "year": 2008
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_21679",
+  "hemoliticCytotoxicActivities": [],
+  "id": 21679,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 7527,
+      "note": "",
+      "position1": 1,
+      "position2": 1,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": {
+    "description": "Enanthic acid, Heptanoic acid",
+    "molarMass": 0.0,
+    "name": "C7",
+    "pubchemCid": "8094",
+    "smiles": "CCCCCCC(O)=O",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=13S0K5wsPgv85l1Nd3ZNwvzOdUx3mHLds&sz=w1000"
+  },
+  "name": "Homoserine lactone",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "X",
+  "sequenceLength": 1,
+  "smiles": [
+    {
+      "description": null,
+      "id": 344476,
+      "lastUpdatedAt": "2026-07-24T11:51:32.908726",
+      "manuallyEdited": false,
+      "pubChemCid": "443437",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/443437",
+      "smiles": "CCCCCCC(=O)N[C@H]1CCOC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1EjrBP62zrr2lWRk95TqySIkJI3mC_HGk&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5326,
+      "kingdom": {
+        "name": "Bacteria"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Pantoea ananatis",
+      "subkingdom": "Negabacteria"
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 171132,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "Not active up to 500 µg/ml",
+      "peptideId": 21679,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Bacillus cereus CCT 4060",
+        "name": "Bacillus cereus CCT 4060"
+      },
+      "unit": null
+    },
+    {
+      "activity": 500.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "500",
+      "id": 171133,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 21679,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Bacillus subtilis CCT 0089",
+        "name": "Bacillus subtilis CCT 0089"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 171134,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Not active up to 500 µg/ml",
+      "peptideId": 21679,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus CCT 1295",
+        "name": "Staphylococcus aureus CCT 1295"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 20376,
+      "modificationType": {
+        "description": "L-Homoserine",
+        "molarMass": 0.0,
+        "name": "HSer",
+        "pubchemCid": "12647",
+        "smiles": "N[C@@H](CCO)C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1nQRRqJjmjKIBzHiIVpo6GfLvSuuOTDu7&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_21679"
+}

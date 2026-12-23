@@ -1,0 +1,211 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Asfaw H",
+          "name": "Asfaw H"
+        },
+        {
+          "description": "Laqua K",
+          "name": "Laqua K"
+        },
+        {
+          "description": "Walkowska AM",
+          "name": "Walkowska AM"
+        },
+        {
+          "description": "Cunningham F",
+          "name": "Cunningham F"
+        },
+        {
+          "description": "Martinez-Martinez MS",
+          "name": "Martinez-Martinez MS"
+        },
+        {
+          "description": "Cuevas-Zurita JC",
+          "name": "Cuevas-Zurita JC"
+        },
+        {
+          "description": "Ballell-Pages L",
+          "name": "Ballell-Pages L"
+        },
+        {
+          "description": "Imming P",
+          "name": "Imming P"
+        }
+      ],
+      "id": 12120,
+      "journal": {
+        "description": "",
+        "name": "PLoS One"
+      },
+      "pages": "e0176088",
+      "pubmed": {
+        "pubmedId": "28423019",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28423019"
+      },
+      "title": "Design, synthesis and structure-activity relationship study of wollamide B; a new potential anti TB agent.",
+      "volume": "12",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_10431",
+  "hemoliticCytotoxicActivities": [],
+  "id": 10431,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 3741,
+      "note": "",
+      "position1": 1,
+      "position2": 6,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Wollamide B [W1l, l3W]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "lLWVNx",
+  "sequenceLength": 6,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7066987,
+      "lastUpdatedAt": "2026-09-05T05:04:46.782072",
+      "manuallyEdited": false,
+      "pubChemCid": "146000913",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/146000913",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@@H](CC(C)C)NC(=O)[C@@H](CCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](C(C)C)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1VEbKenmqn8R5Sn2PQ1IzXyTUP5alT7Ps&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 15.1588,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "20",
+      "id": 78059,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 10431,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium tuberculosis H37Rv"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 75.794,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "IC50"
+      },
+      "activityMeasureValue": "IC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">100",
+      "id": 78060,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10431,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human hepatocellular carcinoma HepG2"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Cancer"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Unknown",
+      "name": "Unknown"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 8342,
+      "modificationType": {
+        "description": "D-Ornithine",
+        "molarMass": 0.0,
+        "name": "D-Orn",
+        "pubchemCid": "57211671",
+        "smiles": "OC([C@@](N)([H])CCCN)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1WMdgrXVwL-JDXd9uUJfFKWwdrXOD0gV2&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_10431"
+}

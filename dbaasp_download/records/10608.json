@@ -1,0 +1,805 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Troeira Henriques S"
+        },
+        {
+          "description": "Lawrence N",
+          "name": "Lawrence N"
+        },
+        {
+          "description": "",
+          "name": "Chaousis S"
+        },
+        {
+          "description": "Ravipati AS",
+          "name": "Ravipati AS"
+        },
+        {
+          "description": "Cheneval O",
+          "name": "Cheneval O"
+        },
+        {
+          "description": "Benfield AH",
+          "name": "Benfield AH"
+        },
+        {
+          "description": "",
+          "name": "Elliott AG"
+        },
+        {
+          "description": "",
+          "name": "Kavanagh AM"
+        },
+        {
+          "description": "",
+          "name": "Cooper MA"
+        },
+        {
+          "description": "",
+          "name": "Chan LY"
+        },
+        {
+          "description": "",
+          "name": "Huang YH"
+        },
+        {
+          "description": "",
+          "name": "Craik DJ"
+        }
+      ],
+      "id": 12344,
+      "journal": {
+        "description": "ACS CHEMICAL BIOLOGY",
+        "name": "ACS Chem Biol"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "28741926",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/28741926"
+      },
+      "title": "Redesigned Spider Peptide with Improved Antimicrobial and Anticancer Properties.",
+      "volume": "",
+      "year": 2017
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_10608",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 154.2592,
+      "activityMeasureForLysisGroup": {
+        "name": "30-40% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "32.8±0.5% Hemolysis",
+      "concentration": "64",
+      "id": 9104,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 37.60068,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureForLysisValue": "CC50",
+      "concentration": "15.6±3.6",
+      "id": 9105,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Human foreskin fibroblasts (HFF)"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 37.35965,
+      "activityMeasureForLysisGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureForLysisValue": "CC50",
+      "concentration": "15.5±0.8",
+      "id": 9106,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human PBMC"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 10608,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cyclic diselenide",
+        "id": 44,
+        "intraChainBondTypeId": 0,
+        "name": "CDSe"
+      },
+      "id": 3874,
+      "note": "",
+      "position1": 2,
+      "position2": 15,
+      "type": {
+        "description": "Diselenide Bond (Se–Se) formed between two selenocysteine residues",
+        "id": 5,
+        "name": "DSeB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Sidechain Bond",
+        "id": 2,
+        "name": "SSB"
+      },
+      "cycleType": {
+        "description": "Cyclic diselenide",
+        "id": 44,
+        "intraChainBondTypeId": 0,
+        "name": "CDSe"
+      },
+      "id": 3875,
+      "note": "",
+      "position1": 6,
+      "position2": 11,
+      "type": {
+        "description": "Diselenide Bond (Se–Se) formed between two selenocysteine residues",
+        "id": 5,
+        "name": "DSeB"
+      }
+    },
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "N–C-termini bond",
+        "id": 11,
+        "intraChainBondTypeId": 0,
+        "name": "NCB"
+      },
+      "id": 3876,
+      "note": "",
+      "position1": 1,
+      "position2": 18,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclic Gomesin [PYA1G, C2,6,11,15SeCys]",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "GXRRLXYKQRXVTYXRGR",
+  "sequenceLength": 18,
+  "smiles": [
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C2 || You can find the tautomers' structures on the Help page.",
+      "id": 7067276,
+      "lastUpdatedAt": "2026-09-05T05:04:48.928718",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H]2C[Se][Se]C[C@H](NC(=O)[C@H](Cc3ccc(O)cc3)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]3C[Se][Se]C[C@H](NC1=O)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N3)C(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)N2",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1gf_mxPVj7HFqzbq6rzyZb2Mssr_Nsis6&sz=w1000"
+    },
+    {
+      "description": "This SMILES is generated based on the following tautomers:  || Arginine: C1 || You can find the tautomers' structures on the Help page.",
+      "id": 7067277,
+      "lastUpdatedAt": "2026-09-05T05:04:48.932056",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@@H]2C[Se][Se]C[C@H](NC(=O)[C@H](Cc3ccc(O)cc3)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]3C[Se][Se]C[C@H](NC1=O)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N3)C(=O)N[C@@H](CCCN=C(N)N)C(=O)NCC(=O)N[C@@H](CCCN=C(N)N)C(=O)NCC(=O)N2",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1OwgiManhn1bZvTOuPqVFiUd2YT1VDBtZ&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 19.2824,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4-8",
+      "id": 79905,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 38.5648,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 79906,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 25923"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 0.144618,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "0.03-0.06",
+      "id": 79907,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli CGSC 5167"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 38.5648,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8-16",
+      "id": 79908,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Klebsiella pneumoniae ATCC 700603"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 9.6412,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 79909,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Acinetobacter baumannii ATCC 19606"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 9.6412,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2-4",
+      "id": 79910,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa ATCC 27853"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 192.824,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E4",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": ">80",
+      "id": 79911,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Columbia blood agar",
+        "name": "CBA"
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Helicobacter pylori ATCC 43504"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 19.2824,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "4-8",
+      "id": 79912,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast nitrogen base medium",
+        "name": "YNB"
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Candida albicans ATCC 90028"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 2.4103,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E3",
+      "cfuGroup": {
+        "name": "1E3 - 1E4"
+      },
+      "concentration": "0.5-1",
+      "id": 79913,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Yeast nitrogen base medium",
+        "name": "YNB"
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Cryptococcus neoformans ATCC 208821"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 122.9253,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureValue": "CC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "51.0±4.6",
+      "id": 79914,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human gastric adenocarcinoma CRL-1739",
+        "name": "Human gastric adenocarcinoma CRL-1739"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 11.08738,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureValue": "CC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "4.6±0.2",
+      "id": 79915,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human skin melanoma MM96L"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 154.2592,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureValue": "CC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">64",
+      "id": 79916,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Human cervical carcinoma HeLa"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 90.38625,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureValue": "CC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "37.5±3.3",
+      "id": 79917,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human breast adenocarcinoma MCF-7"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 3.37442,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureValue": "CC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1.4±0.2",
+      "id": 79918,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Human myelogenous leukemia K562",
+        "name": "Human myelogenous leukemia K562"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 92.79655,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureValue": "CC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "38.5±4.8",
+      "id": 79919,
+      "ionicStrength": "",
+      "medium": {
+        "description": "",
+        "name": " "
+      },
+      "note": "",
+      "peptideId": 10608,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human promyelocytic leukemia HL-60"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Fungus"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 8877,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "P82358",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/P82358"
+    }
+  ],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 8709,
+      "modificationType": {
+        "description": "Selenocysteine",
+        "molarMass": 0.0,
+        "name": "Se-Cys",
+        "pubchemCid": "25076",
+        "smiles": "N[C@@H](C[SeH])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ZajzWoulELuhj2gqBWjoH7XHdY3kuJsQ&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 8710,
+      "modificationType": {
+        "description": "Selenocysteine",
+        "molarMass": 0.0,
+        "name": "Se-Cys",
+        "pubchemCid": "25076",
+        "smiles": "N[C@@H](C[SeH])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ZajzWoulELuhj2gqBWjoH7XHdY3kuJsQ&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 8711,
+      "modificationType": {
+        "description": "Selenocysteine",
+        "molarMass": 0.0,
+        "name": "Se-Cys",
+        "pubchemCid": "25076",
+        "smiles": "N[C@@H](C[SeH])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ZajzWoulELuhj2gqBWjoH7XHdY3kuJsQ&sz=w1000"
+      },
+      "note": "",
+      "position": 11
+    },
+    {
+      "beforeModification": "",
+      "id": 8712,
+      "modificationType": {
+        "description": "Selenocysteine",
+        "molarMass": 0.0,
+        "name": "Se-Cys",
+        "pubchemCid": "25076",
+        "smiles": "N[C@@H](C[SeH])C(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ZajzWoulELuhj2gqBWjoH7XHdY3kuJsQ&sz=w1000"
+      },
+      "note": "",
+      "position": 15
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_10608"
+}

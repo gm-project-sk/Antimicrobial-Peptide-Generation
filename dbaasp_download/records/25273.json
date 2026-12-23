@@ -1,0 +1,270 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [
+    {
+      "activityMeasureGroup": {
+        "description": "50% Biofilm Inhibitory Concentration",
+        "name": "MBIC50"
+      },
+      "activityMeasureValue": "MBIC50",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1800",
+      "id": 2469,
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "LBB with 2% glucose",
+      "peptideId": 25273,
+      "reference": "1",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Li L"
+        },
+        {
+          "description": "Xu Z",
+          "name": "Xu Z"
+        },
+        {
+          "description": "",
+          "name": "Cao R"
+        },
+        {
+          "description": "",
+          "name": "Li J"
+        },
+        {
+          "description": "",
+          "name": "Wu CJ"
+        },
+        {
+          "description": "",
+          "name": "Wang Y"
+        },
+        {
+          "description": "",
+          "name": "Zhu H"
+        }
+      ],
+      "id": 29714,
+      "journal": {
+        "description": "iScience",
+        "name": "iScience"
+      },
+      "pages": "107048",
+      "pubmed": {
+        "pubmedId": "37360689",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/37360689"
+      },
+      "title": "Effects of hydroxyl group in cyclo(Pro-Tyr)-like cyclic dipeptides on their anti-QS activity and self-assembly",
+      "volume": "26",
+      "year": 2023
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPN_25273",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "",
+      "concentration": "NA",
+      "id": 24440,
+      "ionicStrength": "",
+      "note": "Not active up to 4 mM",
+      "peptideId": 25273,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "description": "",
+        "name": "Mouse fibroblasts NIH 3T3"
+      },
+      "unit": null
+    }
+  ],
+  "id": 25273,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Mainchain-Mainchain Bond",
+        "id": 1,
+        "name": "MMB"
+      },
+      "cycleType": {
+        "description": "2,5-Diketopiperazine",
+        "id": 20,
+        "intraChainBondTypeId": 0,
+        "name": "DKP"
+      },
+      "id": 8998,
+      "note": "",
+      "position1": 1,
+      "position2": 2,
+      "type": {
+        "description": "Amide Bond",
+        "id": 26139,
+        "name": "AMD"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Cyclo(L-Hyp-L-Tyr)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XY",
+  "sequenceLength": 2,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7093635,
+      "lastUpdatedAt": "2026-09-05T05:07:54.271456",
+      "manuallyEdited": false,
+      "pubChemCid": "139587626",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/139587626",
+      "smiles": "O=C1N[C@@H](Cc2ccc(O)cc2)C(=O)N2C[C@H](O)C[C@@H]12",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ExoGH6qBGlB4OmjAoIAcmGrdF0z5s6Ur&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 5752,
+      "kingdom": {
+        "description": "",
+        "name": "Fungi"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Penicillium chrysogenum",
+      "subkingdom": ""
+    }
+  ],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Nonribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 326.15997,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "1800",
+      "id": 200427,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Luria Bertani Broth",
+        "name": "LBB"
+      },
+      "note": "",
+      "peptideId": 25273,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Pseudomonas aeruginosa PAO1"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 1111111.0,
+      "activityMeasureGroup": null,
+      "activityMeasureValue": "",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "NA",
+      "id": 200428,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Not active up to 5 mM",
+      "peptideId": 25273,
+      "ph": "",
+      "reference": "",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human lung carcinoma A549"
+      },
+      "unit": null
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    },
+    {
+      "description": "",
+      "name": "Biofilm"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Membrane Protein"
+    },
+    {
+      "description": "Quorum Sensing",
+      "name": "Quorum Sensing"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 25266,
+      "modificationType": {
+        "description": "trans-4-hydroxy-L-proline, (4R)-4-hydroxy-L-proline",
+        "molarMass": 0.0,
+        "name": "trans-4-Hyp",
+        "pubchemCid": "5810",
+        "smiles": "O=C(O)[C@H]1NC[C@H](O)C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1sEbdXEWkcc3Y1FaIVEl03oS5n_pcSyII&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPN_25273"
+}

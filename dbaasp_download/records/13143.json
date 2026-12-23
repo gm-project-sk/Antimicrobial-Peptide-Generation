@@ -1,0 +1,305 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Mojsoska B"
+        },
+        {
+          "description": "Zuckermann RN",
+          "name": "Zuckermann RN"
+        },
+        {
+          "description": "",
+          "name": "Jenssen H"
+        }
+      ],
+      "id": 15483,
+      "journal": {
+        "description": "ANTIMICROBIAL AGENTS AND CHEMOTHERAPY",
+        "name": "Antimicrob Agents Chemother"
+      },
+      "pages": "4112-4120",
+      "pubmed": {
+        "pubmedId": "25941221",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/25941221"
+      },
+      "title": "Structure-activity relationship study of novel peptoids that mimic the structure of antimicrobial peptides.",
+      "volume": "59",
+      "year": 2015
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_13143",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 32.0,
+      "activityMeasureForLysisGroup": {
+        "name": "0-10% Hemolysis"
+      },
+      "activityMeasureForLysisValue": "10% Hemolysis",
+      "concentration": "32",
+      "id": 11819,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 13143,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human erythrocytes"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "id": 13143,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "(Nae)4-(NTrp)4",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXXXXXXX",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7072091,
+      "lastUpdatedAt": "2026-09-05T05:05:22.056956",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NCCNCC(=O)N(CCN)CC(=O)N(CCN)CC(=O)N(CCN)CC(=O)N(CCc1cc2ccccc2[nH]1)CC(=O)N(CCc1cc2ccccc2[nH]1)CC(=O)N(CCc1cc2ccccc2[nH]1)CC(=O)N(CCc1cc2ccccc2[nH]1)CC(N)=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1QEvlS0JIW055ejvdxrImCTLk9oyoVxpa&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5-8E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "4",
+      "id": 102937,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13143,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 16.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "2E5-8E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "16",
+      "id": 102938,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 13143,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Escherichia coli ATCC 25922"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 11715,
+      "modificationType": {
+        "description": "N-(2-aminoethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "Nae",
+        "pubchemCid": "428913",
+        "smiles": "NCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1EwhSWVzMA644B1zx8a02Sh0U1xgJydR8&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 11716,
+      "modificationType": {
+        "description": "N-(2-aminoethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "Nae",
+        "pubchemCid": "428913",
+        "smiles": "NCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1EwhSWVzMA644B1zx8a02Sh0U1xgJydR8&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 11717,
+      "modificationType": {
+        "description": "N-(2-aminoethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "Nae",
+        "pubchemCid": "428913",
+        "smiles": "NCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1EwhSWVzMA644B1zx8a02Sh0U1xgJydR8&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 11718,
+      "modificationType": {
+        "description": "N-(2-aminoethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "Nae",
+        "pubchemCid": "428913",
+        "smiles": "NCCNCC(O)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1EwhSWVzMA644B1zx8a02Sh0U1xgJydR8&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    },
+    {
+      "beforeModification": "",
+      "id": 11719,
+      "modificationType": {
+        "description": "N-(2-indolethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "NTrp",
+        "pubchemCid": "141232591",
+        "smiles": "OC(CNCCC1=CC2=C(C=CC=C2)N1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Ps8HPgJoJrDTyvsOvOlqazNDzmIgZRLK&sz=w1000"
+      },
+      "note": "",
+      "position": 5
+    },
+    {
+      "beforeModification": "",
+      "id": 11720,
+      "modificationType": {
+        "description": "N-(2-indolethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "NTrp",
+        "pubchemCid": "141232591",
+        "smiles": "OC(CNCCC1=CC2=C(C=CC=C2)N1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Ps8HPgJoJrDTyvsOvOlqazNDzmIgZRLK&sz=w1000"
+      },
+      "note": "",
+      "position": 6
+    },
+    {
+      "beforeModification": "",
+      "id": 11721,
+      "modificationType": {
+        "description": "N-(2-indolethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "NTrp",
+        "pubchemCid": "141232591",
+        "smiles": "OC(CNCCC1=CC2=C(C=CC=C2)N1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Ps8HPgJoJrDTyvsOvOlqazNDzmIgZRLK&sz=w1000"
+      },
+      "note": "",
+      "position": 7
+    },
+    {
+      "beforeModification": "",
+      "id": 11722,
+      "modificationType": {
+        "description": "N-(2-indolethyl)-glycine",
+        "molarMass": 0.0,
+        "name": "NTrp",
+        "pubchemCid": "141232591",
+        "smiles": "OC(CNCCC1=CC2=C(C=CC=C2)N1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Ps8HPgJoJrDTyvsOvOlqazNDzmIgZRLK&sz=w1000"
+      },
+      "note": "",
+      "position": 8
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_13143"
+}

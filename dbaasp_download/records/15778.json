@@ -1,0 +1,217 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Si Y",
+          "name": "Si Y"
+        },
+        {
+          "description": "",
+          "name": "Liu S"
+        },
+        {
+          "description": "",
+          "name": "Liu X"
+        },
+        {
+          "description": "Jacobs JL",
+          "name": "Jacobs JL"
+        },
+        {
+          "description": "",
+          "name": "Cheng M"
+        },
+        {
+          "description": "Niu Y",
+          "name": "Niu Y"
+        },
+        {
+          "description": "Jin Q",
+          "name": "Jin Q"
+        },
+        {
+          "description": "",
+          "name": "Wang T"
+        },
+        {
+          "description": "",
+          "name": "Yang W"
+        }
+      ],
+      "id": 18550,
+      "journal": {
+        "description": "Hepatology",
+        "name": "Hepatology"
+      },
+      "pages": "507-515",
+      "pubmed": {
+        "pubmedId": "22378192",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/22378192"
+      },
+      "title": "A human claudin-1-derived peptide inhibits hepatitis C virus entry.",
+      "volume": "56",
+      "year": 2012
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_15778",
+  "hemoliticCytotoxicActivities": [],
+  "id": 15778,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": "",
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Claudin-1 (5-22)",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "GLQLLGFILAFLGWIGAI"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.86"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "-1.98"
+    },
+    {
+      "name": "Net Charge",
+      "value": "0.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "3.50"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "9"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "109"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.86"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.37"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "1144.79"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "120.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "0.45"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "0.80"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "GLQLLGFILAFLGWIGAI",
+  "sequenceLength": 18,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7076795,
+      "lastUpdatedAt": "2026-09-05T05:05:55.413888",
+      "manuallyEdited": false,
+      "pubChemCid": "71596870",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/71596870",
+      "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](C)NC(=O)CNC(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CC(C)C)NC(=O)CN)[C@@H](C)CC)[C@@H](C)CC)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1Jn2ljYKNyEBdiJJVERyd5FxBiNQCmlWB&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": {
+    "protocolDescription": "Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD. TIP3P water/250 mM NaCl/310K/CHARMM36m. Note that interactions with periodic self are possible given box dimensions derived from starting conformation. For protocol details see https://doi.org/10.1093/nar/gkaa991",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 47.55925,
+      "activityMeasureGroup": {
+        "description": "50% Inhibition of Infection",
+        "name": "IC50 I"
+      },
+      "activityMeasureValue": "IC50 I",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": ">25",
+      "id": 121132,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "Inhibition of HCVpp infection of Huh7.5.1 cells",
+      "peptideId": 15778,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Hepatitis C virus (HCV) PsV",
+        "name": "Hepatitis C virus (HCV) PsV"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Virus"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "",
+      "name": "Virus entry"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 12963,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that may represent a peptide precursor.",
+        "name": "Probable Precursor"
+      },
+      "uniprotId": "O95832",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/O95832"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_15778"
+}

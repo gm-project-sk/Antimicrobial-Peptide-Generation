@@ -1,0 +1,317 @@
+{
+  "CTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Fleck BS",
+          "name": "Fleck BS"
+        },
+        {
+          "description": "Mukherjee D",
+          "name": "Mukherjee D"
+        },
+        {
+          "description": "Tram NDT",
+          "name": "Tram NDT"
+        },
+        {
+          "description": "Ee PLR",
+          "name": "Ee PLR"
+        },
+        {
+          "description": "Schepers U",
+          "name": "Schepers U"
+        }
+      ],
+      "id": 28113,
+      "journal": {
+        "description": "Frontiers in Bioscience-Landmark",
+        "name": "Front Biosci (Landmark Ed)"
+      },
+      "pages": "64",
+      "pubmed": {
+        "pubmedId": "35227007",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/35227007"
+      },
+      "title": "Novel tetrameric cell penetrating antimicrobial peptoids effective against mycobacteria and drug-resistant Staphylococcus aureus",
+      "volume": "27",
+      "year": 2022
+    }
+  ],
+  "cTerminus": {
+    "description": "Amide, NH2",
+    "molarMass": 0.0,
+    "name": "AMD",
+    "smiles": "N[*]",
+    "smilesImageUrl": "https://drive.google.com/thumbnail?id=1kgrv2JQirvX7vSPNPpNbVE4IU4Pvi3_H&sz=w1000"
+  },
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_23792",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 32.8845,
+      "activityMeasureForLysisGroup": {
+        "name": "50-60% Cytotoxicity"
+      },
+      "activityMeasureForLysisValue": "50% Cytotoxicity",
+      "concentration": "50",
+      "id": 22856,
+      "ionicStrength": "",
+      "note": "",
+      "peptideId": 23792,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Human embryonic kidney HEK293T cells"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "id": 23792,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Nphb-Npfb-Nphe-Npfb",
+  "noteReference": "<p>Cell penetrating capabilities reported in HeLa and RAW 264.7 macrophage cells<br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "XXXX",
+  "sequenceLength": 4,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7091067,
+      "lastUpdatedAt": "2026-09-05T05:07:35.62217",
+      "manuallyEdited": false,
+      "pubChemCid": null,
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/null",
+      "smiles": "NC(=O)CN(Cc1ccc(F)cc1)C(=O)CN(Cc1ccccc1)C(=O)CN(Cc1ccc(F)cc1)C(=O)CNCc1ccc(O)cc1",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1SaswhoW9bcAvPo43daF8jADyz2jd5DqH&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 1.0259963,
+      "activityMeasureGroup": {
+        "name": "MIC90"
+      },
+      "activityMeasureValue": "MIC90",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1.56",
+      "id": 187906,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "also for MDR clinical isolate DM0004583R",
+      "peptideId": 23792,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Staphylococcus aureus ATCC 29737"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 4.1105623,
+      "activityMeasureGroup": {
+        "name": "MIC90"
+      },
+      "activityMeasureValue": "MIC90",
+      "cfu": "1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "3.12-6.25",
+      "id": 187907,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MDR Clinical isolates DM4299, DM1455, DR09808R",
+      "peptideId": 23792,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 6.050748,
+      "activityMeasureGroup": {
+        "name": "MIC90"
+      },
+      "activityMeasureValue": "MIC90",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "9.2",
+      "id": 187908,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 23792,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Mycobacterium bovis BCG"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 22.756073,
+      "activityMeasureGroup": {
+        "name": "MIC90"
+      },
+      "activityMeasureValue": "MIC90",
+      "cfu": "5E6",
+      "cfuGroup": {
+        "name": "1E6 - 1E7"
+      },
+      "concentration": "34.6",
+      "id": 187909,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Middlebrook 7H9 Broth",
+        "name": "M7H9B"
+      },
+      "note": "",
+      "peptideId": 23792,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Mycobacterium chelonae subsp. chelonae",
+        "name": "Mycobacterium chelonae subsp. chelonae"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [
+    {
+      "beforeModification": "",
+      "id": 22476,
+      "modificationType": {
+        "description": "N-(4-Hydroxybenzyl)glycine",
+        "molarMass": 0.0,
+        "name": "Nphb",
+        "pubchemCid": "15384589",
+        "smiles": "OC1=CC=C(CNCC(O)=O)C=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1ZGs2pA3HwPe35mdExprg8P9NXs0UBGmh&sz=w1000"
+      },
+      "note": "",
+      "position": 1
+    },
+    {
+      "beforeModification": "",
+      "id": 22477,
+      "modificationType": {
+        "description": "N-(4-fluorobenzyl)glycine",
+        "molarMass": 0.0,
+        "name": "Npm(p-F)",
+        "pubchemCid": "308230",
+        "smiles": "FC1=CC=C(CNCC(O)=O)C=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1GJ6MZmA5jHWtBSC1b-DUBGeV4nQq2rKm&sz=w1000"
+      },
+      "note": "",
+      "position": 2
+    },
+    {
+      "beforeModification": "",
+      "id": 22478,
+      "modificationType": {
+        "description": "N-(phenylmethyl)-glycine, N-Benzylglycine, Nphe",
+        "molarMass": 0.0,
+        "name": "Npm",
+        "pubchemCid": "86965",
+        "smiles": "OC(CNCC1=CC=CC=C1)=O",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1G2FkLZOtE-49dxflBNbflCg76v6IjkSW&sz=w1000"
+      },
+      "note": "",
+      "position": 3
+    },
+    {
+      "beforeModification": "",
+      "id": 22479,
+      "modificationType": {
+        "description": "N-(4-fluorobenzyl)glycine",
+        "molarMass": 0.0,
+        "name": "Npm(p-F)",
+        "pubchemCid": "308230",
+        "smiles": "FC1=CC=C(CNCC(O)=O)C=C1",
+        "smilesImageUrl": "https://drive.google.com/thumbnail?id=1GJ6MZmA5jHWtBSC1b-DUBGeV4nQq2rKm&sz=w1000"
+      },
+      "note": "",
+      "position": 4
+    }
+  ],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_23792"
+}

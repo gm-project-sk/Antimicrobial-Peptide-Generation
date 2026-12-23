@@ -1,0 +1,366 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Malkawi E",
+          "name": "Malkawi E"
+        },
+        {
+          "description": "Parmar A",
+          "name": "Parmar A"
+        },
+        {
+          "description": "",
+          "name": "Das S"
+        },
+        {
+          "description": "Newire E",
+          "name": "Newire E"
+        },
+        {
+          "description": "Jones CM",
+          "name": "Jones CM"
+        },
+        {
+          "description": "",
+          "name": "et al."
+        },
+        {
+          "description": "Singh I",
+          "name": "Singh I"
+        }
+      ],
+      "id": 28840,
+      "journal": {
+        "description": "JOURNAL OF MEDICINAL CHEMISTRY",
+        "name": "J Med Chem"
+      },
+      "pages": "",
+      "pubmed": {
+        "pubmedId": "40957081",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/40957081"
+      },
+      "title": "Novltex: A New Class of Antibiotics with Potent Activity against Multidrug-Resistant Bacterial Pathogens─Design, Synthesis, and Biological Evaluation.",
+      "volume": "doi: 10.1021/acs.jmedchem.5c01193",
+      "year": 2025
+    },
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "Brunicardi JEH",
+          "name": "Brunicardi JEH"
+        },
+        {
+          "description": "Griffin JH",
+          "name": "Griffin JH"
+        },
+        {
+          "description": "Ferracane MJ",
+          "name": "Ferracane MJ"
+        },
+        {
+          "description": "Kreutzer AG",
+          "name": "Kreutzer AG"
+        },
+        {
+          "description": "Small J",
+          "name": "Small J"
+        },
+        {
+          "description": "Mendoza AT",
+          "name": "Mendoza AT"
+        },
+        {
+          "description": "Ziller JW",
+          "name": "Ziller JW"
+        },
+        {
+          "description": "Nowick JS",
+          "name": "Nowick JS"
+        }
+      ],
+      "id": 28872,
+      "journal": {
+        "description": "Journal of Organic Chemistry",
+        "name": "J Org Chem"
+      },
+      "pages": "12479-12484",
+      "pubmed": {
+        "pubmedId": "39178334",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/39178334"
+      },
+      "title": "Structure-Activity Relationship Studies of the Peptide Antibiotic Clovibactin",
+      "volume": "89",
+      "year": 2024
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPS_24463",
+  "hemoliticCytotoxicActivities": [],
+  "id": 24463,
+  "interchainBonds": [],
+  "intrachainBonds": [
+    {
+      "chainParticipating": {
+        "description": "Sidechain-Mainchain Bond",
+        "id": 3,
+        "name": "SMB"
+      },
+      "cycleType": {
+        "description": "Cyclic ester (Lactone)",
+        "id": 21,
+        "intraChainBondTypeId": 0,
+        "name": "LCN"
+      },
+      "id": 8741,
+      "note": "",
+      "position1": 5,
+      "position2": 8,
+      "type": {
+        "description": "Ester bond",
+        "id": 1,
+        "name": "EST"
+      }
+    }
+  ],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Novltex 4, Clovibactin D-Thr5",
+  "noteReference": "<p><br></p>",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": null,
+  "pubChem": null,
+  "sequence": "FlkStALL",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7092224,
+      "lastUpdatedAt": "2026-09-05T05:07:44.044163",
+      "manuallyEdited": false,
+      "pubChemCid": "146342523",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/146342523",
+      "smiles": "CC(C)C[C@@H]1NC(=O)[C@H](C)NC(=O)[C@H](NC(=O)[C@H](CO)NC(=O)[C@@H](CCCCN)NC(=O)[C@@H](CC(C)C)NC(=O)[C@@H](N)Cc2ccccc2)[C@H](C)OC(=O)[C@H](CC(C)C)NC1=O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=19mBnqRZOyh_BAeDCvHK_UIqMHRfd_uW3&sz=w1000"
+    }
+  ],
+  "sourceGenes": [],
+  "structureModel": null,
+  "synergies": [],
+  "synthesisType": {
+    "name": "Synthetic"
+  },
+  "targetActivities": [
+    {
+      "activity": 4.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "1E5-1E6",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2-4",
+      "id": 193465,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 24463,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 33591"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 1.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "1",
+      "id": 193704,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24463,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Bacillus subtilis ATCC 6051"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 2.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "2",
+      "id": 193705,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24463,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus epidermidis ATCC 14990"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 193706,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24463,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "name": "Staphylococcus aureus ATCC 29213"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 8.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": "8",
+      "id": 193707,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "MRSA",
+      "peptideId": 24463,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "Staphylococcus aureus ATCC 700698",
+        "name": "Staphylococcus aureus ATCC 700698"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    },
+    {
+      "activity": 32.0,
+      "activityMeasureGroup": {
+        "name": "MIC"
+      },
+      "activityMeasureValue": "MIC",
+      "cfu": "5E5",
+      "cfuGroup": {
+        "name": "1E5 - 1E6"
+      },
+      "concentration": ">32",
+      "id": 193708,
+      "ionicStrength": "",
+      "medium": {
+        "description": "Mueller Hinton Broth",
+        "name": "MHB"
+      },
+      "note": "",
+      "peptideId": 24463,
+      "ph": "",
+      "reference": "2",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Escherichia coli ATCC 10798"
+      },
+      "unit": {
+        "description": "",
+        "name": "µg/ml"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Gram+"
+    },
+    {
+      "name": "Gram-"
+    }
+  ],
+  "targetObjects": [
+    {
+      "description": "Cell wall precursor Lipid II",
+      "name": "Lipid II"
+    }
+  ],
+  "uniprots": [],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPS_24463"
+}

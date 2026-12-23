@@ -1,0 +1,288 @@
+{
+  "CTerminus": null,
+  "NTerminus": null,
+  "antibiofilmActivities": [],
+  "articles": [
+    {
+      "additional": "",
+      "authors": [
+        {
+          "description": "",
+          "name": "Wang R"
+        },
+        {
+          "description": "",
+          "name": "Chen T"
+        },
+        {
+          "description": "",
+          "name": "Zhou M"
+        },
+        {
+          "description": "",
+          "name": "Wang L"
+        },
+        {
+          "description": "",
+          "name": "Shaw C"
+        }
+      ],
+      "id": 4671,
+      "journal": {
+        "description": "REGULATORY PEPTIDES",
+        "name": "Regul Pept"
+      },
+      "pages": "14-21",
+      "pubmed": {
+        "pubmedId": "23518460",
+        "pubmedUrl": "http://www.ncbi.nlm.nih.gov/pubmed/23518460"
+      },
+      "title": "PsT-1: a new tryptophyllin peptide from the skin secretion of Waxy Monkey Leaf Frog, Phyllomedusa sauvagei.",
+      "volume": "184",
+      "year": 2013
+    }
+  ],
+  "cTerminus": null,
+  "complexity": {
+    "name": "Monomer"
+  },
+  "coordinationBonds": [],
+  "dbaaspId": "DBAASPR_4274",
+  "hemoliticCytotoxicActivities": [
+    {
+      "activity": 1111111.0,
+      "activityMeasureForLysisGroup": null,
+      "activityMeasureForLysisValue": "-",
+      "concentration": "NA",
+      "id": 3098,
+      "ionicStrength": "",
+      "note": "Not active up to 160 micro M",
+      "peptideId": 4274,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetCell": {
+        "name": "Horse erythrocytes"
+      },
+      "unit": null
+    }
+  ],
+  "id": 4274,
+  "interchainBonds": [],
+  "intrachainBonds": [],
+  "majorName": null,
+  "monomers": [],
+  "nTerminus": null,
+  "name": "Tryptophyllin-1, PsT-1",
+  "noteReference": "",
+  "opms": [],
+  "pdbs": [],
+  "physicoChemicalProperties": [
+    {
+      "name": "ID",
+      "value": "KPPPWVPV"
+    },
+    {
+      "name": "Normalized Hydrophobic Moment",
+      "value": "0.40"
+    },
+    {
+      "name": "Normalized Hydrophobicity",
+      "value": "0.35"
+    },
+    {
+      "name": "Net Charge",
+      "value": "1.00"
+    },
+    {
+      "name": "Isoelectric Point",
+      "value": "9.90"
+    },
+    {
+      "name": "Penetration Depth",
+      "value": "30"
+    },
+    {
+      "name": "Tilt Angle",
+      "value": "138"
+    },
+    {
+      "name": "Disordered Conformation Propensity",
+      "value": "0.01"
+    },
+    {
+      "name": "Linear Moment",
+      "value": "0.50"
+    },
+    {
+      "name": "Propensity to in vitro Aggregation",
+      "value": "0.00"
+    },
+    {
+      "name": "Angle Subtended by the Hydrophobic Residues",
+      "value": "50.00"
+    },
+    {
+      "name": "Amphiphilicity Index",
+      "value": "1.33"
+    },
+    {
+      "name": "Propensity to PPII coil",
+      "value": "1.59"
+    }
+  ],
+  "pubChem": null,
+  "sequence": "KPPPWVPV",
+  "sequenceLength": 8,
+  "smiles": [
+    {
+      "description": null,
+      "id": 7055035,
+      "lastUpdatedAt": "2026-09-05T05:03:26.867867",
+      "manuallyEdited": false,
+      "pubChemCid": "10011026",
+      "pubChemCidUrl": "http://pubchem.ncbi.nlm.nih.gov/compound/10011026",
+      "smiles": "CC(C)[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CCCCN)C(C)C)C(=O)O",
+      "smilesImageUrl": "https://drive.google.com/thumbnail?id=1DyhKrvhYewqd9ppbZxtUeNKwJibe33zw&sz=w1000"
+    }
+  ],
+  "sourceGenes": [
+    {
+      "chromLoc": null,
+      "dblink": null,
+      "gene": "",
+      "id": 1842,
+      "kingdom": {
+        "name": "Animalia"
+      },
+      "locus": null,
+      "note": "",
+      "plasmid": null,
+      "source": "Phyllomedusa sauvagii",
+      "subkingdom": "Eumetazoa"
+    }
+  ],
+  "structureModel": {
+    "protocolDescription": " Peptide modeled in extended conformation and then minimized with chiral restraints in NAMD ahead of unrestrained minimization and dynamics in AceMD.  TIP3P water/250 mM NaCl/310K/CHARMM36m.",
+    "protocolId": 10,
+    "representativeStructure": "representative_structure.png",
+    "secondaryStructure": "secondary_structure.png",
+    "selfConsistency": "self_consistency.png",
+    "trajectoryDCD": "trajectory_dcd.dcd",
+    "trajectoryPSF": "trajectory_psf.psf",
+    "trajectoryWithWaterDCD": "trajectory_with_water_dcd.dcd",
+    "trajectoryWithWaterPSF": "trajectory_with_water_psf.psf"
+  },
+  "synergies": [],
+  "synthesisType": {
+    "name": "Ribosomal"
+  },
+  "targetActivities": [
+    {
+      "activity": 9.2016,
+      "activityMeasureGroup": {
+        "description": "",
+        "name": "50% Cell death"
+      },
+      "activityMeasureValue": "50% Cell death",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10",
+      "id": 30614,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 4274,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human prostate adenocarcinoma LNCaP"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 9.2016,
+      "activityMeasureGroup": {
+        "name": "20-30% Killing"
+      },
+      "activityMeasureValue": "25% Cell death",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10",
+      "id": 30615,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 4274,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human prostate adenocarcinoma PC-3"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    },
+    {
+      "activity": 9.2016,
+      "activityMeasureGroup": {
+        "name": "20-30% Killing"
+      },
+      "activityMeasureValue": "25% Cell death",
+      "cfu": "",
+      "cfuGroup": null,
+      "concentration": "10",
+      "id": 30616,
+      "ionicStrength": "",
+      "medium": null,
+      "note": "",
+      "peptideId": 4274,
+      "ph": "",
+      "reference": "1",
+      "saltType": "",
+      "targetSpecies": {
+        "description": "",
+        "name": "Human prostate cancer DU145"
+      },
+      "unit": {
+        "description": "",
+        "name": "µM"
+      }
+    }
+  ],
+  "targetGroups": [
+    {
+      "name": "Cancer"
+    },
+    {
+      "name": "Mammalian Cell"
+    }
+  ],
+  "targetObjects": [
+    {
+      "name": "Lipid Bilayer"
+    }
+  ],
+  "uniprots": [
+    {
+      "description": "",
+      "id": 3799,
+      "proPeptide": {
+        "description": "The amino acid sequence of the current peptide coincides with the part of the UniProt entry that represents a peptide precursor.",
+        "name": "Precursor"
+      },
+      "uniprotId": "C0HJF6",
+      "uniprotUrl": "http://www.uniprot.org/uniprot/C0HJF6"
+    }
+  ],
+  "unusualAminoAcids": [],
+  "url": "https://dbaasp.org/peptide-card?id=DBAASPR_4274"
+}
