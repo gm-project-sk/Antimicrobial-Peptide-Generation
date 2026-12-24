@@ -1,0 +1,54 @@
+{
+  "dbaasp_records_read": 25542,
+  "dbaasp_read_errors": [],
+  "dbaasp_unique_target_names": 8293,
+  "dbaasp_target_activity_records": 197337,
+  "dbaasp_names_with_dramp_text_match": 1114,
+  "dbaasp_names_without_dramp_text_match": 7179,
+  "dramp_candidate_strings": 3842,
+  "dramp_sheets": [
+    {
+      "file": "dramp_clinical.xlsx",
+      "rows": 96,
+      "has_target_column": true,
+      "nonempty_target_rows": 94
+    },
+    {
+      "file": "dramp_expanded.xlsx",
+      "rows": 179,
+      "has_target_column": true,
+      "nonempty_target_rows": 147
+    },
+    {
+      "file": "dramp_general.xlsx",
+      "rows": 12784,
+      "has_target_column": true,
+      "nonempty_target_rows": 12777
+    },
+    {
+      "file": "dramp_patent.xlsx",
+      "rows": 18715,
+      "has_target_column": false,
+      "nonempty_target_rows": 0
+    },
+    {
+      "file": "dramp_public.xlsx",
+      "rows": 39125,
+      "has_target_column": false,
+      "nonempty_target_rows": 0
+    },
+    {
+      "file": "dramp_specific.xlsx",
+      "rows": 6321,
+      "has_target_column": true,
+      "nonempty_target_rows": 342
+    },
+    {
+      "file": "dramp_stability.xlsx",
+      "rows": 110,
+      "has_target_column": true,
+      "nonempty_target_rows": 110
+    }
+  ],
+  "warning": "A text match requires context review; an unmatched name does not establish database absence."
+}
