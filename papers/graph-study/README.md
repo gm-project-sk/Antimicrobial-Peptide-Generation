@@ -1,5 +1,7 @@
 # Organism-conditioned generation on disulfide scaffolds
 
+For direct AMP precedents and the distinction between a target-specific screen and a target-conditioned generator, see [Has anyone already done this?](precedents.md).
+
 ## Decision
 
 I recommend a **small study of sequence generation on supplied disulfide graphs** if a graph contribution is central to the project. Treat transfer to unobserved peptide families as an empirical question. If the project must discover the bonds too, or needs a robust comparison of several independently trained generators, choose the [linear study](../../architecture-study.md) with the graph comparison as a separate exploratory result.

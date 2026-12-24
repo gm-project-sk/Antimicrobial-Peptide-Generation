@@ -1,0 +1,87 @@
+<div id="apex-flow">
+<style>
+#apex-flow{--mol:var(--viz-series-1);--bio:var(--viz-series-2);--ink:color-mix(in srgb,var(--foreground) 70%,var(--background));font-size:var(--font-size-base);color:var(--foreground)}
+#apex-flow .route{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;text-align:center;gap:0 5px;margin-top:14px}
+#apex-flow .path{display:grid;grid-template-rows:46px auto 30px auto;align-items:center;justify-items:center;overflow-wrap:anywhere}
+#apex-flow .object{width:min(90%,110px);height:44px;fill:none;stroke:var(--bio);stroke-width:1.7}
+#apex-flow .object.molecule{stroke:var(--mol)}
+#apex-flow .arrow{display:block;width:100%;height:30px;fill:none;stroke:var(--ink);stroke-width:1.5}
+#apex-flow .chip{background:color-mix(in srgb,var(--t) 10%,var(--background));border:1px solid color-mix(in srgb,var(--t) 40%,var(--background));padding:7px 3px;border-radius:7px;width:100%;box-sizing:border-box;--t:var(--bio)}
+#apex-flow .path:first-child .chip{--t:var(--mol)}
+#apex-flow .center{text-align:center}
+#apex-flow .join{stroke:var(--ink);stroke-width:1.5;fill:none;width:100%;height:38px;display:block}
+#apex-flow .zone{margin:auto;max-width:460px;padding:7px 12px;border-block:1px solid var(--border)}
+#apex-flow .out{font-weight:500}
+#apex-flow .return{display:flex;justify-content:center;gap:8px;align-items:center}
+#apex-flow .loop{width:38px;flex:none;height:34px;stroke:var(--mol);fill:none;stroke-width:1.8}
+#apex-flow .mini{font-size:12px;line-height:1.4}
+</style>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+<defs>
+<marker id="ao-point" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L8 5 1 9" fill="none" stroke="var(--ink)" stroke-width="1.4"/></marker>
+<g id="ao-down"><line x1="50%" x2="50%" y1="4" y2="25" marker-end="url(#ao-point)"/></g>
+<g id="ao-dna"><path d="M6 9C24 9 25 35 44 35S65 9 84 9S98 18 104 21M6 35C24 35 25 9 44 9S65 35 84 35S98 26 104 23"/><path d="M10 10V34M16 13V31M32 15V29M38 11V33M44 9V35M50 11V33M56 15V29M73 14V30M79 10V34M85 10V34M91 12V32"/></g>
+<g id="ao-text"><path d="M35 4H65L75 14V40H35ZM65 4V14H75M42 13H58M42 20H68M42 26H68M42 32H60"/></g>
+</defs>
+</svg>
+<div class="nav nav-pills" role="tablist" aria-label="ApexOracle task">
+<button type="button" class="nav-link active" role="tab" id="ao-pick-p" aria-selected="true" aria-controls="ao-p">Prediction</button>
+<button type="button" class="nav-link" role="tab" id="ao-pick-g" aria-selected="false" aria-controls="ao-g">Generation</button>
+</div>
+<div id="ao-p" role="tabpanel" aria-labelledby="ao-pick-p">
+<div class="route">
+<div class="path">
+<svg class="object molecule" viewBox="0 0 110 44" aria-hidden="true"><path d="M19 25L35 10 54 24 73 10 91 24M54 24V38M73 10L73 3"/><g fill="var(--background)"><circle cx="19" cy="25" r="4"/><circle cx="35" cy="10" r="4"/><circle cx="54" cy="24" r="4"/><circle cx="73" cy="10" r="4"/><circle cx="91" cy="24" r="4"/></g></svg>
+<span>Known molecule</span><svg class="arrow" aria-hidden="true"><use href="#ao-down"/></svg>
+<div class="chip">Molecular DLM<div class="mini">SELFIES tokens</div></div>
+</div>
+<div class="path">
+<svg class="object" viewBox="0 0 110 44" aria-hidden="true"><use href="#ao-dna"/></svg>
+<span>Strain genome</span><svg class="arrow" aria-hidden="true"><use href="#ao-down"/></svg>
+<div class="chip">Evo 2<div class="mini">DNA fragments</div></div>
+</div>
+<div class="path">
+<svg class="object" viewBox="0 0 110 44" aria-hidden="true"><use href="#ao-text"/></svg>
+<span>Strain traits</span><svg class="arrow" aria-hidden="true"><use href="#ao-down"/></svg>
+<div class="chip">Me-LLaMA<div class="mini">Text tokens</div></div>
+</div>
+</div>
+<div class="center">
+<svg class="join" aria-hidden="true"><path d="M0 0"/><line x1="16.5%" y1="2" x2="16.5%" y2="15"/><line x1="83.5%" y1="2" x2="83.5%" y2="15"/><line x1="16.5%" y1="15" x2="83.5%" y2="15"/><line x1="50%" y1="2" x2="50%" y2="34" marker-end="url(#ao-point)"/></svg>
+<div class="zone">Cross-attention<div class="mini">Molecule queries genome and text separately</div></div>
+<svg class="arrow" aria-hidden="true"><use href="#ao-down"/></svg>
+<div>Combined molecule–strain representation</div>
+<svg class="arrow" aria-hidden="true"><use href="#ao-down"/></svg>
+<div class="out">MIC estimate · Activity score · Pair synergy score</div>
+<div class="mini">Two molecules for synergy</div>
+</div>
+</div>
+<div id="ao-g" role="tabpanel" aria-labelledby="ao-pick-g" hidden>
+<div class="route">
+<div class="path">
+<svg class="object molecule" viewBox="0 0 110 44" aria-hidden="true"><path stroke-dasharray="3 2" d="M4 12H25V33H4ZM31 12H52V33H31ZM58 12H79V33H58ZM85 12H106V33H85Z"/></svg>
+<span>Masked tokens</span><svg class="arrow" aria-hidden="true"><use href="#ao-down"/></svg>
+<div class="chip">Molecular DLM<div class="mini">Token proposals</div></div>
+</div>
+<div class="path">
+<svg class="object" viewBox="0 0 110 44" aria-hidden="true"><use href="#ao-dna"/></svg>
+<span>Strain genome</span><svg class="arrow" aria-hidden="true"><use href="#ao-down"/></svg>
+<div class="chip">Evo 2<div class="mini">DNA fragments</div></div>
+</div>
+<div class="path">
+<svg class="object" viewBox="0 0 110 44" aria-hidden="true"><use href="#ao-text"/></svg>
+<span>Strain traits</span><svg class="arrow" aria-hidden="true"><use href="#ao-down"/></svg>
+<div class="chip">Me-LLaMA<div class="mini">Text tokens</div></div>
+</div>
+</div>
+<div class="center">
+<svg class="join" aria-hidden="true"><line x1="16.5%" y1="2" x2="16.5%" y2="15"/><line x1="83.5%" y1="2" x2="83.5%" y2="15"/><line x1="16.5%" y1="15" x2="83.5%" y2="15"/><line x1="50%" y1="2" x2="50%" y2="34" marker-end="url(#ao-point)"/></svg>
+<div class="zone return"><svg class="loop" viewBox="0 0 38 34" aria-hidden="true"><path d="M28 11A13 13 0 1 0 30 21M19 10L29 12 30 2"/></svg><div>Guided denoising and revision<div class="mini">Strain-aware MIC prediction · Peptide classification</div></div></div>
+<svg class="arrow" aria-hidden="true"><use href="#ao-down"/></svg>
+<div>Completed SELFIES string</div>
+<svg class="arrow" aria-hidden="true"><use href="#ao-down"/></svg>
+<div class="out">Candidate molecule and predicted activity</div>
+<div class="mini">Scored separately after generation</div>
+</div>
+</div>
+</div>

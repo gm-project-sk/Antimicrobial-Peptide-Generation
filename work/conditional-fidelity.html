@@ -1,0 +1,72 @@
+<div id="conditional-fidelity" style="display:grid;gap:14px">
+  <div>
+    <h3>Share of short sequences</h3>
+    <span class="text-small text-muted">Illustrative data · equal sample sizes for A and B</span>
+  </div>
+  <div class="viz-controls" role="group" aria-label="Model behavior">
+    <button class="btn" type="button" data-state="aligned" aria-pressed="false">Aligned</button>
+    <button class="btn" type="button" data-state="ignored" aria-pressed="false">Label ignored</button>
+    <button class="btn" type="button" data-state="reversed" aria-pressed="true">Labels reversed</button>
+    <button class="btn" type="button" data-state="biased" aria-pressed="false">Too many short</button>
+  </div>
+  <div aria-live="polite" aria-atomic="true" style="display:grid;gap:14px">
+    <table class="table table-sm" aria-label="Reference and model shares by group" style="width:100%;table-layout:fixed">
+      <thead><tr><th scope="col" style="width:23%">Label</th><th scope="col">Held out</th><th scope="col">Generated</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">A</th>
+          <td><span class="tabular-nums">80%</span><div class="progress" aria-hidden="true"><div class="progress-bar" style="width:80%;background:var(--viz-series-1)"></div></div></td>
+          <td data-cell="A"><span class="tabular-nums">20%</span><div class="progress" aria-hidden="true"><div class="progress-bar" style="width:20%;background:var(--viz-series-2)"></div></div></td>
+        </tr>
+        <tr>
+          <th scope="row">B</th>
+          <td><span class="tabular-nums">20%</span><div class="progress" aria-hidden="true"><div class="progress-bar" style="width:20%;background:var(--viz-series-1)"></div></div></td>
+          <td data-cell="B"><span class="tabular-nums">80%</span><div class="progress" aria-hidden="true"><div class="progress-bar" style="width:80%;background:var(--viz-series-2)"></div></div></td>
+        </tr>
+        <tr>
+          <th scope="row">Pooled</th>
+          <td><span class="tabular-nums">50%</span><div class="progress" aria-hidden="true"><div class="progress-bar" style="width:50%;background:var(--viz-series-1)"></div></div></td>
+          <td data-cell="pooled"><span class="tabular-nums">50%</span><div class="progress" aria-hidden="true"><div class="progress-bar" style="width:50%;background:var(--viz-series-2)"></div></div></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="viz-grid">
+      <div class="card viz-stat"><div class="text-small">Pooled error</div><div class="viz-stat-value tabular-nums" data-metric="global">0 pp</div></div>
+      <div class="card viz-stat"><div class="text-small">Gap between A and B</div><div class="viz-stat-value tabular-nums" data-metric="sensitive">60 pp</div></div>
+      <div class="card viz-stat"><div class="text-small">Mean error per label</div><div class="viz-stat-value tabular-nums" data-metric="conditional">60 pp</div></div>
+    </div>
+  </div>
+  <span class="text-small text-muted">pp = percentage points · errors and gap are absolute</span>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("conditional-fidelity");
+  const examples = {aligned:[80,20],ignored:[50,50],reversed:[20,80],biased:[100,40]};
+  const buttons = root.querySelectorAll("button[data-state]");
+  function display(choice) {
+    const name = Object.prototype.hasOwnProperty.call(examples,choice) ? choice : "reversed";
+    const [a,b] = examples[name];
+    const pooled = (a+b)/2;
+    buttons.forEach(button=>button.setAttribute("aria-pressed", String(button.dataset.state===name)));
+    for (const [key,value] of Object.entries({A:a,B:b,pooled})) {
+      const cell = root.querySelector('[data-cell="'+key+'"]');
+      cell.querySelector("span").textContent = value+"%";
+      cell.querySelector(".progress-bar").style.width = value+"%";
+    }
+    const values = {global:Math.abs(pooled-50), sensitive:Math.abs(a-b), conditional:(Math.abs(a-80)+Math.abs(b-20))/2};
+    for (const [key,value] of Object.entries(values)) {
+      root.querySelector('[data-metric="'+key+'"]').textContent = value+" pp";
+    }
+  }
+  const restore = state=>display(state?.privateContent?.example);
+  restore(window.openai?.widgetState);
+  window.addEventListener("openai:set_globals", event=>{
+    if (event.detail?.globals && "widgetState" in event.detail.globals) restore(event.detail.globals.widgetState);
+  });
+  buttons.forEach(button=>button.addEventListener("click", ()=>{
+    const example = button.dataset.state;
+    display(example);
+    window.openai?.setWidgetState?.({modelContent:null,privateContent:{example}})?.catch(()=>{});
+  }));
+})();
+</script>

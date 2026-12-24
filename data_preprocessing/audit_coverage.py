@@ -49,7 +49,7 @@ def identity(r):
     return TYPES[1 if len(edges) == 1 else 2], s, cap, tuple(sorted(edges))
 
 
-def collect():
+def collect(species=SPECIES, extra_panels=()):
     counts = defaultdict(set)
     sources = defaultdict(set)
     files = list(ROOT.glob("*.json"))
@@ -73,7 +73,7 @@ def collect():
                 continue
             counts["any MIC"].add(key)
             sp = " ".join(name(a.get("targetSpecies")).split()[:2])
-            if sp not in SPECIES:
+            if sp not in species:
                 continue
             counts[sp].add(key)
             ref, medium = a.get("reference"), name(a.get("medium"))
@@ -81,7 +81,10 @@ def collect():
                 table[ref, medium, unit][sp].append(float(value))
         # Each comparison is within one record and one reported context.
         for group in table.values():
-            for x, y in combinations(SPECIES, 2):
+            for panel in extra_panels:
+                if all(sp in group for sp in panel):
+                    counts[panel].add(key)
+            for x, y in combinations(species, 2):
                 if x in group and y in group:
                     counts[x, y].add(key)
                     mx, my = median(group[x]), median(group[y])
