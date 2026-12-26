@@ -1,6 +1,6 @@
 # Frozen AMP evaluators
 
-Eight models are stored locally with upstream code and documentation. [The reliability review](reliability.md) includes an evaluation of frozen LLAMP on its published test split. The other seven models have not been run here. The four download folders are ignored by Git. The model files stay on this machine when you push the repository.
+The local model folders include upstream code and documentation. [The reliability review](reliability.md) includes an evaluation of frozen LLAMP on its published test split. The other models have not been run here. The four download folders are ignored by Git. The model files stay on this machine when you push the repository.
 
 | Task | Model and source | Local weights | Local entry point |
 |---|---|---|---|
@@ -12,6 +12,26 @@ Eight models are stored locally with upstream code and documentation. [The relia
 | AMP classification and hemolysis | [Macrel 1.6.1](https://github.com/BigDataBiology/macrel/tree/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e) | [Two ONNX models](amp_and_hemolysis/Macrel/macrel/data/models/) | [Macrel README](amp_and_hemolysis/Macrel/README.md) |
 | Toxicity | [ToxinPred3](https://github.com/raghavagps/toxinpred3/tree/dcdba833cd48cc8a2090ac90f3319fd9bcb87a1c) | [Unpacked classifier and original ZIP](toxicity/ToxinPred3/model/) | [toxinpred3.py](toxicity/ToxinPred3/toxinpred3.py) |
 | Toxicity | [ToxiPep](https://github.com/GGCL7/ToxiPep/tree/18e5e52dfbaf4274317624b6988aa9ee173fdc21) | [Both checkpoints](toxicity/ToxiPep/Code/) | [predict.py](toxicity/ToxiPep/Code/predict.py) |
+
+## Additional specialist models
+
+These versions follow the [BATTLE-AMP benchmark's pinned repositories](https://github.com/szczurek-lab/battleamp-snakemake/tree/8c659c0cc3d69a260b1865984dbea9d1199f651d/models). The length ranges below are the filters in those versions. Keep track of how many sequences each evaluator skips.
+
+| Model and source | Endpoint | Residues | Local files |
+|---|---|---:|---|
+| [HydrAMP-MIC](https://github.com/szczurek-lab/BattleAMP-hydramp-mic-classifier/tree/af01113a0e3f8240a95ef3f3b820a77ddd37666d) | Binary low-MIC classifier for *E. coli* | 1–25 | [Classifier weights](activity/HydrAMP-MIC/models/mic_classifier/) · [Guide](activity/HydrAMP-MIC/README.md) |
+| [MBC-Attention](https://github.com/szczurek-lab/BattleAMP-mbc-attention/tree/df9e03fbc47714a4cf99dac5cd5fe0c572158a4f) | Predicted MIC for *E. coli* | 5–60 | [TensorFlow SavedModel](activity/MBC-Attention/model/whole_train.mdl/) · [Guide](activity/MBC-Attention/README.md) |
+| [SenseXAMP](https://github.com/szczurek-lab/BattleAMP-senseXAMP/tree/e09c8e0d327e4b1ff71aa007daa4e61b02bd0aed) | Separate MIC regressors for *E. coli* and *S. aureus*, plus the general classifier used by the wrapper | 6–25 | [Weights](activity/SenseXAMP/weights/) · [Guide](activity/SenseXAMP/README.md) |
+
+HydrAMP-MIC outputs a class probability based on its own training cutoff. It does not provide a continuous MIC. SenseXAMP and MBC-Attention output regression estimates. Their scores should not be averaged with the classifier probabilities. None of these three adds a new species to the seven-target panel.
+
+SenseXAMP's [upstream wrapper](activity/SenseXAMP/inference.sh) uses three checkpoints and a shared ESM-1b encoder. The encoder cache is local to the project. To let Torch find the cache and avoid a second download, set this environment variable from the project root before launching SenseXAMP.
+
+```sh
+export TORCH_HOME="$PWD/predictors/activity/SenseXAMP/torch-cache"
+```
+
+The three repositories include their own environment specifications. Their setup scripts can install packages and download training data. Those scripts have not been run here.
 
 ## ESKAPEE coverage
 
@@ -30,7 +50,7 @@ The local [LLAMP features](activity/LLAMP/data/Genomic_featrues/) and [triAMPh e
 
 ## File verification
 
-Repository files were checked against upstream Git file identifiers. The HemoPI2 wheel and LLAMP encoder were checked against published SHA-256 digests. The LLAMP Google Drive checkpoint was checked for transfer size and PyTorch format. Its SHA-256 was recorded locally. To recheck the weight files from the project root, run the following command.
+Repository files were checked against upstream Git file identifiers. The HemoPI2 wheel and LLAMP encoder were checked against published SHA-256 digests. The LLAMP and SenseXAMP downloads were checked for transfer size and PyTorch format. The SenseXAMP checkpoint ZIP integrity checks passed. SHA-256 digests for the Drive checkpoints and Meta encoder files were recorded locally. To recheck the weight files from the project root, run the following command.
 
 ```sh
 (cd predictors && sha256sum -c SHA256SUMS)
