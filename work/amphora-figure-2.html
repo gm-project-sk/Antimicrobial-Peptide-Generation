@@ -1,0 +1,153 @@
+<div id="amp2-walk" style="display:grid;gap:12px">
+  <div>
+    <h3>AMPHORA · Figure 2</h3>
+    <span class="text-small text-muted">Panel guide and worked examples</span>
+  </div>
+  <div class="viz-controls" role="group" aria-label="Figure 2 panel">
+    <button class="btn" type="button" value="a" aria-pressed="true" aria-label="a · Backbone comparison">a</button>
+    <button class="btn" type="button" value="b" aria-pressed="false" aria-label="b · Model comparison">b</button>
+    <button class="btn" type="button" value="c" aria-pressed="false" aria-label="c · Class assignment">c</button>
+    <button class="btn" type="button" value="d" aria-pressed="false" aria-label="d · Class recall">d</button>
+    <button class="btn" type="button" value="e" aria-pressed="false" aria-label="e · Score differences">e</button>
+    <button class="btn" type="button" value="f" aria-pressed="false" aria-label="f · Paired changes">f</button>
+    <button class="btn" type="button" value="g" aria-pressed="false" aria-label="g · Influence shares">g</button>
+    <button class="btn" type="button" value="h" aria-pressed="false" aria-label="h · Sequence influence">h</button>
+    <button class="btn" type="button" value="i" aria-pressed="false" aria-label="i · Structure influence">i</button>
+  </div>
+  <div aria-live="polite" aria-atomic="true" style="display:grid;gap:10px;min-width:0">
+    <div>
+      <h3 data-heading></h3>
+      <span data-sub class="text-small"></span>
+    </div>
+    <div class="viz-row text-small" data-axes></div>
+    <table class="table table-sm" style="width:100%;table-layout:fixed;overflow-wrap:anywhere">
+      <thead></thead><tbody></tbody>
+    </table>
+    <div class="text-small text-muted" data-key></div>
+  </div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("amp2-walk");
+  const find = sel => root.querySelector(sel);
+  const options = Array.from(root.querySelectorAll("button[value]"));
+  const timeAxes = ["x · Forward flow time", "y · Internal influence"];
+  const sampling = "Approximate readings in generation order · right to left in the paper";
+  const panels = {
+    a: {
+      title:"Backbone comparison", note:"Illustrative raw values · separate scales for each column",
+      axes:["x · Metric", "y · Architecture", "Darker · Stronger relative score"],
+      columns:["Metric","Example A","Example B","Favored"],
+      rows:[["Pseudo-PPL","4","8","A ↓"],["FPD","9","6","B ↓"],["pLDDT","80","65","A ↑"],
+            ["CAMPR4 support","Lower","Higher","B ↑"],["Novel fold","15%","20%","B ↑"],
+            ["PRDC precision","90%","70%","A ↑"],["PRDC recall","40%","80%","B ↑"]],
+      key:"↓ Lower raw value favored · ↑ Higher raw value favored"
+    },
+    b: {
+      title:"Three measurements per circle", note:"AMPHORA point · paper values with approximate x coordinate",
+      axes:["x · Distance", "y · Predicted fraction", "Size · Precision"],
+      columns:["Mark","AMPHORA","Reading"],
+      rows:[["Horizontal position","≈ 8.4","FPD in ESM2 space"],["Vertical position","0.070","7 per 100 below the predicted MIC cutoff"],["Bubble size","0.934","93.4% in reference neighborhoods"]],
+      key:"Gray square · training reference"
+    },
+    c: {
+      title:"Class assignment", note:"Illustrative evaluator · one class with 10 requests and 12 assignments",
+      axes:["x · Inputs available","y · Score"],
+      columns:["One class","Count","Score"],
+      rows:[["Correct among assigned","6 of 12",.5],["Correct among requested","6 of 10",.6],["Class F1","Harmonic mean",12/22]],
+      bars:[2],max:1,digits:3,key:"Macro F1 · average class F1   /   Balanced accuracy · average class recall"
+    },
+    d: {
+      title:"Recall by requested class",note:"Paper values · two rows of the original heatmap, transposed",
+      axes:["Original x · Requested class","Original y · Inputs available"],
+      columns:["Requested","Class alone","Full inputs"],
+      rows:[["Bacterial",.57,.62],["Fungal",.34,.36],["Viral",.43,.59],["Parasite","n.p.","n.p."]],
+      bars:[1,2],max:1,key:"n.p. · limited data, value omitted from heatmap"
+    },
+    e: {
+      title:"Differences in macro F1",note:"Values printed in panel e · positive favors the first setting",
+      axes:["x · Difference","y · Comparison"],
+      columns:["First setting","Baseline","Gain"],
+      rows:[["Class + genome","Class only",.037],["Class + text","Class only",.044],["Full","Class only",.056],["Full","Global shuffle",.121]],
+      bars:[2],max:.14,digits:3,sign:true,key:"Bar range 0 to +0.14 · the original zero line marks equal scores"
+    },
+    f: {
+      title:"How often did the sequence change?",note:"Paper counts · 26 condition pairs × 5 seeds",
+      axes:["x · Swap","Left y · Change rate","Right y · Mean edits"],
+      columns:["Swapped input","Changed","Rate"],
+      rows:[["Genome only","36 of 130",36/130],["Genome in full","26 of 130",26/130],["Text only","113 of 130",113/130],["Text in full","115 of 130",115/130]],
+      bars:[2],max:1,percent:true,key:"Original diamonds · mean edit distance   /   Whiskers · 95% confidence intervals"
+    },
+    g: {
+      title:"Influence within each stream",note:"Approximate shares read from the bars",
+      axes:["x · Input","y · Share of influence"],
+      columns:["Input","Sequence","Structure"],
+      rows:[["Class",.23,.26],["Genome",.32,.42],["Text",.45,.32]],
+      bars:[1,2],max:1,percent:true,key:"Each column totals about 100% · internal model measurements"
+    },
+    h: {
+      title:"Sequence stream",note:sampling,axes:timeAxes,
+      columns:["Input","Early · noisy","Late · cleaner"],
+      rows:[["Class",.09,.13],["Genome",.14,.17],["Text",.28,.20]],
+      bars:[1,2],max:.30,key:"Influence scale 0 to 0.30 · outermost plotted points"
+    },
+    i: {
+      title:"Structure stream",note:sampling,axes:timeAxes,
+      columns:["Input","Early · noisy","Late · cleaner"],
+      rows:[["Class",.13,.13],["Genome",.21,.21],["Text",.16,.16]],
+      bars:[1,2],max:.30,key:"Influence scale 0 to 0.30 · small changes can disappear with rounding"
+    }
+  };
+  function show(key) {
+    const id = options.some(b => b.value === key) ? key : "a";
+    const p = panels[id];
+    options.forEach(b=>b.setAttribute("aria-pressed",String(b.value === id)));
+    find("[data-heading]").textContent = id + " · " + p.title;
+    find("[data-sub]").textContent = p.note;
+    find("[data-key]").textContent = p.key;
+    find("table").setAttribute("aria-label",p.title);
+    find("[data-axes]").replaceChildren(...p.axes.map(s=>{
+      const item = document.createElement("span");
+      item.className = "viz-badge";
+      item.textContent = s;
+      return item;
+    }));
+    function row(values, heading) {
+      const tr = document.createElement("tr");
+      values.forEach((v,i)=>{
+        const cell = document.createElement(heading || !i ? "th" : "td");
+        if (heading || !i) cell.scope = heading ? "col" : "row";
+        const numeric = typeof v === "number";
+        if (i) cell.className = "text-end";
+        cell.textContent = numeric ? (p.percent ? (100*v).toFixed(id === "g" ? 0 : 1)+"%" :
+          (p.sign ? "+" : "")+v.toFixed(p.digits || 2)) : v;
+        if (numeric && p.bars?.includes(i)) {
+          const track = document.createElement("div");
+          track.className = "progress";
+          track.setAttribute("aria-hidden","true");
+          const bar = document.createElement("div");
+          bar.className = "progress-bar";
+          bar.style.width = (100*v/p.max)+"%";
+          bar.style.background = "var(--viz-series-1)";
+          track.append(bar);
+          cell.append(track);
+        }
+        tr.append(cell);
+      });
+      return tr;
+    }
+    find("thead").replaceChildren(row(p.columns,true));
+    find("tbody").replaceChildren(...p.rows.map(r=>row(r,false)));
+  }
+  const restore = state=>show(state?.privateContent?.panel);
+  restore(window.openai?.widgetState);
+  window.addEventListener("openai:set_globals", ({detail})=>{
+    if (detail?.globals && "widgetState" in detail.globals) restore(detail.globals.widgetState);
+  });
+  options.forEach(button=>button.addEventListener("click",()=>{
+    const panel = button.value;
+    show(panel);
+    window.openai?.setWidgetState?.({modelContent:{figure:2,panel},privateContent:{panel}})?.catch(()=>{});
+  }));
+})();
+</script>
