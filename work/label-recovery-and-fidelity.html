@@ -1,0 +1,76 @@
+<div id="studio-recovery" style="display:grid;gap:14px">
+  <div>
+    <h3>Two studios, two shapes</h3>
+    <div class="text-small text-muted">Fictional data · 100 drawings per studio · circles and squares</div>
+  </div>
+  <div class="viz-controls" role="group" aria-label="Model B behavior">
+    <span>Model B</span>
+    <button class="btn" type="button" value="exaggerate" aria-pressed="true">Exaggerates</button>
+    <button class="btn" type="button" value="match" aria-pressed="false">Matches</button>
+    <button class="btn" type="button" value="ignore" aria-pressed="false">Ignores</button>
+    <button class="btn" type="button" value="reverse" aria-pressed="false">Reverses</button>
+  </div>
+  <div aria-live="polite" aria-atomic="true" style="display:grid;gap:14px">
+    <table class="table table-sm tabular-nums" style="width:100%;table-layout:fixed" aria-label="Share of circles by studio and overall">
+      <thead><tr><th scope="col">Circles</th><th scope="col">Studio X</th><th scope="col">Studio Y</th><th scope="col">Pooled</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Real</th>
+          <td>80%<div class="progress" aria-hidden="true"><div class="progress-bar" style="width:80%;background:var(--muted-foreground)"></div></div></td>
+          <td>20%<div class="progress" aria-hidden="true"><div class="progress-bar" style="width:20%;background:var(--muted-foreground)"></div></div></td>
+          <td>50%<div class="progress" aria-hidden="true"><div class="progress-bar" style="width:50%;background:var(--muted-foreground)"></div></div></td>
+        </tr>
+        <tr>
+          <th scope="row">Model A</th>
+          <td>80%<div class="progress" aria-hidden="true"><div class="progress-bar" style="width:80%;background:var(--viz-series-1)"></div></div></td>
+          <td>20%<div class="progress" aria-hidden="true"><div class="progress-bar" style="width:20%;background:var(--viz-series-1)"></div></div></td>
+          <td>50%<div class="progress" aria-hidden="true"><div class="progress-bar" style="width:50%;background:var(--viz-series-1)"></div></div></td>
+        </tr>
+        <tr>
+          <th scope="row">Model B</th>
+          <td data-share="x"><span>100%</span><div class="progress" aria-hidden="true"><div class="progress-bar" style="width:100%;background:var(--viz-series-2)"></div></div></td>
+          <td data-share="y"><span>0%</span><div class="progress" aria-hidden="true"><div class="progress-bar" style="width:0%;background:var(--viz-series-2)"></div></div></td>
+          <td data-share="all"><span>50%</span><div class="progress" aria-hidden="true"><div class="progress-bar" style="width:50%;background:var(--viz-series-2)"></div></div></td>
+        </tr>
+      </tbody>
+    </table>
+    <table class="table table-sm tabular-nums" aria-label="Metric comparison for two generative models" style="width:100%;table-layout:fixed">
+      <thead><tr><th scope="col" style="width:48%">Measure</th><th scope="col" class="text-end">Model A</th><th scope="col" class="text-end">Model B</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Studio guessed correctly</th><td class="text-end">80%</td><td class="text-end" data-score="correct">100%</td></tr>
+        <tr><th scope="row">Gap between studios</th><td class="text-end">60 pp</td><td class="text-end" data-score="gap">100 pp</td></tr>
+        <tr><th scope="row">Mean error per studio ↓</th><td class="text-end">0 pp</td><td class="text-end" data-score="error">20 pp</td></tr>
+      </tbody>
+    </table>
+    <div class="text-small">Circle → guess X · Square → guess Y · pp = percentage points</div>
+  </div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("studio-recovery");
+  const choices = {match:[80,20],exaggerate:[100,0],ignore:[50,50],reverse:[20,80]};
+  const buttons = root.querySelectorAll("button");
+  function show(value) {
+    const key = Object.prototype.hasOwnProperty.call(choices,value) ? value : "exaggerate";
+    const [x,y] = choices[key];
+    for (const b of buttons) b.setAttribute("aria-pressed",String(key === b.value));
+    for (const [name,rate] of Object.entries({x,y,all:(x+y)/2})) {
+      const cell = root.querySelector('[data-share="'+name+'"]');
+      cell.querySelector("span").textContent = rate+"%";
+      cell.querySelector(".progress-bar").style.width = rate+"%";
+    }
+    root.querySelector('[data-score="correct"]').textContent = ((x+100-y)/2)+"%";
+    root.querySelector('[data-score="gap"]').textContent = Math.abs(x-y)+" pp";
+    root.querySelector('[data-score="error"]').textContent = ((Math.abs(x-80)+Math.abs(y-20))/2)+" pp";
+  }
+  const restore = state => show(state?.modelContent?.studioBehavior);
+  restore(window.openai?.widgetState);
+  window.addEventListener("openai:set_globals",({detail}) => {
+    if (detail?.globals && "widgetState" in detail.globals) restore(detail.globals.widgetState);
+  });
+  for (const b of buttons) b.addEventListener("click",() => {
+    show(b.value);
+    window.openai?.setWidgetState?.({modelContent:{studioBehavior:b.value},privateContent:null}).catch(() => {});
+  });
+})();
+</script>

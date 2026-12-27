@@ -1,0 +1,111 @@
+<div id="embedding-comparison-seven" style="display:grid;gap:14px">
+  <div style="padding-inline-end:88px">
+    <h3>Share of short peptides by species</h3>
+    <div class="text-small text-muted">Illustrative data · seven species · equal weights</div>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label">Model behavior
+      <select class="form-select" id="ec7-choice">
+        <option value="labels">Swaps several labels</option>
+        <option value="none">Ignores the species</option>
+        <option value="double">Doubles the differences</option>
+        <option value="half">Halves the differences</option>
+        <option value="reverse">Reverses the pattern</option>
+        <option value="shift">Adds 10 points to every species</option>
+        <option value="exact">Matches each species</option>
+      </select>
+    </label>
+  </div>
+  <div class="tabular-nums" aria-live="polite" aria-atomic="true" style="display:grid;gap:10px">
+    <div class="viz-grid">
+      <div class="card viz-stat"><div class="text-small">Fit Q</div><div class="viz-stat-value" id="ec7-fit"></div></div>
+      <div class="card viz-stat"><div class="text-small">Scale a</div><div class="viz-stat-value" id="ec7-scale"></div></div>
+      <div class="card viz-stat"><div class="text-small">Residual b</div><div class="viz-stat-value" id="ec7-resid"></div></div>
+    </div>
+    <table class="table table-sm" style="width:100%;table-layout:fixed" aria-label="Reference and model shares of short peptides">
+      <colgroup><col style="width:22%"><col style="width:39%"><col style="width:39%"></colgroup>
+      <thead><tr><th scope="col">Species</th><th scope="col">Reference</th><th scope="col">Model</th></tr></thead>
+      <tbody id="ec7-data"></tbody>
+      <tfoot><tr><th scope="row">Mean</th><td>50%</td><td id="ec7-mean"></td></tr></tfoot>
+    </table>
+    <div class="text-small" id="ec7-bias"></div>
+  </div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('embedding-comparison-seven');
+  const field = key => root.querySelector('#ec7-' + key);
+  const choice = field('choice');
+  const ref = [35,40,45,50,55,60,65];
+  const byMode = {
+    labels: [50,40,55,35,45,65,60],
+    none: ref.map(() => 50),
+    double: ref.map(p => 50 + 2*(p-50)),
+    half: ref.map(p => 50 + (p-50)/2),
+    reverse: ref.map(p => 100-p),
+    shift: ref.map(p => p+10),
+    exact: ref.slice()
+  };
+  const average = values => values.reduce((s,x) => s+x,0)/values.length;
+  const dot = (p,q) => p.reduce((s,v,i) => s+v*q[i],0);
+  const centered = values => values.map(x => x-average(values));
+  const r = centered(ref);
+  const S = dot(r,r);
+  function share(row, percentage, series) {
+    const cell = document.createElement('td');
+    const box = document.createElement('div');
+    box.style.cssText = 'display:grid;grid-template-columns:minmax(0,1fr) 4.4ch;align-items:center;gap:7px';
+    const track = document.createElement('div');
+    track.className = 'progress';
+    track.setAttribute('aria-hidden','true');
+    const bar = document.createElement('div');
+    bar.className = 'progress-bar';
+    bar.style.width = percentage + '%';
+    bar.style.background = 'var(--viz-series-' + series + ')';
+    track.append(bar);
+    const label = document.createElement('span');
+    label.style.textAlign = 'end';
+    label.textContent = percentage + '%';
+    box.append(track,label);
+    cell.append(box);
+    row.append(cell);
+  }
+  function render(key) {
+    const mode = Object.prototype.hasOwnProperty.call(byMode,key) ? key : 'labels';
+    choice.value = mode;
+    const model = byMode[mode];
+    const g = centered(model);
+    const slope = dot(r,g)/S;
+    const residual = g.map((v,i) => v-slope*r[i]);
+    const b = dot(residual,residual)/S;
+    const fit = 1-(slope-1)**2-b;
+    field('fit').textContent = fit.toFixed(2);
+    field('scale').textContent = slope.toFixed(2);
+    field('resid').textContent = b.toFixed(2);
+    const rows = ref.map((p,i) => {
+      const row = document.createElement('tr');
+      const name = document.createElement('th');
+      name.scope = 'row';
+      name.textContent = 'ABCDEFG'[i];
+      row.append(name);
+      share(row,p,1);
+      share(row,model[i],2);
+      return row;
+    });
+    field('data').replaceChildren(...rows);
+    field('mean').textContent = average(model) + '%';
+    const bias = average(model)-average(ref);
+    field('bias').textContent = 'Overall bias  ' + (bias>0 ? '+' : '') + bias + ' percentage points';
+  }
+  choice.addEventListener('change', () => {
+    render(choice.value);
+    window.openai?.setWidgetState?.({modelContent:{behavior:choice.value},privateContent:null}).catch(() => {});
+  });
+  const restore = state => render(state?.modelContent?.behavior);
+  restore(window.openai?.widgetState);
+  window.addEventListener('openai:set_globals',event => {
+    const globals = event.detail?.globals;
+    if (globals && 'widgetState' in globals) restore(globals.widgetState);
+  });
+})();
+</script>

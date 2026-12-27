@@ -1,5 +1,28 @@
 # Evaluating organism embeddings in linear AMP generation
 
+[How to measure what changes when an embedding replaces a species ID](metrics/embedding-comparison.md) · A seven-label example and two ways to explain a tied score.
+
+[All metrics in one file](metrics/all-metrics.md) · [Formulas and worked examples](metrics/formulas.md) · [Start with the four neighborhood metrics](metrics/01-neighborhoods.md)
+
+## Worked lessons
+
+**Start with [Precision, Recall, Density and Coverage](metrics/01-neighborhoods.md).** Four real points form two groups. A generator misses the second group entirely. Why does Recall still give it 100%? Work through the distances by hand, then change one point to see which scores move.
+
+Each lesson starts with a question and a case where a simpler comparison can mislead. The examples explain the inputs, arithmetic, formula, scale and limits of each score. All example inputs are fictional.
+
+1. [Neighborhoods](metrics/01-neighborhoods.md) — Why do [Recall](metrics/01-neighborhoods.md#generative-recall) and [Coverage](metrics/01-neighborhoods.md#coverage) disagree? How can [Density](metrics/01-neighborhoods.md#density) exceed 1?
+2. [Individual samples](metrics/02-samples.md) — How can 75% of outputs be new while 75% are within one edit of training? Includes validity, uniqueness, novelty, pairwise distance, copying and Vendi score.
+3. [Distributions](metrics/03-distributions.md) — How can collections with identical means and variances be completely different? Includes MMD, Fréchet distance, Wasserstein-1 and Jensen–Shannon divergence.
+4. [Conditional generation](metrics/04-conditions.md) — Why can perfect label recovery signal a loss of diversity? Includes conditional fidelity, top-1, balanced accuracy, macro F1, paired sensitivity, enrichment, ratios and numerical conditions.
+5. [Inside an embedding](metrics/05-representations.md) — How can every nearest neighbor have the right label while the overall groups overlap? Includes purity, silhouette, cosine similarity, RSA, CKA, effective rank and probes.
+6. [Comparing models](metrics/06-comparisons.md) — Did the embedding help, did the architecture matter, and how much uncertainty remains? Includes paired gains, controls, interactions, run variation and confidence intervals.
+
+**How MIC changes the question.** The general scores and organism-label comparisons apply with or without a requested minimum inhibitory concentration. An [error against a numerical request](metrics/04-conditions.md#mean-absolute-error-for-a-numerical-condition) needs that request and a comparable outcome. A prediction and a measurement support different conclusions.
+
+[Complete A/B example](evaluation-walkthrough.md) · [Papers mapped to figures](evaluation-paper-guide.md) · [Quick reference](#what-to-report-first)
+
+## Project question
+
 **Research question** — When does an organism embedding add information beyond a species identifier, and does the answer depend on the model architecture?
 
 The main comparison is the **change in conditional fidelity** when the representation changes. Check whether that change survives controls for arbitrary identifiers, repeated observations and near copies. Report general generation quality alongside it so a gain from copying is visible.
@@ -97,12 +120,15 @@ Source — [Gretton et al., A Kernel Two-Sample Test](https://jmlr.org/papers/v1
 
 ### Generative precision, recall and coverage
 
+[Work through the same points for all four PRDC metrics](metrics/01-neighborhoods.md), including Density. The example shows how an isolated generated point can inflate Recall and why Coverage can still overlook a rare group.
+
 These metrics use neighborhoods in a shared feature space. The chosen representation and neighborhood size affect the results.
 
 | Metric | What counts as a success? | Example |
 |---|---|---|
 | Generative precision | A generated point falls inside the estimated support of the held-out examples. | 92 of 100 generated points qualify, giving **92% precision**. |
 | Generative recall | A held-out point falls inside the estimated support of generated samples. | 31 of 100 reference points qualify, giving **31% recall**. |
+| Density | Count all reference neighborhoods containing each generated point, average and divide by $k$. | Four memberships across three generated points with $k=1$ give **1.33**. This is a normalized count. |
 | Neighborhood coverage | A neighborhood around a reference point contains at least one generated sample. | 35 of 100 reference neighborhoods are touched, giving **35% coverage**. |
 
 High precision with low recall can indicate concentration on a narrow subset. Recall uses neighborhoods defined by the generated data. Coverage uses neighborhoods defined by the reference data. Keep sample counts comparable because larger pools have more opportunities to cover a neighborhood.
@@ -167,10 +193,12 @@ Here the top-1 accuracy is $(70+60+80+65)/400=68.75\%$. A and B are frequently c
 
 Top-1 recovery assumes a single correct category. A peptide may have multiple measured organism associations. Missing measurements remain unknown. If the evaluator is trained on what researchers chose to test, the score can capture study selection. Report recovery as a proxy and keep the evaluator independent of any filtering or ranking step.
 
+**Recovery can rise as fidelity falls.** A generator that drops every ambiguous example makes the requested label easy to guess. Compare recovery on real examples with recovery on generated examples and inspect within-label coverage. The [two-studio example](evaluation-walkthrough.md#1-a-model-can-be-too-easy-to-recognize) shows why 100% recovery can be misleading.
+
 Two examples from the paper collection illustrate different meanings of label recovery.
 
-- [KPPepGen, Figure 3c](papers/conditional/01-KPPepGen.pdf) compares prompt representations using top-1 pathogen assignment across 56 targets. [Published paper](https://doi.org/10.1002/advs.202507457)
-- [AMPHORA, Figure 2](papers/conditional/04-AMPHORA.pdf) uses an embedding-based assignment score for four broad target classes. Its macro F1 cannot be interpreted as species-level accuracy. [Preprint](https://www.biorxiv.org/content/10.64898/2026.07.01.735178v1)
+- [KPPepGen, Figure 3c](papers/conditional/01-KPPepGen.pdf#page=6) compares prompt representations using top-1 pathogen assignment across 56 targets. [Published paper](https://doi.org/10.1002/advs.202507457)
+- [AMPHORA, Figure 2](papers/conditional/04-AMPHORA.pdf#page=10) uses an embedding-based assignment score for four broad target classes. Its macro F1 cannot be interpreted as species-level accuracy. [Figure 3a](papers/conditional/04-AMPHORA.pdf#page=11) separately compares matched and alternative species assignments. [Preprint](https://www.biorxiv.org/content/10.64898/2026.07.01.735178v1)
 
 ### What the local data can support
 
