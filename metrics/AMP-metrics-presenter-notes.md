@@ -1,101 +1,98 @@
-# Evaluating AMP generators
+# Evaluating antimicrobial peptide generators
 
-[Open the 16 slides in Canva](https://canva.link/32qmpjxv22gcu9n)
+[Open the revised presentation in Canva](https://canva.link/3fn3whuornfz9tx)
 
-All values in the slides are teaching examples. The four-digit strings stand in for peptide sequences so the audience can check the arithmetic by eye.
+## What each group measures
 
-## Where the original 13 items fit
-
-| Group | Original items | Slides | What to compare |
-|---|---|---|---|
-| Validity and diversity | 2, 4, 6 | 3–4 | Attempts against format rules, then valid outputs against one another |
-| Novelty | 3, 7, 8 | 5–6 | Each valid output against the full training set |
-| Distribution fidelity | 1, 9, 10, 11, plus coverage | 7–10 | Generated and held-out real sets for the same organism |
-| Organism conditioning | 13 | 11 | An evaluator’s guess against the requested organism |
-| Embedding gain | 5 and 12 | 12–14 | The same score for A and B, first within each architecture and then across architectures |
-
-This numbering follows the original chat list. The later file added coverage as item 13 and moved target recovery to 12. Both versions are covered. Items 5 and 12 in the original list were identical. Item 4 names the goal of diversity, and item 6 gives a way to measure it.
+| Metric group | Slides | What we compare |
+|---|---|---|
+| Validity and diversity | 3–4 | Attempts against sequence rules, then valid outputs against one another |
+| Novelty | 5–6 | Each valid output against the full training set |
+| Distribution fidelity | 7–10 | Generated and held-out real peptides for the same organism |
+| Organism conditioning | 11 | The evaluator’s first choice against the requested target |
+| Embedding gain | 12–14 | Candidate and baseline errors within each architecture, across architectures and with reassigned vectors |
+| Biological predictions | 15 | Predicted properties for the same sets of outputs |
 
 ## Speaker notes
 
-### 1. Evaluating AMP generators
+### 1. Evaluating antimicrobial peptide generators
 
-An organism embedding is the numerical representation that tells the generator which organism was requested. A peptide representation describes the output we evaluate. We change the first and keep the second fixed. Otherwise the evaluation itself changes between models.
+The organism embedding is the input we change. It gives the generator information about the organism we request. A separate peptide encoder converts each output sequence into a vector for evaluation. Keep that encoder fixed so every generator is judged on the same features.
 
-### 2. Which comparisons answer which questions?
+### 2. What each group of metrics measures
 
-Start by asking what a peptide is being compared with. Two identical outputs can both be new to training. That makes them novel, but the second adds no variety. A separate reference set of real peptides held out of training lets us ask whether the generated collection resembles the examples for each organism.
+Choose the comparison that answers the question. Validity checks each attempt against sequence rules. Diversity compares generated sequences with each other. Novelty compares them with training data. Fidelity compares the generated collection with independent reference data. Embedding gain tells us how much the fidelity score changes.
 
-### 3. How many attempts produce usable sequences?
+### 3. Validity rate measures usable output
 
-Define which symbols and lengths the project accepts before counting. Four of five attempts pass the toy rule. Keeping the failure in the denominator gives 80% validity. If we discarded it first, every model would appear to have 100% validity.
+State the rules for the alphabet, length and modifications before generation. Count all attempts, including malformed sequences and repeated draws. Divide the number of valid outputs by the number of attempts. Report both counts. An evaluator may reject a valid sequence because of its own input restrictions. Report those exclusions separately.
 
-### 4. How different are the valid outputs?
+### 4. Sequence diversity within each organism
 
-Uniqueness asks how many different strings we saw. Internal diversity asks how far apart they are. For each pair, count the minimum number of insertions, deletions and substitutions, then divide by the longer length. Keep repeats. Four valid draws give six pairs.
+Compute both measures within each requested organism. Uniqueness is the number of distinct valid sequences divided by the number of valid draws. For internal diversity, calculate the minimum number of single-residue edits for each pair, divide by the length of the longer sequence and average over all unordered pairs. Keep duplicates in the calculation. High uniqueness alongside low internal diversity indicates that many sequences differ only slightly.
 
-$$D_{\mathrm{int}}=(0.25+0.25+1+0+1+1)/6\approx0.583.$$
+### 5. Exact novelty relative to training data
 
-If we removed 9999, the remaining three pairs would average just $0.167$. One unusual output accounts for much of the apparent variety.
+Use the same identity rule across all organisms, including how to treat terminal modifications. Compare every valid draw with the full training set. The exact match rate is the fraction found in training. Its complement is exact novelty. This measures how often the generator returns a new identity. A repeated novel output still counts as novel on every draw.
 
-### 5. How many outputs are new to training?
+### 6. Distance to training peptides and near-copy rate
 
-Check the entire training collection, including peptides recorded for other organisms. Here one of four valid draws occurs in training. The other three count as novel, including both copies of 1112. If we counted distinct identities instead, two of three would be new. State which denominator you use.
+Use the normalized edit distance from slide 4. For each valid output, find the smallest distance to any training sequence. The median describes typical closeness. Lower quantiles reveal whether part of the batch is very similar to training. For the near-copy rate, divide the number of draws at or below the prespecified distance cutoff by all valid draws. Include exact matches and show their rate alongside the result.
 
-### 6. How close are the near copies?
+### 7. Real vs. generated peptide distributions by organism
 
-For each valid draw, keep the smallest normalized edit distance to any training example. For 1112, the distances to 1111 and 3333 are 0.25 and 1. Its nearest distance is 0.25.
+**What we measure.** For each target organism, we want to know whether the generator produces the same kinds of peptides in similar proportions to those recorded for that organism. A distribution describes both which peptide features occur and how frequently they occur.
 
-At the example cutoff of 0.25, one draw is an exact match and two more are close. That gives 75% including exact matches, or 50% excluding them. The apparent paradox is that both copies of 1112 count toward exact novelty and toward the near-copy rate.
+**Which data we compare.** The reference set contains real peptides associated with that target and held out of generator training. The generated set contains valid draws made with that same target requested. Retain repeated draws to preserve their frequency. Apply the same reference eligibility rules across all models and state whether records represent tested peptides or peptides with documented activity.
 
-### 7. Can a perfect overall match hide a mistake?
+**How we calculate it.** Convert every sequence into a vector with one fixed peptide encoder. Use the same similarity function for every comparison. Compute squared maximum mean discrepancy (MMD²) between the two collections for each organism. The next slide explains the calculation.
 
-Imagine 100 peptides per organism. The real collection has 80 short peptides for X and 20 for Y. The generator reverses these counts. Both collections have 100 short peptides out of 200, yet the model misses the short fraction by 60 percentage points for each organism. This example uses one feature to illustrate the risk of pooling.
+**How to interpret it.** A smaller score means closer agreement on the features the encoder captures. Pooling all organisms first discards the link between each request and its outputs. Keep the individual scores and take their equal-weight average only after comparing the two sets for each organism. Measured potency and safety require separate evidence.
 
-### 8. How far apart are the two distributions?
+### 8. How MMD² measures distribution difference
 
-MMD² compares average similarities within and between two sets. A kernel is the rule used to assign similarity to a pair of peptides. Keep that rule and the peptide representation fixed. The example uses the empirical version that counts each point as similar to itself.
+A kernel assigns a similarity score to a pair of peptide vectors. Let $R$ be the held-out reference collection and $G$ the generated collection for the same target. Average similarities within each and across the two. This version includes self-pairs.
 
-$$\widehat{\mathrm{MMD}}^2=\overline{k}_{\mathrm{real,real}}+\overline{k}_{\mathrm{generated,generated}}-2\overline{k}_{\mathrm{real,generated}}.$$
+$$\widehat{\mathrm{MMD}}^2=\overline{k}_{RR}+\overline{k}_{GG}-2\overline{k}_{RG}.$$
 
-The result 0.30 is in squared discrepancy units. Compute it per organism and average the scores equally. Comparing two equally sized samples of real data helps show how much difference arises from sampling alone.
+Use the same encoder, kernel and kernel settings for all comparisons. Report the score in squared discrepancy units. Comparing independent real samples of comparable sizes helps show the variation expected from sampling.
 
-### 9. Do generated outputs land near real examples?
+### 9. Generative precision and density
 
-Each dot represents one peptide in a simplified one-dimensional space. The radius around a real point is its distance to its $k$-th nearest other real point. With $k=1$, the four real radii are all 2. The outputs at 0.5 and 1.5 each land inside two real neighborhoods. The output at 30 lands in none.
+Use distances between vectors from the fixed peptide encoder. Around each real peptide, define a radius equal to the distance to its $k$-th nearest other real peptide. Count a point as inside when its distance is strictly less than that radius. Precision counts the fraction of generated peptides inside any real neighborhood. Density averages the number of real neighborhoods containing each output, divided by $k$. Repeated outputs in overlapping neighborhoods can raise density even if other regions remain empty.
 
-Precision counts each qualifying output once, giving $2/3$. Density counts all four overlaps, then divides by the number of outputs and by $k$, giving $4/(3\times1)=1.33$. Density can exceed one.
+### 10. Generative recall and coverage
 
-### 10. How much of the real set do we reach?
+Recall and coverage both use the number of real peptides as their denominator. For recall, build the neighborhoods around generated peptides using distances to other generated peptides. Count how many real peptides fall inside at least one. For coverage, build the neighborhoods around real peptides using distances to other real peptides. Count how many contain a generated peptide. An isolated generated point can have a large radius, so coverage helps interpret a high recall score.
 
-Recall asks whether each real point lies inside any generated neighborhood. The output at 30 has its nearest generated neighbor at 1.5, so its radius is 28.5. It reaches the distant real cluster at 10 and 12. Coverage asks whether each real point’s own neighborhood contains a generated point. Those two neighborhoods are empty. This explains the 100% recall and 50% coverage.
+### 11. Target recovery from generated peptides
 
-### 11. Can an evaluator recover the requested organism?
+Give an independent evaluator the peptide sequence alone and ask it to identify the most likely requested organism. Compare its first choice with the request. Report the fraction correct for each organism and the number of scored outputs. Check how reliably the evaluator recognizes labels in held-out real data. A peptide may legitimately have several targets. High recovery can also reflect exaggerated differences between the generated groups.
 
-The evaluator sees only a peptide and makes one guess. Top-1 recovery is the fraction of requests it guesses correctly. A length rule gets 80% on the original pattern. Removing the minority length group from each organism raises recovery to 100% while making both distributions less faithful. A peptide may also be active against several organisms, so recovering the request cannot establish selectivity.
+### 12. Embedding gain for each organism
 
-### 12. Which organisms benefit from embedding B?
+Fit a learned species ID baseline and the candidate embedding within the same generator architecture. Keep the training split, reference sets, output budget and evaluator fixed. For organism $c$, compute the difference between the two errors.
 
-Subtract B’s MMD² from A’s for the same organism. Positive gains favor B because lower discrepancy is better. X gains 0.08 and Y loses 0.02, giving a mean gain of 0.03. This is a comparison of two fidelity scores. Keep both rows visible so the audience can see the loss for Y.
+$$g_c=\mathrm{MMD}^2_{\mathrm{baseline},c}-\mathrm{MMD}^2_{\mathrm{candidate},c}.$$
 
-### 13. Does the architecture change the gain?
+A positive gain means the candidate has a smaller distribution difference. Show every organism’s gain alongside the mean. Equal weighting gives each organism the same influence even when reference counts differ.
 
-The LSTM gains 0.03 from changing embeddings. The Transformer gains 0.01. The difference in gains is 0.02. The architecture benefiting most from the switch and the setup with the lowest final error can differ. Both embeddings must be evaluated in both architectures to separate those questions.
+### 13. Embedding gain across architectures
 
-### 14. Does the gain repeat across training runs?
+Repeat the same comparison for each architecture. Subtract one architecture’s mean gain from the other’s and state the order. This difference measures how much the effect of switching embeddings depends on the architecture. Keep the final errors visible because an architecture can gain more while still having a larger final error.
 
-A seed sets the starting state for random choices such as weight initialization and data shuffling. Retrain A and B using comparable runs, then calculate one paired gain per run. The three gains have a mean of 0.03 and a sample standard deviation of 0.02. The shaded band shows one standard deviation around the mean.
+### 14. Effect of assigning each vector to the correct organism
 
-For a separate 95% interval over evaluation families, repeatedly draw held-out peptide families with replacement. Use the same sampled families for both models, recompute the full gain each time and take the 2.5th and 97.5th percentiles. Keeping the fitted models fixed leaves retraining uncertainty outside this interval.
+A distinct vector can act as an identifier for a familiar organism. To examine whether the correct assignment adds information, reassign the existing vectors among organisms and fit each control separately. Keep each reassignment consistent during training and evaluation. Subtract the correctly assigned model’s macro MMD² from the average macro MMD² of the controls. A positive difference favors the original assignment on this panel.
 
-### 15. What do the biological predictors add?
+### 15. Predicted activity, toxicity and hemolysis
 
-MIC stands for minimum inhibitory concentration. Report predicted MIC for each organism using comparable units. Keep broad toxicity flags, red blood cell damage and cytotoxicity in a named cell type separate. Report the number scored and the number skipped by each predictor. These scores describe model predictions. Experimental claims require measured outcomes.
+Summarize predicted minimum inhibitory concentration (MIC) for each target using comparable units and scales. Show broad toxicity and hemolysis flags separately. For each predictor, state how many outputs it scored and how many it skipped. A broad toxicity flag does not establish cytotoxicity in a particular cell type. Report experimental measurements separately from predictions.
 
-### 16. What can we conclude about embedding B?
+### 16. How to report an embedding comparison
 
-In this example, B improves average distribution fit in both architectures. The LSTM improves more, and one organism loses ground. Before making a claim about real models, show the gains across runs, check for repeated or copied outputs and report the biological evidence separately.
+For each architecture, report the real and generated sample counts, the baseline and candidate MMD² values and the gain per organism. Average over the same eligible organisms. State which targets account for the change. Check validity, diversity, training similarity and target recovery before interpreting an improvement. Use separate evidence for any biological claim.
 
 ## Further reading in this project
 
-[Project evaluation plan](my.md) · [Neighborhood calculations](01-neighborhoods.md) · [Novelty and diversity](02-samples.md) · [Distribution metrics](03-distributions.md) · [Target recovery](04-conditions.md) · [Paired comparisons](06-comparisons.md)
+[Evaluation plan](my.md) · [Neighborhood calculations](01-neighborhoods.md) · [Novelty and diversity](02-samples.md) · [Distribution metrics](03-distributions.md) · [Target recovery](04-conditions.md) · [Paired comparisons](06-comparisons.md)
