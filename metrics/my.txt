@@ -1,0 +1,23 @@
+1) difference between the held out real and generated peptide distributions
+
+2) Validity rate: fraction of generation attempts that produce usable peptide sequences.
+
+3) Novelty / nearest-training similarity: how many outputs are exact training matches, and how similar each output is to its closest training peptide.
+
+4) Diversity: how varied the generated sequences are within each batch.
+
+5) Embedding gain by organism: the per-organism change in distribution difference when you switch embeddings. This is the comparison result, not a separate peptide-quality score.
+
+6) Internal Diversity through pairwise edit distance
+
+7) Dstance to the nearest training example
+
+8) Near-copy rate
+
+9) Generative Precsion
+
+10) generative recall
+
+11) generative density
+
+12)
