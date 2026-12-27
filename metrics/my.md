@@ -6,7 +6,7 @@ Compare a learned species ID (A) with another representation (B), such as a taxo
 
 ## 1. Realism and distribution coverage
 
-Does each organism's generated peptide set resemble its held-out real AMP set?
+Does each organism's generated peptide distribution resemble its held-out real AMP distribution?
 
 - **Per-organism distribution difference (MMD²)** — squared maximum mean discrepancy between real and generated peptides for the same organism. Lower values mean closer agreement under the chosen similarity measure.
 - **Macro-average conditional MMD²** — average the per-organism scores, giving every organism equal weight. This is the primary fidelity score.
