@@ -1,27 +1,41 @@
-1) difference between the held out real and generated peptide distributions
+# AMP generator evaluation metrics
 
-2) Validity rate: fraction of generation attempts that produce usable peptide sequences.
+## 1. Generation quality: realism and distribution coverage
 
-3) Novelty / nearest-training similarity: how many outputs are exact training matches, and how similar each output is to its closest training peptide.
+Does each organism's generated peptide set resemble its held-out real AMP set?
 
-4) Diversity: how varied the generated sequences are within each batch.
+- **Distribution difference** — primary overall fidelity metric between held-out real and generated peptide distributions.
+- **Generative precision** — fraction of generated peptides inside real-data neighborhoods.
+- **Generative recall** — fraction of real peptides reached by generated neighborhoods.
+- **Generative density** — average overlap of generated peptides with real-data neighborhoods.
+- **Coverage** — fraction of real-data neighborhoods reached by generated peptides; helps reveal missing regions that recall may over-credit.
 
-5) Embedding gain by organism: the per-organism change in distribution difference when you switch embeddings. This is the comparison result, not a separate peptide-quality score.
+These metrics describe related but different aspects of fidelity. Use one fixed peptide representation and distance setup for every embedding and architecture. Keep distribution difference as the primary score and use the neighborhood metrics as diagnostics.
 
-6) Internal Diversity through pairwise edit distance
+## 2. Generation quality: validity and diversity
 
-7) Dstance to the nearest training example
+Are outputs usable, and does the model produce varied peptides?
 
-8) Near-copy rate
+- **Validity rate** — fraction of generation attempts that produce usable peptide sequences.
+- **Internal diversity** — average pairwise edit distance among generated peptides. This is the specific diversity metric selected here.
 
-9) Generative Precsion
+## 3. Novelty and training-set similarity
 
-10) generative recall
+Are generated peptides new, or close copies of training peptides?
 
-11) generative density
+- **Exact training-match rate** — fraction identical to a training peptide. Exact novelty is one minus this rate.
+- **Distance to nearest training example** — for each generated peptide, its distance to the closest training peptide; summarize the distances, for example with median and lower quantiles.
+- **Near-copy rate** — fraction whose nearest training distance is within a declared threshold. State whether exact matches count.
 
-12) Can a separate evaluator guess which organism was target?
+These are distinct summaries under the novelty/training-similarity superclass: exact matching detects copies, distance describes closeness, and near-copy rate counts outputs within a chosen cutoff.
 
-13) - coverage: the fraction of real peptide neighborhoods reached by generated peptides. It can reveal missing regions that recall may over-credit.
+## 4. Embedding comparison and organism conditioning
 
+Does the organism embedding improve outputs, and does the generator respond to the requested organism?
 
+- **Embedding gain by organism** — change in the distribution-difference score when switching embeddings, calculated separately for each organism. The earlier duplicate entry is counted once. Define the sign so positive consistently means improvement.
+- **Target-organism recovery** — whether a separate evaluator can identify the requested organism from generated peptides. Interpret alongside fidelity: a model can be easy to classify because it produces exaggerated or low-diversity organism differences.
+
+## 5. Stability of the embedding comparison
+
+Repeat each embedding and architecture setup from scratch with multiple training seeds while keeping the data split and other settings fixed. Report the mean per-organism embedding gain across runs, its run-to-run standard deviation, and an uncertainty interval. Pair A and B runs by seed when possible. This is an uncertainty assessment for the comparison, rather than another peptide-quality metric.
