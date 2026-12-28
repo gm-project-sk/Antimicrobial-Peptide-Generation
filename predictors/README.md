@@ -1,5 +1,13 @@
 # Frozen AMP evaluators
 
+From the repository root, run this command with Python 3.9+ and `curl` to restore all 11 predictors (about 9.7 GiB).
+
+```sh
+python3 predictors/download_models.py
+```
+
+The script downloads pinned source snapshots and weights, skips existing files and checks the 95 entries in `SHA256SUMS`. If a checksum fails, move the affected file aside and rerun the command. Model-specific Python environments are separate.
+
 The local model folders include upstream code and documentation. [The reliability review](reliability.md) includes an evaluation of frozen LLAMP on its published test split. The other models have not been run here. The four download folders are ignored by Git. The model files stay on this machine when you push the repository.
 
 | Task | Model and source | Local weights | Local entry point |
