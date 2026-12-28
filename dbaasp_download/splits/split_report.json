@@ -1,0 +1,183 @@
+{
+  "target_proportions": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "count_unit": "Distinct processed sequence per species, union across all IDs and assays",
+  "cohort_rule": "Any panel target by first two words, all endpoints. Other sequences include untested records.",
+  "clustering": "Global connected components, 5 * Levenshtein <= longer length. X is literal.",
+  "unique_sequences": 20177,
+  "clusters": 7878,
+  "largest_cluster": 1017,
+  "similar_pairs": 79896,
+  "cross_split_overlap": {
+    "sequences": 0,
+    "clusters": 0
+  },
+  "unassigned_records": {
+    "missing_sequence": 671,
+    "non_letter_notation": 1
+  },
+  "unique_peptides_by_group": {
+    "Enterococcus faecium": {
+      "total": 1468,
+      "counts": {
+        "train": 1174,
+        "validation": 147,
+        "test": 147
+      },
+      "percentages": {
+        "train": 79.973,
+        "validation": 10.014,
+        "test": 10.014
+      }
+    },
+    "Staphylococcus aureus": {
+      "total": 13482,
+      "counts": {
+        "train": 10786,
+        "validation": 1348,
+        "test": 1348
+      },
+      "percentages": {
+        "train": 80.003,
+        "validation": 9.999,
+        "test": 9.999
+      }
+    },
+    "Klebsiella pneumoniae": {
+      "total": 4197,
+      "counts": {
+        "train": 3358,
+        "validation": 420,
+        "test": 419
+      },
+      "percentages": {
+        "train": 80.01,
+        "validation": 10.007,
+        "test": 9.983
+      }
+    },
+    "Acinetobacter baumannii": {
+      "total": 3474,
+      "counts": {
+        "train": 2779,
+        "validation": 348,
+        "test": 347
+      },
+      "percentages": {
+        "train": 79.994,
+        "validation": 10.017,
+        "test": 9.988
+      }
+    },
+    "Pseudomonas aeruginosa": {
+      "total": 9832,
+      "counts": {
+        "train": 7866,
+        "validation": 983,
+        "test": 983
+      },
+      "percentages": {
+        "train": 80.004,
+        "validation": 9.998,
+        "test": 9.998
+      }
+    },
+    "Enterobacter cloacae": {
+      "total": 772,
+      "counts": {
+        "train": 618,
+        "validation": 77,
+        "test": 77
+      },
+      "percentages": {
+        "train": 80.052,
+        "validation": 9.974,
+        "test": 9.974
+      }
+    },
+    "Escherichia coli": {
+      "total": 14209,
+      "counts": {
+        "train": 11368,
+        "validation": 1421,
+        "test": 1420
+      },
+      "percentages": {
+        "train": 80.006,
+        "validation": 10.001,
+        "test": 9.994
+      }
+    },
+    "eskapee": {
+      "total": 16446,
+      "counts": {
+        "train": 13155,
+        "validation": 1646,
+        "test": 1645
+      },
+      "percentages": {
+        "train": 79.989,
+        "validation": 10.009,
+        "test": 10.002
+      }
+    },
+    "non_eskapee": {
+      "total": 3731,
+      "counts": {
+        "train": 2985,
+        "validation": 373,
+        "test": 373
+      },
+      "percentages": {
+        "train": 80.005,
+        "validation": 9.997,
+        "test": 9.997
+      }
+    }
+  },
+  "rows_by_directory": {
+    "eskapee/train": {
+      "peptides.csv": 16756,
+      "target_activities.csv": 145061,
+      "intrachain_bonds.csv": 5421
+    },
+    "eskapee/validation": {
+      "peptides.csv": 1958,
+      "target_activities.csv": 17515,
+      "intrachain_bonds.csv": 734
+    },
+    "eskapee/test": {
+      "peptides.csv": 1983,
+      "target_activities.csv": 16947,
+      "intrachain_bonds.csv": 616
+    },
+    "non_eskapee/train": {
+      "peptides.csv": 3387,
+      "target_activities.csv": 10268,
+      "intrachain_bonds.csv": 1611
+    },
+    "non_eskapee/validation": {
+      "peptides.csv": 397,
+      "target_activities.csv": 1495,
+      "intrachain_bonds.csv": 163
+    },
+    "non_eskapee/test": {
+      "peptides.csv": 389,
+      "target_activities.csv": 1474,
+      "intrachain_bonds.csv": 166
+    },
+    "unassigned": {
+      "peptides.csv": 672,
+      "target_activities.csv": 4578,
+      "intrachain_bonds.csv": 0
+    }
+  },
+  "total_rows": {
+    "peptides.csv": 25542,
+    "target_activities.csv": 197338,
+    "intrachain_bonds.csv": 8711
+  }
+}
