@@ -87,8 +87,8 @@ These folds test data availability. They do not establish how many matched assay
 
 ## Before committing
 
-1. **Verify the output requirement.** The [student guide, pp. 4–5](../Final%20Project%20Guide.pdf#page=4) lists symbolic sequences in its scope but also specifies non-grid or non-token output in its screening table. An input graph alone does not establish that a linear sequence output meets that criterion. Resolve this interpretation before committing to the project topic. The [DBAASP terms](https://dbaasp.org/terms-and-conditions) require source acknowledgement.
-2. **Treat this as a data audit.** The [course smoke test, p. 7](../Final%20Project%20Guide.pdf#page=7) also requires a validity check, timing and memory evidence on the chosen platform. This audit establishes neither downstream performance nor full platform readiness.
+1. **Verify the output requirement.** The [student guide, pp. 4–5](../docs/Final%20Project%20Guide.pdf#page=4) lists symbolic sequences in its scope but also specifies non-grid or non-token output in its screening table. An input graph alone does not establish that a linear sequence output meets that criterion. Resolve this interpretation before committing to the project topic. The [DBAASP terms](https://dbaasp.org/terms-and-conditions) require source acknowledgement.
+2. **Treat this as a data audit.** The [course smoke test, p. 7](../docs/Final%20Project%20Guide.pdf#page=7) also requires a validity check, timing and memory evidence on the chosen platform. This audit establishes neither downstream performance nor full platform readiness.
 3. **Agree on interpretation before scoring.** If the true hierarchy ties the shuffled one, report no evidence for the fine taxonomy under this comparison. If both beat ID but neither beats the broad group, the extra structure has not earned the credit. A gain over both controls supports a contribution from taxonomic information within the declared cohort. It does not establish experimental activity.
 
 ## Reproducing the audit

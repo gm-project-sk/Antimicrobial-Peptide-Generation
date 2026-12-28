@@ -10,7 +10,7 @@ Both species are [Gram-negative](https://www.nature.com/articles/srep37639), so 
 
 Minimum inhibitory concentration (MIC) is the lowest concentration that inhibits visible growth in the reported test. A lower MIC indicates stronger inhibition under those conditions. Label a peptide by the species with the lower MIC when at least one matched comparison shows a fourfold or larger difference and none shows a difference that large in the other direction. Fourfold is a proposed study threshold for a clear contrast. It has no clinical interpretation.
 
-The [local DBAASP snapshot](dbaasp_download/run_summary.json) contains 25,542 records. The [audit](data_preprocessing/audit_coverage.py) matches the reported reference field, medium and unit within each peptide record. It takes the median of exact positive MICs for each species within that context. These [paired counts](data_preprocessing/audit_linear_panel.py) precede any train/test split or detailed review of assay conditions.
+The [local DBAASP snapshot](../dbaasp_download/run_summary.json) contains 25,542 records. The [audit](../data_preprocessing/audit_coverage.py) matches the reported reference field, medium and unit within each peptide record. It takes the median of exact positive MICs for each species within that context. These [paired counts](../data_preprocessing/audit_linear_panel.py) precede any train/test split or detailed review of assay conditions.
 
 | Outcome among 3,377 matched peptide identities | Count | Use |
 |---|---:|---|
@@ -29,7 +29,7 @@ The 1,105 labeled identities represent 1,092 distinct amino acid sequences. Thre
 
 ## How to decide
 
-**Split by sequence similarity.** Use five folds that each cover both directions. Keep identical sequences, their terminal variants and close analogues in the same fold. The [existing grouping method](data_preprocessing/audit_scaffolds.py) connects sequences with at least 80% normalized edit similarity. Applied to the 1,105 labeled identities alone, it gives 648 groups, including 125 containing a *P. aeruginosa* label. These are approximate similarity groups. [QMAP](https://pubmed.ncbi.nlm.nih.gov/42236847/) explains the motivation for separating related sequences in AMP evaluation.
+**Split by sequence similarity.** Use five folds that each cover both directions. Keep identical sequences, their terminal variants and close analogues in the same fold. The [existing grouping method](../data_preprocessing/audit_scaffolds.py) connects sequences with at least 80% normalized edit similarity. Applied to the 1,105 labeled identities alone, it gives 648 groups, including 125 containing a *P. aeruginosa* label. These are approximate similarity groups. [QMAP](https://pubmed.ncbi.nlm.nih.gov/42236847/) explains the motivation for separating related sequences in AMP evaluation.
 
 **Primary test on generated samples.** For each peptide, count how often each adjacent amino acid pair occurs and divide by the number of pairs in the peptide. Compare these distributions for generated and held-out peptides using [maximum mean discrepancy](https://www.jmlr.org/papers/v13/gretton12a.html). Use the same Gaussian kernel with a bandwidth fixed from training data throughout each fold. Average the two species' distances equally. Smaller is better.
 

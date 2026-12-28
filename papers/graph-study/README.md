@@ -4,7 +4,7 @@ For direct AMP precedents and the distinction between a target-specific screen a
 
 ## Decision
 
-I recommend a **small study of sequence generation on supplied disulfide graphs** if a graph contribution is central to the project. Treat transfer to unobserved peptide families as an empirical question. If the project must discover the bonds too, or needs a robust comparison of several independently trained generators, choose the [linear study](../../architecture-study.md) with the graph comparison as a separate exploratory result.
+I recommend a **small study of sequence generation on supplied disulfide graphs** if a graph contribution is central to the project. Treat transfer to unobserved peptide families as an empirical question. If the project must discover the bonds too, or needs a robust comparison of several independently trained generators, choose the [linear study](../../docs/architecture-study.md) with the graph comparison as a separate exploratory result.
 
 **Research question.** For a given target species, reported MIC band and peptide scaffold, does passing information along disulfide bonds improve prediction of unseen residue labels and the model's ability to distinguish measured species–activity assignments?
 
@@ -74,11 +74,11 @@ Use a single graph denoising architecture inspired by GraDe-IF. Hold the species
 
 **Primary structural measure.** Compare held-out masked-residue log loss on non-fixed positions, paired on identical masks and aggregated by sequence group. Report familiar and unseen scaffolds separately. Do not give either model credit for reproducing cysteines fixed by construction.
 
-**Organism measure.** Use the [observed versus swapped MIC assignment test](../../architecture-study.md) on held-out groups. Report both directions, a scaffold-only baseline and a separate result for the 12 scaffolds with both directions, with counts after splitting. Use group-level uncertainty intervals. A win over a backbone-only model can coexist with no demonstrable species effect.
+**Organism measure.** Use the [observed versus swapped MIC assignment test](../../docs/architecture-study.md) on held-out groups. Report both directions, a scaffold-only baseline and a separate result for the 12 scaffolds with both directions, with counts after splitting. Use group-level uncertainty intervals. A win over a backbone-only model can coexist with no demonstrable species effect.
 
 **Generation measure.** Withhold all variable residues, preserve only the supplied scaffold and conditions, and sample full labelings. Report uniqueness, exact matches, nearest training-sequence distance, and validity, identifying rules enforced by construction. Keep reconstruction, generation and real-world activity claims separate.
 
-**Decision before full training.** Inspect grouped folds for support in both directions and coverage of familiar scaffolds. Run the [course guide](../../Final%20Project%20Guide.pdf) smoke test. If results depend on one scaffold or the paired control is uninformative, keep the graph result exploratory and make the organism comparison on the 4,324 matched linear identities primary. The same screen gives only 45 matched head-to-tail rings.
+**Decision before full training.** Inspect grouped folds for support in both directions and coverage of familiar scaffolds. Run the [course guide](../../docs/Final%20Project%20Guide.pdf) smoke test. If results depend on one scaffold or the paired control is uninformative, keep the graph result exploratory and make the organism comparison on the 4,324 matched linear identities primary. The same screen gives only 45 matched head-to-tail rings.
 
 ## Other datasets and what they can add
 

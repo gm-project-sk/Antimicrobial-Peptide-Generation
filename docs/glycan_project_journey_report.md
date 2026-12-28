@@ -166,7 +166,7 @@ I would keep controlled generation under structural constraints, but narrow to o
 
 ## Appendix B. Primary-source reading log (selected)
 
-The linked papers and repositories are the primary sources. Detailed access, licensing, size, model and compute notes are in [the glycan audit](../research/glycan/glycan_np_audit.md) and [project brief](../research/glycan/glycan_project.md).
+The linked papers and repositories are the primary sources. Detailed access, licensing, size, model and compute notes are in [the glycan audit](../../research/glycan/glycan_np_audit.md) and [project brief](../../research/glycan/glycan_project.md).
 
 | Work | Main contribution to my understanding |
 |---|---|
@@ -192,7 +192,7 @@ AI assistants helped with literature discovery, comparison tables, metadata extr
 
 ## Appendix D. Researcher outreach record
 
-The 49-person contact list, roles and public sources are in [the contact notes](../research/glycan_research_contacts.md) and [spreadsheet](../research/glycan_research_contacts.csv). Replies are expert opinions; the number of delivered messages is unverified.
+The 49-person contact list, roles and public sources are in [the contact notes](../../research/glycan_research_contacts.md) and [spreadsheet](../../research/glycan_research_contacts.csv). Replies are expert opinions; the number of delivered messages is unverified.
 
 ## Appendix E. Proposed smoke-test checklist if the scope is reopened
 

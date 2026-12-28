@@ -1,6 +1,6 @@
 # Reading the AMPHORA and KPPepGen diagrams
 
-Open [AMPHORA, Figure 1, PDF page 9](papers/conditional/04-AMPHORA.pdf#page=9) and [KPPepGen, Figure 1, PDF page 3](papers/conditional/01-KPPepGen.pdf#page=3). Page numbers refer to the copies in this repository.
+Open [AMPHORA, Figure 1, PDF page 9](../papers/conditional/04-AMPHORA.pdf#page=9) and [KPPepGen, Figure 1, PDF page 3](../papers/conditional/01-KPPepGen.pdf#page=3). Page numbers refer to the copies in this repository.
 
 | Question | AMPHORA | KPPepGen |
 |---|---|---|
@@ -37,7 +37,7 @@ Open [AMPHORA, Figure 1, PDF page 9](papers/conditional/04-AMPHORA.pdf#page=9) a
 
 **Panels a–c explain where the prompt comes from. Panel d explains the generator.**
 
-The [Figure 1c release inventory](organism_comparison/kppepgen-release.md) maps each block to the authors’ published files. The checkpoint contains peptide and organism weights. The colored prompt vectors on the right have no separate export in the release.
+The [Figure 1c release inventory](../organism_comparison/kppepgen-release.md) maps each block to the authors’ published files. The checkpoint contains peptide and organism weights. The colored prompt vectors on the right have no separate export in the release.
 
 | Where to look | What the drawing means |
 |---|---|
@@ -56,8 +56,8 @@ Imagine a music model. A knowledge graph might connect a song to a genre and the
 
 ## What the figures establish about embeddings
 
-- [AMPHORA, Figure 2, page 10](papers/conditional/04-AMPHORA.pdf#page=10) compares unconditional backbones first, then investigates the context inputs on one selected backbone. Panel c concerns broad target-class assignment. Panel f concerns sensitivity to changed context.
-- [KPPepGen, Figure 3c, page 6](papers/conditional/01-KPPepGen.pdf#page=6) compares three prompt representations through top-1 label recovery. The question is whether the recorded label ranks first in embedding space.
+- [AMPHORA, Figure 2, page 10](../papers/conditional/04-AMPHORA.pdf#page=10) compares unconditional backbones first, then investigates the context inputs on one selected backbone. Panel c concerns broad target-class assignment. Panel f concerns sensitivity to changed context.
+- [KPPepGen, Figure 3c, page 6](../papers/conditional/01-KPPepGen.pdf#page=6) compares three prompt representations through top-1 label recovery. The question is whether the recorded label ranks first in embedding space.
 - A change in output shows sensitivity. Recovering a label shows that label information is detectable. Establishing biological activity for a new sequence requires independent measurements.
 
 Primary papers and background reading — [AMPHORA preprint](https://www.biorxiv.org/content/10.64898/2026.07.01.735178v1), [KPPepGen](https://pmc.ncbi.nlm.nih.gov/articles/PMC12591163/), [Flow Matching for Generative Modeling](https://arxiv.org/abs/2210.02747), [Structured Denoising Diffusion Models in Discrete State-Spaces](https://proceedings.neurips.cc/paper_files/paper/2021/hash/958c530554f78bcd8e97125b70e6973d-Abstract.html).

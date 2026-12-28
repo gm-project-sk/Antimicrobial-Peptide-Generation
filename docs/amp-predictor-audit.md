@@ -8,38 +8,38 @@ I counted whether a paper trained a predictor anywhere in the study. That includ
 
 | Study | Evidence and role | Where to check |
 |---|---|---|
-| [PepGAN](papers/03-PepGAN.pdf) | Trained a GRU activity predictor for guidance and also used CAMP for ranking. | pp. 1–2 |
-| [BroadAMP-GPT](papers/04-BroadAMP-GPT.pdf) | Trained separate Linformer MIC models for two species. | pp. 2–3 |
-| [AMP-RL](papers/05-AMP-RL.pdf) | Used LLAMP and reported a separate model retrained on 45 species for the unseen-species evaluation. Counted as retraining. | pp. 4, 8 |
-| [ARCADIAMP](papers/06-ARCADIAMP.pdf) | Trained two stages of ESM-2 antibacterial classification. | pp. 2, 10 |
-| [PepVAE](papers/07-PepVAE.pdf) | Trained MIC regressors to assign predicted activity to peptides. | pp. 3, 5–6 |
-| [HydrAMP](papers/08-HydrAMP.pdf) | Trained general AMP and E. coli activity classifiers. Also used external checks. | pp. 3–4, 17 |
-| [ProT-Diff](papers/10-ProT-Diff.pdf) | Trained an AMP classifier and MIC predictor alongside the generator. | pp. 3–4 |
-| [Das et al., CLaSS](papers/11-Das-CLass-preprint.pdf) | Trained latent-space attribute classifiers and sequence-level classifiers. | pp. 8, 28 |
-| [AMPGen](papers/12-AMPGen.pdf) | XGBoost for AMP classification and LSTM regression for species-level MIC. | pp. 1–2 |
-| [AMP-Forge](papers/13-AMP-Forge.pdf) | Developed AMP-Hunter for classification and MIC regression. | pp. 8, 22 |
-| [M3-CAD](papers/16-M3-CAD.pdf) | Trained a multimodal multilabel classifier including antimicrobial activity. | pp. 5–6 |
-| [Capecchi et al.](papers/g.pdf) | Trained an RNN activity classifier alongside a hemolysis classifier. | pp. 1–2 |
-| [KPPepGen](papers/conditional/01-KPPepGen.pdf) | Pretrained encoder plus a five-layer MLP per pathogen for screening. Missing associations were treated as negatives. | [Supplement §2.2, p. 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC12591163.1/ADVS-12-e07457-s001.pdf) |
-| [OmegAMP](papers/conditional/02-OmegAMP.pdf) | Trained general, species- and strain-specific XGBoost classifiers. | pp. 5–6 and Appendix D |
-| [BioAMPify](papers/conditional/03-BioAMPify.pdf) | Trained ScanAMP and EskAMP. The paper reports separate generation metrics. I could not verify that these classifiers scored the generated sequences. | pp. 2–8 |
-| [Zhao et al.](papers/graph-study/Pathogen-targeted.pdf) | Trained a supervised MIC predictor for evaluation. | pp. 4, 7 |
-| [CVAE-BIO](papers/organism-studies/05-CVAE-BIO.pdf) | Trained a random forest on biochemical descriptors. | p. 3 |
-| [C. acnes study](papers/organism-studies/06-Cutibacterium-acnes.pdf) | Trained separate activity and hemolysis classifiers. | p. 2 |
+| [PepGAN](../papers/03-PepGAN.pdf) | Trained a GRU activity predictor for guidance and also used CAMP for ranking. | pp. 1–2 |
+| [BroadAMP-GPT](../papers/04-BroadAMP-GPT.pdf) | Trained separate Linformer MIC models for two species. | pp. 2–3 |
+| [AMP-RL](../papers/05-AMP-RL.pdf) | Used LLAMP and reported a separate model retrained on 45 species for the unseen-species evaluation. Counted as retraining. | pp. 4, 8 |
+| [ARCADIAMP](../papers/06-ARCADIAMP.pdf) | Trained two stages of ESM-2 antibacterial classification. | pp. 2, 10 |
+| [PepVAE](../papers/07-PepVAE.pdf) | Trained MIC regressors to assign predicted activity to peptides. | pp. 3, 5–6 |
+| [HydrAMP](../papers/08-HydrAMP.pdf) | Trained general AMP and E. coli activity classifiers. Also used external checks. | pp. 3–4, 17 |
+| [ProT-Diff](../papers/10-ProT-Diff.pdf) | Trained an AMP classifier and MIC predictor alongside the generator. | pp. 3–4 |
+| [Das et al., CLaSS](../papers/11-Das-CLass-preprint.pdf) | Trained latent-space attribute classifiers and sequence-level classifiers. | pp. 8, 28 |
+| [AMPGen](../papers/12-AMPGen.pdf) | XGBoost for AMP classification and LSTM regression for species-level MIC. | pp. 1–2 |
+| [AMP-Forge](../papers/13-AMP-Forge.pdf) | Developed AMP-Hunter for classification and MIC regression. | pp. 8, 22 |
+| [M3-CAD](../papers/16-M3-CAD.pdf) | Trained a multimodal multilabel classifier including antimicrobial activity. | pp. 5–6 |
+| [Capecchi et al.](../papers/g.pdf) | Trained an RNN activity classifier alongside a hemolysis classifier. | pp. 1–2 |
+| [KPPepGen](../papers/conditional/01-KPPepGen.pdf) | Pretrained encoder plus a five-layer MLP per pathogen for screening. Missing associations were treated as negatives. | [Supplement §2.2, p. 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC12591163.1/ADVS-12-e07457-s001.pdf) |
+| [OmegAMP](../papers/conditional/02-OmegAMP.pdf) | Trained general, species- and strain-specific XGBoost classifiers. | pp. 5–6 and Appendix D |
+| [BioAMPify](../papers/conditional/03-BioAMPify.pdf) | Trained ScanAMP and EskAMP. The paper reports separate generation metrics. I could not verify that these classifiers scored the generated sequences. | pp. 2–8 |
+| [Zhao et al.](../papers/graph-study/Pathogen-targeted.pdf) | Trained a supervised MIC predictor for evaluation. | pp. 4, 7 |
+| [CVAE-BIO](../papers/organism-studies/05-CVAE-BIO.pdf) | Trained a random forest on biochemical descriptors. | p. 3 |
+| [C. acnes study](../papers/organism-studies/06-Cutibacterium-acnes.pdf) | Trained separate activity and hemolysis classifiers. | p. 2 |
 
 ## Other approaches
 
 | Study | Activity assessment | Where to check |
 |---|---|---|
-| [AMPGAN v2](papers/02-AMPGAN-v2.txt) | Four existing CAMPR3 models. | Estimated Antimicrobial Activity |
-| [AMP-Diffusion](papers/09-AMP-Diffusion.pdf) | Reused APEX from earlier work. | p. 13 |
-| [MMCD](papers/15-MMCD.pdf) | Used CAMP for its antimicrobial score. | [Appendix, Antimicrobial score](https://github.com/wyky481l/MMCD/blob/main/appendix.pdf) |
-| [AMPHORA](papers/conditional/04-AMPHORA.pdf) | Used released APEX 1.1 weights for activity and k-nearest neighbours for target assignment. A retrained AVP-IFT model was used only for corpus construction. | pp. 14–18 |
-| [GPepT](papers/14-GPepT.pdf) | Reports selection based on availability and synthesis feasibility followed by experimental testing. No separate activity scorer identified. | pp. 3–4 |
+| [AMPGAN v2](../papers/02-AMPGAN-v2.txt) | Four existing CAMPR3 models. | Estimated Antimicrobial Activity |
+| [AMP-Diffusion](../papers/09-AMP-Diffusion.pdf) | Reused APEX from earlier work. | p. 13 |
+| [MMCD](../papers/15-MMCD.pdf) | Used CAMP for its antimicrobial score. | [Appendix, Antimicrobial score](https://github.com/wyky481l/MMCD/blob/main/appendix.pdf) |
+| [AMPHORA](../papers/conditional/04-AMPHORA.pdf) | Used released APEX 1.1 weights for activity and k-nearest neighbours for target assignment. A retrained AVP-IFT model was used only for corpus construction. | pp. 14–18 |
+| [GPepT](../papers/14-GPepT.pdf) | Reports selection based on availability and synthesis feasibility followed by experimental testing. No separate activity scorer identified. | pp. 3–4 |
 
 ## Scope
 
-The count includes the 16 studies directly under `papers/`, four additional studies in `conditional/` after deduplicating M3-CAD, Zhao et al. in `graph-study/`, and two additional AMP generator studies in `organism-studies/`. I excluded the dissertation, general molecular and scaffold design, and broader optimization benchmarks. Including [MOCOBO](papers/organism-studies/01-MOCOBO.pdf#page=7), [PABLO](papers/organism-studies/02-PABLO.pdf#page=6) and [PepCompass](papers/organism-studies/04-PepCompass.pdf#page=6), which use existing APEX scores in AMP optimization, gives **18 of 26**.
+The count includes the 16 studies directly under `papers/`, four additional studies in `conditional/` after deduplicating M3-CAD, Zhao et al. in `graph-study/`, and two additional AMP generator studies in `organism-studies/`. I excluded the dissertation, general molecular and scaffold design, and broader optimization benchmarks. Including [MOCOBO](../papers/organism-studies/01-MOCOBO.pdf#page=7), [PABLO](../papers/organism-studies/02-PABLO.pdf#page=6) and [PepCompass](../papers/organism-studies/04-PepCompass.pdf#page=6), which use existing APEX scores in AMP optimization, gives **18 of 26**.
 
 For an organism-embedding comparison, distinguish predictor training from independent evaluation. An activity predictor used to select outputs can favor a generator that optimizes its score. Compare all generators with the same fixed evaluator, and report how well it predicts measured activity on held-out peptide families.
 

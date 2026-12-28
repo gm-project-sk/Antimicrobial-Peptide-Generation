@@ -56,4 +56,4 @@ Repository files were checked against upstream Git file identifiers. The HemoPI2
 (cd predictors && sha256sum -c SHA256SUMS)
 ```
 
-[Evaluation notes and model limitations](../frozen-amp-predictors.md)
+[Evaluation notes and model limitations](../docs/frozen-amp-predictors.md)

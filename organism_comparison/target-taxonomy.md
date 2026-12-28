@@ -35,7 +35,7 @@ These are cumulative counts before any train/test split. The cutoffs illustrate 
 
 For example, among the 47 bacterial species with at least 50 identities, 28 have a second species in their genus. Across all 37 possible same-genus pairs, 32 share at least one identity, 16 share at least 10, and 10 share at least 25. Among the 42 same-family pairs from different genera, 22 share at least 10. A shared observation requires the same DBAASP record, reference field, reported medium and unit for both species. Remaining assay conditions may differ. Pairs that share species or peptides are statistically dependent.
 
-The [primary four-species panel](../linear-amp-study.md#6-what-the-local-data-support) spans four genera and four families. Neither rank groups any of its members together. The nine-species panel spans eight genera and six families, with just one pair in a shared genus.
+The [primary four-species panel](../docs/linear-amp-study.md#6-what-the-local-data-support) spans four genera and four families. Neither rank groups any of its members together. The nine-species panel spans eight genera and six families, with just one pair in a shared genus.
 
 ## Size comparison with KPPepGen
 
