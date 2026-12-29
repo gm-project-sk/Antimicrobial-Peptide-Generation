@@ -1,0 +1,133 @@
+<div id="peptide-prefix-dp" class="tabular-nums">
+  <style>
+    #peptide-prefix-dp .dp-layout { display:grid; grid-template-columns:minmax(265px,1.2fr) minmax(225px,1fr); gap:22px; align-items:center }
+    #peptide-prefix-dp .dp-board { display:grid; grid-template-columns:1.5em repeat(4,minmax(0,1fr)); gap:9px 8px; align-items:center; text-align:center; margin:10px 0 12px }
+    #peptide-prefix-dp .dp-letter { font:500 15px ui-monospace,monospace }
+    #peptide-prefix-dp .dp-slot {position:relative}
+    #peptide-prefix-dp .dp-trail { --secondary:color-mix(in srgb, var(--viz-series-1) 20%,var(--background)); --secondary-foreground:var(--foreground) }
+    #peptide-prefix-dp .dp-dir { position:absolute; pointer-events:none; font:500 13px/1 system-ui; color:var(--foreground); background:var(--background); border-radius:50%; z-index:1; padding:1px; transform:translate(-50%,-50%) }
+    #peptide-prefix-dp .dp-diag {top:-4px;left:-4px}
+    #peptide-prefix-dp .dp-up {top:-4px;left:50%}
+    #peptide-prefix-dp .dp-left {top:50%;left:-4px}
+    #peptide-prefix-dp .dp-lines { display:grid; grid-template-columns:repeat(6,1.42em); justify-content:start; font:500 18px/1.3 ui-monospace,monospace; margin:12px 0; text-align:center }
+    #peptide-prefix-dp .dp-pair {background:color-mix(in srgb, var(--viz-series-1) 16%,transparent)}
+    #peptide-prefix-dp .dp-gap {background:color-mix(in srgb, var(--viz-series-2) 18%,transparent)}
+    #peptide-prefix-dp .dp-pick {display:flex; gap:8px; padding:4px 0; align-items:center}
+    #peptide-prefix-dp .dp-pick span:last-child {margin-left:auto}
+    #peptide-prefix-dp .dp-winner {font-weight:500}
+    #peptide-prefix-dp .dp-sub {margin:12px 0 3px}
+    @media(max-width:540px){#peptide-prefix-dp .dp-layout{grid-template-columns:1fr;gap:12px}}
+  </style>
+  <div class="dp-layout">
+    <div>
+      <h3>Best alignment scores</h3>
+      <div class="dp-board" role="group" aria-label="Alignment scores for prefixes of ACDE down and ACE across"></div>
+      <div class="text-small text-muted">∅ Empty prefix &nbsp; ↘ ↓ → Optimal path</div>
+    </div>
+    <section aria-live="polite">
+      <h3 class="dp-title"></h3>
+      <div class="dp-lines"></div>
+      <div class="dp-stat"></div>
+      <hr>
+      <div class="dp-sub text-small text-muted">Score by last move</div>
+      <div class="dp-options"></div>
+    </section>
+  </div>
+  <script>
+  (() => {
+    const host = document.getElementById('peptide-prefix-dp');
+    const $ = s => host.querySelector(s);
+    const x = 'ACDE', y = 'ACE';
+    const matrix = [[5,-1,-1],[-1,12,-3],[-2,-3,2],[-1,-3,6]];
+    const H = [], V = [], L = [], buttons = [];
+    const board = $('.dp-board');
+    function make(parent,tag,cls,value) {
+      const el = document.createElement(tag);
+      el.className = cls;
+      el.textContent = value;
+      parent.appendChild(el);
+      return el;
+    }
+    function step(prev,delta,i,j,dir) {
+      if (!prev) return null;
+      return {score:prev.score+delta,prev,i,j,dir};
+    }
+    function best(...choices) {
+      return choices.reduce((a,b) => b && (!a || b.score>a.score) ? b : a, null);
+    }
+    const num = n => String(n).replace('-','−');
+    const names = ['Paired residues','Gap in ACE','Gap in ACDE'];
+    const arrows = ['↘','↓','→'];
+    const styles = ['dp-diag','dp-up','dp-left'];
+    for (const letter of ['','∅',...y]) make(board,'span','dp-letter',letter);
+    for (let i=0;i<=x.length;i++) {
+      H[i]=[]; V[i]=[]; L[i]=[]; buttons[i]=[];
+      make(board,'span','dp-letter',i ? x[i-1] : '∅');
+      for (let j=0;j<=y.length;j++) {
+        const diagonal = i && j ? step(H[i-1][j-1],matrix[i-1][j-1],i,j,0) : null;
+        V[i][j] = i ? best(step(V[i-1][j],-1,i,j,1),step(H[i-1][j],-5,i,j,1)) : null;
+        L[i][j] = j ? best(step(L[i][j-1],-1,i,j,2),step(H[i][j-1],-5,i,j,2)) : null;
+        const choices = [diagonal,V[i][j],L[i][j]];
+        const node = best(...choices) || {i,j,score:0,dir:-1,prev:null};
+        H[i][j]=node;
+        const slot = make(board,'div','dp-slot','');
+        const btn = make(slot,'button','btn viz-tile',num(node.score));
+        btn.type='button';
+        btn.setAttribute('aria-label', (x.slice(0,i)||'empty')+' and '+(y.slice(0,j)||'empty')+', score '+node.score);
+        btn.addEventListener('click',()=>show(i,j,true));
+        buttons[i][j]={btn,slot,choices};
+      }
+    }
+    function show(i,j,save) {
+      const chosen = H[i][j];
+      for(const {btn,slot} of buttons.flat()) {
+        btn.setAttribute('aria-pressed','false');
+        slot.classList.remove('dp-trail');
+        slot.querySelector('.dp-dir')?.remove();
+      }
+      buttons[i][j].btn.setAttribute('aria-pressed','true');
+      const pairs=[];
+      for(let node=chosen;node;node=node.prev) {
+        const {slot}=buttons[node.i][node.j];
+        slot.classList.add('dp-trail');
+        if(node.prev) {
+          const d=node.dir;
+          make(slot,'span','dp-dir '+styles[d],arrows[d]).setAttribute('aria-hidden','true');
+          pairs.unshift([d===2?'-':x[node.i-1],d===1?'-':y[node.j-1]]);
+        }
+      }
+      $('.dp-title').textContent = (x.slice(0,i)||'∅')+' and '+(y.slice(0,j)||'∅');
+      const lines=$('.dp-lines');
+      lines.replaceChildren();
+      lines.style.gridTemplateColumns='repeat('+Math.max(1,pairs.length)+',1.42em)';
+      let matches=0;
+      for(const [a,b] of pairs) if(a===b) matches++;
+      for(const k of [0,1,2]) for(const [a,b] of pairs) {
+        make(lines,'span',a===b?'dp-pair':'dp-gap',[a,a===b?'│':a==='-'||b==='-'?'':'·',b][k]);
+      }
+      if(!pairs.length) make(lines,'span','','∅');
+      $('.dp-stat').textContent=pairs.length ? matches+' of '+pairs.length+' exact · '+Number((100*matches/pairs.length).toFixed(1))+'% identity' : 'Empty alignment';
+      const options=$('.dp-options');
+      options.replaceChildren();
+      if(!chosen.prev) make(options,'div','dp-pick','Start at 0');
+      buttons[i][j].choices.forEach((node,d)=>{
+        const line=make(options,'div','dp-pick'+(node===chosen?' dp-winner':''),'');
+        make(line,'span','',arrows[d]+' '+names[d]);
+        make(line,'span','',node?(node===chosen?'✓  ':'')+num(node.score):'—');
+      });
+      if(save && window.openai?.setWidgetState) {
+        window.openai.setWidgetState({modelContent:null,privateContent:{i,j}}).catch(()=>{});
+      }
+    }
+    function restore(state) {
+      const {i,j}=state?.privateContent || {};
+      if(Number.isInteger(i)&&Number.isInteger(j)&&H[i]?.[j]) show(i,j,false);
+      else show(x.length,y.length,false);
+    }
+    restore(window.openai?.widgetState);
+    window.addEventListener('openai:set_globals',event=>{
+      if(event.detail?.globals?.widgetState) restore(event.detail.globals.widgetState);
+    });
+  })();
+  </script>
+</div>
