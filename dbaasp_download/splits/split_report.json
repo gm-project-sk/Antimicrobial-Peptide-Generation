@@ -15,23 +15,23 @@
   ],
   "tested_definition": "Any matching target activity, counted once per ID and species",
   "alignment": "Global BLOSUM45, gap costs 5 and 1, maximum QMAP identity in both orders",
-  "identity_at_least": 0.7,
+  "identity_at_least": 0.6,
   "nodes_ignore_case": true,
   "nodes": 17332,
-  "pairs_aligned_both_ways": 137684,
-  "edges": 118223,
-  "components": 4872,
-  "largest_component_nodes": 5520,
+  "pairs_aligned_both_ways": 358403,
+  "edges": 246071,
+  "components": 3090,
+  "largest_component_nodes": 10648,
   "method": "Leiden modularity, linked communities kept together, randomized allocation and refinement",
   "runs": 50,
   "refinement_passes": 4,
   "winner": {
-    "seed": 5,
-    "communities": 4936,
-    "modularity": 0.9521831570450138,
-    "max_id_error_pp": 0.08645533141210388,
-    "max_sequence_error_pp": 0.1325478645066283,
-    "max_activity_error_pp": 0.17753499487880298,
+    "seed": 24,
+    "communities": 3193,
+    "modularity": 0.8639381846573009,
+    "max_id_error_pp": 0.5236469005484801,
+    "max_sequence_error_pp": 0.7743658210948023,
+    "max_activity_error_pp": 0.7282125815828433,
     "selected": true
   },
   "versions": {
@@ -48,5 +48,5 @@
   },
   "unassigned_ids": 0,
   "cross_split_edges": 0,
-  "cross_split_candidates_rechecked": 315
+  "cross_split_candidates_rechecked": 1144
 }
