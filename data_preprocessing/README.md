@@ -10,6 +10,8 @@ The default data root is `dbaasp_data/`. To process another local snapshot, pass
 
 ## Reading the exports
 
+The [table guide](table_guide.md) defines every column and compares two real rows from each CSV. Open the [HTML version](table_guide.html) locally to search by field or table.
+
 All [18 CSV tables](../dbaasp_data/extracted/) use UTF-8. Every source file contributes one row to `peptides.csv`. Use `dbaasp_id` for joins. Different IDs can share a sequence string. Related rows use a one-based index within the source array. For structures, the key also includes `structure_type`.
 
 | Tables | What a row represents |
