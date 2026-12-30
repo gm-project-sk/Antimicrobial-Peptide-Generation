@@ -7,7 +7,7 @@
 | Study design | [Linear AMP study](docs/linear-amp-study.md) · [Pilot](docs/linear-amp-pilot.md) · [Architectures](docs/architecture-study.md) · [Course guide](docs/Final%20Project%20Guide.pdf) |
 | Representations | [AMP representations](docs/amp-representations.md) · [Slides and notes](representations/) |
 | Evaluation | [Metrics](docs/metrics.md) · [Predictor inventory](predictors/README.md) · [Frozen predictors](docs/frozen-amp-predictors.md) · [Predictor audit](docs/amp-predictor-audit.md) |
-| Data | [DBAASP records](dbaasp_download/) · [Preprocessing](data_preprocessing/) · [Organism comparisons](organism_comparison/) · [DBAASP and GRAMPA](dbaasp_grampa_comparison/) |
+| Data | [DBAASP records](dbaasp_data/raw/records/) · [Step 00 extraction](data_preprocessing/00_extract_dbaasp.ipynb) · [Preprocessing](data_preprocessing/) · [Organism comparisons](organism_comparison/) · [DBAASP and GRAMPA](dbaasp_grampa_comparison/) |
 | Experiments | [Smoke tests](smoke_tests/) · [Interactive diagrams](work/) |
 | Reading | [Papers](papers/) · [AMPHORA and KPPepGen diagrams](docs/reading-amphora-kppepgen.md) · [All notes](docs/) |
 
