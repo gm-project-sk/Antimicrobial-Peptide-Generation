@@ -1,12 +1,12 @@
 # Frozen AMP evaluators
 
-From the repository root, run this command with Python 3.9+ and `curl` to restore all 11 predictors (about 9.7 GiB).
+From the repository root, run this command with Python 3.9+ and `curl` to restore all 12 predictor packages (about 10 GiB).
 
 ```sh
 python3 predictors/download_models.py
 ```
 
-The script downloads pinned source snapshots and weights, skips existing files and checks the 95 entries in `SHA256SUMS`. If a checksum fails, move the affected file aside and rerun the command. Model-specific Python environments are separate.
+The script downloads pinned source snapshots and weights, skips existing files and checks the 107 entries in `SHA256SUMS`. If a checksum fails, move the affected file aside and rerun the command. Model-specific Python environments are separate.
 
 The local model folders include upstream code and documentation. [The reliability review](reliability.md) includes an evaluation of frozen LLAMP on its published test split. The other models have not been run here. The four download folders are ignored by Git. The model files stay on this machine when you push the repository.
 
@@ -14,12 +14,21 @@ The local model folders include upstream code and documentation. [The reliabilit
 |---|---|---|---|
 | Species MIC | [LLAMP](https://github.com/GIST-CSBL/LLAMP/tree/ca836f7ebe386c347e9462d04f46ce66a92aef47) | [Checkpoint and peptide encoder](activity/LLAMP/model_weight/) | [Inference notebook](activity/LLAMP/Inference.ipynb) |
 | Species activity classification | [triAMPh](https://github.com/BirolLab/triAMPh/tree/bf49522d5327b77b0d51cbe49b4479597a6badc5) | [Authors' selected checkpoint](activity/triAMPh/data/weights_selected/) | [Graph input requirements](activity/triAMPh/README.md) |
+| AMP classification, species activity and strain MIC | [tsAMP](https://github.com/YangLab-BUPT/tsAMP/tree/625f89f7e9ea65438a9a5bd386040804728946ac) | [12 checkpoints across three modules](activity/tsAMP/model/) | [Authors' README](activity/tsAMP/README.md) |
 | Strain MIC | [APEX-Pathogen](https://gitlab.com/machine-biology-group-public/apex-pathogen/-/tree/417a4441a1e6ef8b10d2352e1c059622d5259f3a) | [Eight ensemble members](activity/APEX-Pathogen/APEX_pathogen_models/) | [APEX_predict.py](activity/APEX-Pathogen/APEX_predict.py) |
 | Species MIC | [ANIA](https://github.com/SilverGojo4/ANIA/tree/7bde436e0b5df8e44f9a598e312bd1944006cb3d) | [EC, PA and SA](activity/ANIA/weights/) | [Local inference guide](activity/ANIA/README.md) |
 | Hemolysis and HC50 | [HemoPI2 1.3](https://pypi.org/project/hemopi2/1.3/) | [Wheel model directory](hemolysis/HemoPI2/package/hemopi2/Model/) | [Packaged scripts](hemolysis/HemoPI2/package/hemopi2/python_scripts/) |
 | AMP classification and hemolysis | [Macrel 1.6.1](https://github.com/BigDataBiology/macrel/tree/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e) | [Two ONNX models](amp_and_hemolysis/Macrel/macrel/data/models/) | [Macrel README](amp_and_hemolysis/Macrel/README.md) |
 | Toxicity | [ToxinPred3](https://github.com/raghavagps/toxinpred3/tree/dcdba833cd48cc8a2090ac90f3319fd9bcb87a1c) | [Unpacked classifier and original ZIP](toxicity/ToxinPred3/model/) | [toxinpred3.py](toxicity/ToxinPred3/toxinpred3.py) |
 | Toxicity | [ToxiPep](https://github.com/GGCL7/ToxiPep/tree/18e5e52dfbaf4274317624b6988aa9ee173fdc21) | [Both checkpoints](toxicity/ToxiPep/Code/) | [predict.py](toxicity/ToxiPep/Code/predict.py) |
+
+## tsAMP release
+
+The snapshot contains one [tsAMP-I](activity/tsAMP/model/tsAMP-I/) checkpoint, one [tsAMP-C](activity/tsAMP/model/tsAMP-C/) checkpoint for *Candida albicans* and ten [tsAMP-CS](activity/tsAMP/model/tsAMP-CS/strain/) checkpoints. The downloader does not run upstream training or inference scripts.
+
+The [original ZIP](activity/tsAMP-625f89f7e9ea65438a9a5bd386040804728946ac.zip) contains the complete release. On case-insensitive filesystems, the downloader leaves `data/AMPesm1v/` in that archive because 248 pairs of distinct feature files have names differing only in capitalization. All model checkpoints are extracted on either filesystem.
+
+The separate [ESM-1v encoder](https://github.com/YangLab-BUPT/tsAMP/blob/625f89f7e9ea65438a9a5bd386040804728946ac/README.md#3-feature-extraction-with-esm-1v) is downloaded on first use by the authors' feature extractor. Allow an additional 7.3 GiB for that model.
 
 ## Additional specialist models
 
@@ -61,7 +70,7 @@ The local [LLAMP features](activity/LLAMP/data/Genomic_featrues/) and [triAMPh e
 Repository files were checked against upstream Git file identifiers. The HemoPI2 wheel and LLAMP encoder were checked against published SHA-256 digests. The LLAMP and SenseXAMP downloads were checked for transfer size and PyTorch format. The SenseXAMP checkpoint ZIP integrity checks passed. SHA-256 digests for the Drive checkpoints and Meta encoder files were recorded locally. To recheck the weight files from the project root, run the following command.
 
 ```sh
-(cd predictors && sha256sum -c SHA256SUMS)
+(cd predictors && shasum -a 256 -c SHA256SUMS)
 ```
 
 [Evaluation notes and model limitations](../docs/frozen-amp-predictors.md)

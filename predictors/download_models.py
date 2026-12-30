@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parent
 HASHES = {name: digest for digest, name in (
     line.split("  ", 1) for line in (ROOT / "SHA256SUMS").read_text().splitlines()
 )}
+TSAMP_REV = "625f89f7e9ea65438a9a5bd386040804728946ac"
 # Local path, GitHub repository, exact commit. Parents precede submodules.
 REPOS = [
     ("activity/ANIA", "SilverGojo4/ANIA", "7bde436e0b5df8e44f9a598e312bd1944006cb3d"),
@@ -21,6 +22,7 @@ REPOS = [
     ("activity/MBC-Attention", "szczurek-lab/BattleAMP-mbc-attention", "df9e03fbc47714a4cf99dac5cd5fe0c572158a4f"),
     ("activity/SenseXAMP", "szczurek-lab/BattleAMP-senseXAMP", "e09c8e0d327e4b1ff71aa007daa4e61b02bd0aed"),
     ("activity/triAMPh", "BirolLab/triAMPh", "bf49522d5327b77b0d51cbe49b4479597a6badc5"),
+    ("activity/tsAMP", "YangLab-BUPT/tsAMP", TSAMP_REV),
     ("amp_and_hemolysis/Macrel", "BigDataBiology/macrel", "d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e"),
     ("hemolysis/HemoPI2/source", "raghavagps/hemopi2", "2b67a5c85422b25ae847100ebaa81ad586950928"),
     ("toxicity/ToxiPep", "GGCL7/ToxiPep", "18e5e52dfbaf4274317624b6988aa9ee173fdc21"),
@@ -58,12 +60,15 @@ def fetch(url, path, name=None):
         part.rename(path)
 
 
-def unpack(archive, dest, strip=False, only=None):
+def unpack(archive, dest, strip=False, only=None, skip_prefix=None):
     with ZipFile(archive) as z:
         for item in z.infolist():
             if item.is_dir() or (only and item.filename != only):
                 continue
-            path = dest / (item.filename.split("/", 1)[1] if strip else item.filename)
+            relative = item.filename.split("/", 1)[1] if strip else item.filename
+            if skip_prefix and relative.startswith(skip_prefix):
+                continue
+            path = dest / relative
             if not path.resolve().is_relative_to(dest.resolve()):
                 raise ValueError(item.filename)
             if path.exists():
@@ -78,6 +83,18 @@ def unpack(archive, dest, strip=False, only=None):
                 path.chmod(0o755)
 
 
+def restore_tsamp(url, dest):
+    archive = dest.with_name(f"tsAMP-{TSAMP_REV}.zip")
+    fetch(url, archive)
+    # The authors' feature directory has 248 distinct DBAMP/dbAMP filename pairs.
+    # On a case-insensitive volume, preserve that directory only in the original ZIP.
+    alternate = archive.with_suffix(".ZIP")
+    skip = "data/AMPesm1v/" if alternate.exists() and alternate.samefile(archive) else None
+    if skip:
+        print(f"Keeping {skip} in {archive.name} to preserve case-sensitive filenames.")
+    unpack(archive, dest, strip=True, skip_prefix=skip)
+
+
 def main():
     urls = {folder: f"https://codeload.github.com/{repo}/zip/{rev}" for folder, repo, rev in REPOS}
     urls["activity/APEX-Pathogen"] = (
@@ -85,6 +102,9 @@ def main():
     )
     for folder, url in urls.items():
         dest = ROOT / folder
+        if folder == "activity/tsAMP":
+            restore_tsamp(url, dest)
+            continue
         bundled = [ROOT / name for name in HASHES if name.startswith(folder + "/")
                    and name not in DRIVE and "/torch-cache/" not in name
                    and "/peptide_tuned_ESM-2/" not in name and not name.endswith(".pkl")]
